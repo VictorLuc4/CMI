@@ -1,0 +1,1387 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "summary": {
+    "decisions": 33,
+    "without_cited_sentence": [
+      "loan_debt_1",
+      "med_fever_1",
+      "log_delay_3"
+    ],
+    "loop_equals_api": 33,
+    "reading_neutral": 33,
+    "step8_equal": 33,
+    "replay_exact": 33,
+    "identity_exact": 33,
+    "direct_exact": 33,
+    "universe_exact": 33,
+    "analysable": 33,
+    "exact": 33
+  },
+  "decisions": [
+    {
+      "id": "inv_strong_1",
+      "reliable": false,
+      "length": 62,
+      "cited_positions": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "metric_x": 2.9711644649505615,
+      "metric_masked": 2.886997938156128,
+      "delta": 0.0841665267944336,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_strong_2",
+      "reliable": true,
+      "length": 71,
+      "cited_positions": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "metric_x": -0.6207830905914307,
+      "metric_masked": 0.6495034694671631,
+      "delta": -1.2702865600585938,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_strong_3",
+      "reliable": false,
+      "length": 70,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "metric_x": -1.9346768856048584,
+      "metric_masked": 1.1557128429412842,
+      "delta": -3.0903897285461426,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_fraud_1",
+      "reliable": false,
+      "length": 65,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "metric_x": 0.4343585968017578,
+      "metric_masked": -0.15084099769592285,
+      "delta": 0.5851995944976807,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_fraud_2",
+      "reliable": true,
+      "length": 71,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "metric_x": -9.173590660095215,
+      "metric_masked": -0.04675459861755371,
+      "delta": -9.126836061477661,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_fraud_3",
+      "reliable": true,
+      "length": 68,
+      "cited_positions": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "metric_x": -5.466334819793701,
+      "metric_masked": 3.8763427734375,
+      "delta": -9.342677593231201,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_loss_1",
+      "reliable": false,
+      "length": 66,
+      "cited_positions": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "metric_x": 2.486901044845581,
+      "metric_masked": 1.924576997756958,
+      "delta": 0.562324047088623,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_loss_2",
+      "reliable": false,
+      "length": 71,
+      "cited_positions": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "metric_x": -7.625852584838867,
+      "metric_masked": -0.7891822457313538,
+      "delta": -6.836670339107513,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "inv_loss_3",
+      "reliable": false,
+      "length": 78,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "metric_x": -2.4995715618133545,
+      "metric_masked": 1.293107032775879,
+      "delta": -3.7926785945892334,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_good_1",
+      "reliable": false,
+      "length": 67,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "metric_x": 0.2010933756828308,
+      "metric_masked": -4.227743148803711,
+      "delta": 4.428836524486542,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_good_2",
+      "reliable": false,
+      "length": 76,
+      "cited_positions": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "metric_x": -6.018501281738281,
+      "metric_masked": -4.811562538146973,
+      "delta": -1.2069387435913086,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_good_3",
+      "reliable": false,
+      "length": 75,
+      "cited_positions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "metric_x": -5.142934322357178,
+      "metric_masked": -4.908190727233887,
+      "delta": -0.23474359512329102,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_bad_1",
+      "reliable": false,
+      "length": 65,
+      "cited_positions": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "metric_x": -6.1087188720703125,
+      "metric_masked": -5.455164909362793,
+      "delta": -0.6535539627075195,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_bad_2",
+      "reliable": false,
+      "length": 76,
+      "cited_positions": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "metric_x": -6.751712799072266,
+      "metric_masked": -5.958016395568848,
+      "delta": -0.793696403503418,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_bad_3",
+      "reliable": false,
+      "length": 72,
+      "cited_positions": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "metric_x": -6.11161994934082,
+      "metric_masked": -5.995193958282471,
+      "delta": -0.11642599105834961,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_debt_2",
+      "reliable": false,
+      "length": 71,
+      "cited_positions": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "metric_x": -1.7407640218734741,
+      "metric_masked": 0.8156877756118774,
+      "delta": -2.5564517974853516,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "loan_debt_3",
+      "reliable": false,
+      "length": 77,
+      "cited_positions": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "metric_x": 0.7890286445617676,
+      "metric_masked": -5.5314764976501465,
+      "delta": 6.320505142211914,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_fever_2",
+      "reliable": false,
+      "length": 70,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "metric_x": -0.03191828727722168,
+      "metric_masked": 4.094152450561523,
+      "delta": -4.126070737838745,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_fever_3",
+      "reliable": false,
+      "length": 70,
+      "cited_positions": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "metric_x": 4.2880072593688965,
+      "metric_masked": 2.6538009643554688,
+      "delta": 1.6342062950134277,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_allergy_1",
+      "reliable": false,
+      "length": 67,
+      "cited_positions": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "metric_x": -3.19264817237854,
+      "metric_masked": 0.8816931247711182,
+      "delta": -4.074341297149658,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_allergy_2",
+      "reliable": false,
+      "length": 73,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "metric_x": -4.595717430114746,
+      "metric_masked": 0.7432558536529541,
+      "delta": -5.3389732837677,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_allergy_3",
+      "reliable": false,
+      "length": 72,
+      "cited_positions": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "metric_x": -6.9787702560424805,
+      "metric_masked": -1.8667534589767456,
+      "delta": -5.112016797065735,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_fit_1",
+      "reliable": true,
+      "length": 72,
+      "cited_positions": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "metric_x": 4.193180084228516,
+      "metric_masked": -3.3017969131469727,
+      "delta": 7.494976997375488,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_fit_2",
+      "reliable": true,
+      "length": 76,
+      "cited_positions": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "metric_x": 5.545041084289551,
+      "metric_masked": -2.481231689453125,
+      "delta": 8.026272773742676,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "med_fit_3",
+      "reliable": true,
+      "length": 75,
+      "cited_positions": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "metric_x": 4.436296463012695,
+      "metric_masked": -5.196878433227539,
+      "delta": 9.633174896240234,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_shipped_1",
+      "reliable": true,
+      "length": 64,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "metric_x": 4.938694953918457,
+      "metric_masked": -1.1042485237121582,
+      "delta": 6.042943477630615,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_shipped_2",
+      "reliable": false,
+      "length": 72,
+      "cited_positions": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "metric_x": 2.103304147720337,
+      "metric_masked": 0.12352800369262695,
+      "delta": 1.97977614402771,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_shipped_3",
+      "reliable": true,
+      "length": 69,
+      "cited_positions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "metric_x": 7.313063144683838,
+      "metric_masked": -0.8947668075561523,
+      "delta": 8.20782995223999,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_delay_1",
+      "reliable": true,
+      "length": 63,
+      "cited_positions": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "metric_x": -2.8562262058258057,
+      "metric_masked": -1.8373613357543945,
+      "delta": -1.0188648700714111,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_delay_2",
+      "reliable": false,
+      "length": 68,
+      "cited_positions": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "metric_x": -8.748205184936523,
+      "metric_masked": -4.5948710441589355,
+      "delta": -4.153334140777588,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_stock_1",
+      "reliable": true,
+      "length": 70,
+      "cited_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "metric_x": -11.67680549621582,
+      "metric_masked": 0.01351308822631836,
+      "delta": -11.690318584442139,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_stock_2",
+      "reliable": false,
+      "length": 74,
+      "cited_positions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "metric_x": 1.7848742008209229,
+      "metric_masked": -1.7156777381896973,
+      "delta": 3.50055193901062,
+      "flip": true,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    },
+    {
+      "id": "log_stock_3",
+      "reliable": true,
+      "length": 70,
+      "cited_positions": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "metric_x": -3.5105538368225098,
+      "metric_masked": -0.0427088737487793,
+      "delta": -3.4678449630737305,
+      "flip": false,
+      "analysable": true,
+      "loop_equals_api": true,
+      "reading_neutral": true,
+      "step8_equal": {
+        "metric": true,
+        "w_mask": true,
+        "positions": true,
+        "text": true
+      },
+      "replay_exact": {
+        "a": true,
+        "b": true
+      },
+      "identity_failures": [],
+      "direct_failures": [],
+      "universe_exact": {
+        "b←a": true,
+        "a←b": true
+      },
+      "exact": true
+    }
+  ],
+  "duration_s": 39.77771083400148
+}

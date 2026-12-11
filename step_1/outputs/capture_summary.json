@@ -1,0 +1,112 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "n_timing": 5,
+  "cases": [
+    {
+      "case": "sky_blue",
+      "length": 36,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 28.09588313102722,
+      "ms_capture": 32.4456000700593,
+      "ms_capture_and_grads": 86.98255829513073,
+      "mb_in_memory": 64.995344,
+      "mb_on_disk": 65.023736
+    },
+    {
+      "case": "sky_green",
+      "length": 36,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 27.275449968874454,
+      "ms_capture": 31.89730849117041,
+      "ms_capture_and_grads": 87.51241657882929,
+      "mb_in_memory": 64.995344,
+      "mb_on_disk": 65.023736
+    },
+    {
+      "case": "tea_not_coffee",
+      "length": 38,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 27.916250005364418,
+      "ms_capture": 32.685224898159504,
+      "ms_capture_and_grads": 88.45263328403234,
+      "mb_in_memory": 68.642832,
+      "mb_on_disk": 68.671232
+    },
+    {
+      "case": "coffee_not_tea",
+      "length": 38,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 27.83479169011116,
+      "ms_capture": 34.621791541576385,
+      "ms_capture_and_grads": 88.50369993597269,
+      "mb_in_memory": 68.642832,
+      "mb_on_disk": 68.671232
+    },
+    {
+      "case": "fever_high",
+      "length": 51,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 30.118766613304615,
+      "ms_capture": 34.655141830444336,
+      "ms_capture_and_grads": 96.9149500131607,
+      "mb_in_memory": 92.451344,
+      "mb_on_disk": 92.479768
+    },
+    {
+      "case": "fever_normal",
+      "length": 51,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 29.68671675771475,
+      "ms_capture": 35.54483335465193,
+      "ms_capture_and_grads": 115.19498340785503,
+      "mb_in_memory": 92.451344,
+      "mb_on_disk": 92.479768
+    },
+    {
+      "case": "refund",
+      "length": 47,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 28.496749885380268,
+      "ms_capture": 34.68317501246929,
+      "ms_capture_and_grads": 95.04071660339832,
+      "mb_in_memory": 85.107216,
+      "mb_on_disk": 85.135632
+    },
+    {
+      "case": "password",
+      "length": 40,
+      "n_acts": 155,
+      "n_grads": 145,
+      "round_trip_identical": true,
+      "ms_api": 28.21809146553278,
+      "ms_capture": 34.481966868042946,
+      "ms_capture_and_grads": 90.19214157015085,
+      "mb_in_memory": 72.294416,
+      "mb_on_disk": 72.322816
+    }
+  ]
+}

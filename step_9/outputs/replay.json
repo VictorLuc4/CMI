@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "decisions": 33,
+    "identical": 33,
+    "with_circuit": 11
+  },
+  "decisions": [
+    {
+      "id": "inv_strong_2",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "inv_fraud_2",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "inv_fraud_3",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "med_fit_1",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "med_fit_2",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "med_fit_3",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "log_shipped_1",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "log_shipped_3",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "log_delay_1",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "log_stock_1",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "log_stock_3",
+      "metrics": true,
+      "unit_effects": true,
+      "circuit_measures": true,
+      "final_S": true,
+      "edges": true,
+      "identical": true
+    },
+    {
+      "id": "inv_strong_1",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "inv_strong_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "inv_fraud_1",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "inv_loss_1",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "inv_loss_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "inv_loss_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_good_1",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_good_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_good_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_bad_1",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_bad_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_bad_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_debt_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "loan_debt_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "med_fever_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "med_fever_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "med_allergy_1",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "med_allergy_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "med_allergy_3",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "log_shipped_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "log_delay_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    },
+    {
+      "id": "log_stock_2",
+      "metrics": true,
+      "unit_effects": true,
+      "identical": true
+    }
+  ],
+  "duration_s": 5529.672416458998
+}

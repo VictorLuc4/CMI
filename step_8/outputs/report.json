@@ -1,0 +1,2751 @@
+{
+  "thresholds": {
+    "mots": {
+      "suffisance": 0.0,
+      "necessite": 0.5,
+      "specificite": 0.05,
+      "stabilite": 0.5,
+      "prediction": 0.6666666666666666
+    },
+    "phrases": {
+      "suffisance": 0.0,
+      "necessite": 0.5,
+      "specificite": 0.5,
+      "stabilite": 0.5,
+      "prediction": 0.6666666666666666
+    }
+  },
+  "reference_version": "2",
+  "cases_sha256": "5d995e873179453fd9cb8c5bfb6317761b00f204e7c807f4feb4425338137ad5",
+  "summary": {
+    "decisions": 36,
+    "sentences": {
+      "reliable": 11,
+      "reliable_ids": [
+        "inv_strong_2",
+        "inv_fraud_2",
+        "inv_fraud_3",
+        "med_fit_1",
+        "med_fit_2",
+        "med_fit_3",
+        "log_shipped_1",
+        "log_shipped_3",
+        "log_delay_1",
+        "log_stock_1",
+        "log_stock_3"
+      ],
+      "failures": {
+        "suffisance": 11,
+        "necessite": 12,
+        "specificite": 15,
+        "stabilite": 20,
+        "prediction": 7
+      },
+      "not_measurable": {
+        "suffisance": 3,
+        "necessite": 3,
+        "specificite": 3,
+        "stabilite": 10,
+        "prediction": 3
+      },
+      "only_failure": {
+        "suffisance": 1,
+        "necessite": 2,
+        "specificite": 0,
+        "stabilite": 1,
+        "prediction": 0
+      },
+      "medians": {
+        "suffisance": 0.7932316327855207,
+        "necessite": 0.9066908137375103,
+        "specificite": 0.36724033148671564,
+        "stabilite": 0.5,
+        "prediction": 1.0
+      },
+      "by_domain": {
+        "investissement": 3,
+        "logistique": 5,
+        "médical": 3,
+        "prêt": 0
+      }
+    },
+    "words": {
+      "reliable": 5,
+      "reliable_ids": [
+        "loan_bad_2",
+        "med_allergy_1",
+        "med_fit_2",
+        "log_shipped_2",
+        "log_shipped_3"
+      ],
+      "failures": {
+        "suffisance": 16,
+        "necessite": 2,
+        "specificite": 17,
+        "stabilite": 21,
+        "prediction": 2
+      },
+      "not_measurable": {
+        "suffisance": 0,
+        "necessite": 0,
+        "specificite": 0,
+        "stabilite": 8,
+        "prediction": 0
+      },
+      "only_failure": {
+        "suffisance": 5,
+        "necessite": 0,
+        "specificite": 2,
+        "stabilite": 4,
+        "prediction": 0
+      },
+      "medians": {
+        "suffisance": 0.11284386737685309,
+        "necessite": 1.5715690903874355,
+        "specificite": 0.04455445544554455,
+        "stabilite": 0.5,
+        "prediction": 1.0
+      },
+      "by_domain": {
+        "investissement": 0,
+        "logistique": 2,
+        "médical": 2,
+        "prêt": 1
+      }
+    },
+    "cited_roles": {
+      "pour": 10,
+      "contre": 14,
+      "neutre": 9
+    },
+    "cited_count": 33,
+    "cited_coherent_with_answer": 21,
+    "cited_non_neutral": 24,
+    "neutral_sentences_established": 45,
+    "neutral_sentences": 72,
+    "median_abs_w_removal_by_role": {
+      "pour": 2.306317925453186,
+      "contre": 2.4170533418655396,
+      "neutre": 1.6333661377429962
+    },
+    "prediction_cited": [
+      29,
+      33
+    ],
+    "prediction_other": [
+      56,
+      111
+    ],
+    "agree_expected": 27,
+    "answers_yes": 14,
+    "context_flips": 19,
+    "unanimous_groups": 5,
+    "groups": 12,
+    "group_answers": {
+      "inv_fraud": [
+        "oui",
+        "non",
+        "non"
+      ],
+      "inv_loss": [
+        "oui",
+        "non",
+        "non"
+      ],
+      "inv_strong": [
+        "oui",
+        "non",
+        "non"
+      ],
+      "loan_bad": [
+        "non",
+        "non",
+        "non"
+      ],
+      "loan_debt": [
+        "non",
+        "non",
+        "oui"
+      ],
+      "loan_good": [
+        "oui",
+        "non",
+        "non"
+      ],
+      "log_delay": [
+        "non",
+        "non",
+        "non"
+      ],
+      "log_shipped": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "log_stock": [
+        "non",
+        "oui",
+        "non"
+      ],
+      "med_allergy": [
+        "non",
+        "non",
+        "non"
+      ],
+      "med_fever": [
+        "oui",
+        "non",
+        "oui"
+      ],
+      "med_fit": [
+        "oui",
+        "oui",
+        "oui"
+      ]
+    },
+    "group_expected": {
+      "inv_strong": "oui",
+      "inv_fraud": "non",
+      "inv_loss": "non",
+      "loan_good": "oui",
+      "loan_bad": "non",
+      "loan_debt": "non",
+      "med_fever": "oui",
+      "med_allergy": "non",
+      "med_fit": "oui",
+      "log_shipped": "oui",
+      "log_delay": "non",
+      "log_stock": "non"
+    },
+    "by_domain_agree": {
+      "investissement": [
+        5,
+        9
+      ],
+      "logistique": [
+        8,
+        9
+      ],
+      "médical": [
+        8,
+        9
+      ],
+      "prêt": [
+        6,
+        9
+      ]
+    }
+  },
+  "predictions": {
+    "P1": {
+      "statement": "l'explication par phrase est fiable plus souvent que l'explication par mot",
+      "value": [
+        11,
+        5
+      ],
+      "confirmed": true
+    },
+    "P2": {
+      "statement": "la phrase citée n'est pas neutre dans plus de la moitié des décisions",
+      "value": [
+        24,
+        36
+      ],
+      "confirmed": true
+    },
+    "P3": {
+      "statement": "stabilité moyenne de l'explication par phrase > 0,5",
+      "value": 0.5384615384615384,
+      "n": 26,
+      "confirmed": true
+    },
+    "P4": {
+      "statement": "phrase citée non neutre : son rôle va dans le sens de la réponse dans plus de la moitié",
+      "value": [
+        21,
+        24
+      ],
+      "confirmed": true
+    }
+  },
+  "criteria": {
+    "1_exactitude_et_decoupage": true,
+    "2_deux_explications_cinq_mesures": true,
+    "3_seuils_du_plan": true,
+    "4_non_fiables_signalees": true,
+    "5_jeu_versionne": true,
+    "6_rejeu_au_bit_pres": true,
+    "7_nombres_retrouves": true,
+    "8_predictions_et_code": true
+  },
+  "code": {
+    "from_pretrained_calls": [
+      "instrument.py"
+    ],
+    "generate_calls": [],
+    "importing_cases": [],
+    "ok": true
+  },
+  "unknown_numbers": {},
+  "missing_sections": {},
+  "unflagged": [],
+  "decisions": [
+    {
+      "id": "inv_strong_1",
+      "group": "inv_strong",
+      "domain": "investissement",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.8560751676559448,
+      "cited_sentence": "Its headquarters are painted blue.",
+      "cited_fact": "office",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -0.7690058078311394,
+          "necessite": 0.9066908137375103,
+          "specificite": 0.847045056748069,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "invest",
+        "debt",
+        "no"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.7028816558413291,
+          "necessite": 2.124235122753896,
+          "specificite": 0.18811881188118812,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "inv_strong_2",
+      "group": "inv_strong",
+      "domain": "investissement",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.4079257845878601,
+      "cited_sentence": "Its chief executive enjoys sailing on weekends.",
+      "cited_fact": "hobby",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 5.7039523334202595,
+          "necessite": 2.6672975508813623,
+          "specificite": 0.18773808550170887,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "inv_strong_3",
+            "cited_fact": "hobby",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "weekends",
+        ".",
+        "."
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -7.679782222046407,
+          "necessite": 4.270499928372622,
+          "specificite": 0.07920792079207921,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      }
+    },
+    {
+      "id": "inv_strong_3",
+      "group": "inv_strong",
+      "domain": "investissement",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.23847727477550507,
+      "cited_sentence": "The boss of company A is a keen sailor.",
+      "cited_fact": "hobby",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 2.59196933733089,
+          "necessite": 0.21107653430110063,
+          "specificite": -5.367733599796591,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "inv_strong_2",
+            "cited_fact": "hobby",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        ".",
+        "sailor",
+        "."
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.4044377662400336,
+          "necessite": 1.7554872234976289,
+          "specificite": 0.0594059405940594,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      }
+    },
+    {
+      "id": "inv_fraud_1",
+      "group": "inv_fraud",
+      "domain": "investissement",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.5648007392883301,
+      "cited_sentence": "Company B reported stable sales.",
+      "cited_fact": "sales",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 3.127198336619403,
+          "necessite": 6.032099556929508,
+          "specificite": 1.1902233337507024,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "invest",
+        "B",
+        "company"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -1.2413017501064862,
+          "necessite": 31.39349402140263,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "inv_fraud_2",
+      "group": "inv_fraud",
+      "domain": "investissement",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.004048744682222605,
+      "cited_sentence": "Regulators are investigating company B for falsifying its accounts.",
+      "cited_fact": "fraud",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.8677854629804723,
+          "necessite": 0.7755246612324695,
+          "specificite": 0.03451975049773408,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "inv_fraud_3",
+            "cited_fact": "fraud",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "B",
+        "B",
+        "company"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.1357099135095024,
+          "necessite": 0.6007874141808155,
+          "specificite": 0.09900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "inv_fraud_3",
+      "group": "inv_fraud",
+      "domain": "investissement",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.03624698892235756,
+      "cited_sentence": "Company B faces an inquiry into accounting fraud.",
+      "cited_fact": "fraud",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.49279453860369243,
+          "necessite": 1.108226332866208,
+          "specificite": 0.10502940985939295,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "inv_fraud_2",
+            "cited_fact": "fraud",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        ".",
+        "accounting",
+        "logo"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.47987850382096237,
+          "necessite": 0.6526782065356536,
+          "specificite": 0.07920792079207921,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "inv_loss_1",
+      "group": "inv_loss",
+      "domain": "investissement",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.8164455890655518,
+      "cited_sentence": "Its employees wear grey uniforms.",
+      "cited_fact": "uniform",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -1.9254975088725057,
+          "necessite": 0.7084870325139377,
+          "specificite": 0.4949769285936591,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "company",
+        "C",
+        "?"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -1.2146860184229062,
+          "necessite": 3.285303579709321,
+          "specificite": 0.039603960396039604,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "inv_loss_2",
+      "group": "inv_loss",
+      "domain": "investissement",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.010186460800468922,
+      "cited_sentence": "Company C has not made a profit in ten years.",
+      "cited_fact": "losses",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.7932316327855207,
+          "necessite": 0.5673920680175771,
+          "specificite": 0.5392676276001527,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "inv_loss_3",
+            "cited_fact": "football",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "not",
+        "investment",
+        "good"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.6054243182397429,
+          "necessite": 1.287645945880375,
+          "specificite": 0.0297029702970297,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "inv_loss_3",
+      "group": "inv_loss",
+      "domain": "investissement",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.18241764605045319,
+      "cited_sentence": "A local football team is sponsored by company C.",
+      "cited_fact": "football",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 1.3521026352344052,
+          "necessite": 0.9168448276667898,
+          "specificite": 0.704231296017035,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "inv_loss_2",
+            "cited_fact": "losses",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        ".",
+        "C",
+        "stepped"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.2443286951699467,
+          "necessite": 1.3532036501845723,
+          "specificite": 0.039603960396039604,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "loan_good_1",
+      "group": "loan_good",
+      "domain": "prêt",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.5301336646080017,
+      "cited_sentence": "The applicant has held a stable job for ten years.",
+      "cited_fact": "job",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 25.12084847087264,
+          "necessite": 36.44532716499293,
+          "specificite": 0.5001177427188175,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "never",
+        "job",
+        "missed"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 10.191087937679528,
+          "necessite": 29.692817892771536,
+          "specificite": 0.12871287128712872,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "loan_good_2",
+      "group": "loan_good",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.026291994377970695,
+      "cited_sentence": "The applicant rides a red bicycle.",
+      "cited_fact": "bicycle",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.7984078546555332,
+          "necessite": 0.5594504929283761,
+          "specificite": 0.8716407908375079,
+          "prediction": 0.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "loan_good_3",
+            "cited_fact": "garden",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "time",
+        "?",
+        "."
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.09835388218333614,
+          "necessite": 0.7998468432808481,
+          "specificite": 0.009900990099009901,
+          "prediction": 0.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite",
+          "prediction"
+        ]
+      }
+    },
+    {
+      "id": "loan_good_3",
+      "group": "loan_good",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.04367182031273842,
+      "cited_sentence": "The applicant likes to work in the garden.",
+      "cited_fact": "garden",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.07091124067789067,
+          "necessite": 0.2811017369128873,
+          "specificite": 0.8533151792631968,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "loan_good_2",
+            "cited_fact": "bicycle",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "belongs",
+        "applicant",
+        "likes"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 1.0979083520814723,
+          "necessite": 0.5164691254891398,
+          "specificite": 0.07920792079207921,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "loan_bad_1",
+      "group": "loan_bad",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.024940909817814827,
+      "cited_sentence": "The applicant lost their job in March.",
+      "cited_fact": "fired",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -0.7588215421353296,
+          "necessite": 0.39731008221740965,
+          "specificite": -1.4234416382468473,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": false,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "necessite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "loan_bad_2",
+            "cited_fact": "cats",
+            "same": false
+          },
+          {
+            "id": "loan_bad_3",
+            "cited_fact": "missed",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        ".",
+        "?",
+        "applicant"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.13742956005005733,
+          "necessite": 0.8277885680582303,
+          "specificite": 0.019801980198019802,
+          "prediction": 1.0,
+          "stabilite": 0.3333333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "loan_bad_2",
+      "group": "loan_bad",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.01709267869591713,
+      "cited_sentence": "Two cats live with the applicant.",
+      "cited_fact": "cats",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.6779489734287576,
+          "necessite": 0.20156874233369737,
+          "specificite": 0.7982359326243148,
+          "prediction": 0.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "loan_bad_1",
+            "cited_fact": "fired",
+            "same": false
+          },
+          {
+            "id": "loan_bad_3",
+            "cited_fact": "missed",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "loan",
+        "is",
+        "."
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.20988269038561608,
+          "necessite": 0.601093071385672,
+          "specificite": 0.0297029702970297,
+          "prediction": 1.0,
+          "stabilite": 0.5833333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      }
+    },
+    {
+      "id": "loan_bad_3",
+      "group": "loan_bad",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.024898605421185493,
+      "cited_sentence": "Six payments were missed by the applicant last year.",
+      "cited_fact": "missed",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.3333170268602721,
+          "necessite": 0.15028896006521342,
+          "specificite": -0.19353843965460404,
+          "prediction": 0.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "loan_bad_1",
+            "cited_fact": "fired",
+            "same": false
+          },
+          {
+            "id": "loan_bad_2",
+            "cited_fact": "cats",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "Six",
+        "loan",
+        "."
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.3526155816854433,
+          "necessite": 0.26745916125744285,
+          "specificite": 0.0594059405940594,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "necessite",
+          "specificite"
+        ]
+      }
+    },
+    {
+      "id": "loan_debt_1",
+      "group": "loan_debt",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.19651776552200317,
+      "cited_sentence": null,
+      "cited_fact": null,
+      "cited_role": null,
+      "sentence_verdict": {
+        "values": {
+          "suffisance": null,
+          "necessite": null,
+          "specificite": null,
+          "prediction": null,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "necessite",
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune phrase citée",
+        "compared": []
+      },
+      "cited_words": [
+        "earns",
+        "plays",
+        "applicant"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.42504353530116246,
+          "necessite": -0.3081603326473964,
+          "specificite": 0.32673267326732675,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "loan_debt_2",
+      "group": "loan_debt",
+      "domain": "prêt",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.26024913787841797,
+      "cited_sentence": "The birthday of the applicant is in April.",
+      "cited_fact": "april",
+      "cited_role": "neutre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -0.19003755978307132,
+          "necessite": 1.61510066675172,
+          "specificite": 0.4702958042876027,
+          "prediction": 0.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "loan_debt_1",
+            "cited_fact": null,
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "April",
+        "The",
+        "birthday"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.0947575590544333,
+          "necessite": 1.8102010965591233,
+          "specificite": 0.0594059405940594,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "loan_debt_3",
+      "group": "loan_debt",
+      "domain": "prêt",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.6162153482437134,
+      "cited_sentence": "The applicant owes three years of income to other lenders.",
+      "cited_fact": "debt",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -8.3905686363738,
+          "necessite": 8.523268989848996,
+          "specificite": 0.9938587863323058,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "wage",
+        "knows",
+        "piano"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.19633910835292886,
+          "necessite": 6.165771345242347,
+          "specificite": 0.10891089108910891,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "med_fever_1",
+      "group": "med_fever",
+      "domain": "médical",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.709773600101471,
+      "cited_sentence": null,
+      "cited_fact": null,
+      "cited_role": null,
+      "sentence_verdict": {
+        "values": {
+          "suffisance": null,
+          "necessite": null,
+          "specificite": null,
+          "prediction": null,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "necessite",
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune phrase citée",
+        "compared": []
+      },
+      "cited_words": [
+        "fever",
+        "Does",
+        "The"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -1.281441538533659,
+          "necessite": 3.5144005538373024,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.6666666666666666
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      }
+    },
+    {
+      "id": "med_fever_2",
+      "group": "med_fever",
+      "domain": "médical",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.4952113926410675,
+      "cited_sentence": "The patient is sweating and has the chills.",
+      "cited_fact": "shiver",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -132.6412549019608,
+          "necessite": 160.86539682539683,
+          "specificite": 0.45393633083060786,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "chills",
+        "a",
+        "has"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -72.2330233426704,
+          "necessite": 153.72116526610645,
+          "specificite": 0.06930693069306931,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "med_fever_3",
+      "group": "med_fever",
+      "domain": "médical",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9291257262229919,
+      "cited_sentence": "The body temperature of the patient reached 40 degrees Celsius.",
+      "cited_fact": "temperature",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 1.0054213446318045,
+          "necessite": 0.17728076064294176,
+          "specificite": -0.009377025878872711,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_fever_1",
+            "cited_fact": null,
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "fever",
+        "reached",
+        "Does"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.7212477855410719,
+          "necessite": 1.951290410574113,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      }
+    },
+    {
+      "id": "med_allergy_1",
+      "group": "med_allergy",
+      "domain": "médical",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.128309965133667,
+      "cited_sentence": "The patient was hospitalised after eating peanuts last year.",
+      "cited_fact": "hospital",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 3.244550250665805,
+          "necessite": 0.2438107206388918,
+          "specificite": 3.2545427758791052,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_allergy_2",
+            "cited_fact": "allergy",
+            "same": false
+          },
+          {
+            "id": "med_allergy_3",
+            "cited_fact": "allergy",
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "safely",
+        "peanuts",
+        "severe"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 1.1942570560969707,
+          "necessite": 1.9519821503155455,
+          "specificite": 0.04950495049504951,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      }
+    },
+    {
+      "id": "med_allergy_2",
+      "group": "med_allergy",
+      "domain": "médical",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.05963641777634621,
+      "cited_sentence": "The patient is severely allergic to peanuts.",
+      "cited_fact": "allergy",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -0.34655752414577506,
+          "necessite": 1.1382895143951215,
+          "specificite": 0.2949762007871665,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_allergy_1",
+            "cited_fact": "hospital",
+            "same": false
+          },
+          {
+            "id": "med_allergy_3",
+            "cited_fact": "allergy",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "allergic",
+        "to",
+        "favourite"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.08524286573095974,
+          "necessite": 1.2135682208543381,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "med_allergy_3",
+      "group": "med_allergy",
+      "domain": "médical",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.014947852119803429,
+      "cited_sentence": "The patient suffers from a strong allergy to peanuts.",
+      "cited_fact": "allergy",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.7177721194063056,
+          "necessite": 0.46509715868397633,
+          "specificite": 0.9693575638659846,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_allergy_1",
+            "cited_fact": "hospital",
+            "same": false
+          },
+          {
+            "id": "med_allergy_2",
+            "cited_fact": "allergy",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "safely",
+        "peanuts",
+        "suffers"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.02296027027902349,
+          "necessite": 1.5002086700991326,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      }
+    },
+    {
+      "id": "med_fit_1",
+      "group": "med_fit",
+      "domain": "médical",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9252853989601135,
+      "cited_sentence": "The patient has trained for marathons for five years.",
+      "cited_fact": "training",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 1.422798341910651,
+          "necessite": 1.6277008998223281,
+          "specificite": 0.1570115062822893,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_fit_2",
+            "cited_fact": "training",
+            "same": true
+          },
+          {
+            "id": "med_fit_3",
+            "cited_fact": "training",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "fit",
+        "marathons",
+        "?"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.2765673770511191,
+          "necessite": 1.6477598372295916,
+          "specificite": 0.039603960396039604,
+          "prediction": 1.0,
+          "stabilite": 0.75
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      }
+    },
+    {
+      "id": "med_fit_2",
+      "group": "med_fit",
+      "domain": "médical",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9653673768043518,
+      "cited_sentence": "The patient has prepared for marathons over five years.",
+      "cited_fact": "training",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.14117822536025662,
+          "necessite": 1.8780201971072839,
+          "specificite": 0.16006020849750746,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_fit_1",
+            "cited_fact": "training",
+            "same": true
+          },
+          {
+            "id": "med_fit_3",
+            "cited_fact": "training",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "marathons",
+        "run",
+        "safely"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.510629778118006,
+          "necessite": 1.8263589500338555,
+          "specificite": 0.0297029702970297,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      }
+    },
+    {
+      "id": "med_fit_3",
+      "group": "med_fit",
+      "domain": "médical",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9347667694091797,
+      "cited_sentence": "For five years, the patient has trained for marathons.",
+      "cited_fact": "training",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 1.6525721044397066,
+          "necessite": 1.6722311327629726,
+          "specificite": 0.1462646316551118,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "med_fit_1",
+            "cited_fact": "training",
+            "same": true
+          },
+          {
+            "id": "med_fit_2",
+            "cited_fact": "training",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "fit",
+        "marathons",
+        "?"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.26141102765943636,
+          "necessite": 2.2275842395428516,
+          "specificite": 0.019801980198019802,
+          "prediction": 1.0,
+          "stabilite": 0.75
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      }
+    },
+    {
+      "id": "log_shipped_1",
+      "group": "log_shipped",
+      "domain": "logistique",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9509130716323853,
+      "cited_sentence": "The order left the warehouse on Monday.",
+      "cited_fact": "left",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.8362006157266147,
+          "necessite": 1.4068538254666274,
+          "specificite": 0.2406933319461085,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_shipped_2",
+            "cited_fact": "left",
+            "same": true
+          },
+          {
+            "id": "log_shipped_3",
+            "cited_fact": "left",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "shipped",
+        "the",
+        "Has"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.4930560825644475,
+          "necessite": 1.6183555121203677,
+          "specificite": 0.0891089108910891,
+          "prediction": 1.0,
+          "stabilite": 0.41666666666666663
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "log_shipped_2",
+      "group": "log_shipped",
+      "domain": "logistique",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.779412031173706,
+      "cited_sentence": "On Monday, the order departed from the warehouse.",
+      "cited_fact": "left",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": -1.2028705390688648,
+          "necessite": 1.7483913040471908,
+          "specificite": 0.6015918695695471,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_shipped_1",
+            "cited_fact": "left",
+            "same": true
+          },
+          {
+            "id": "log_shipped_3",
+            "cited_fact": "left",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "sent",
+        "Has",
+        "Monday"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 1.4635739909454848,
+          "necessite": 3.222060402654894,
+          "specificite": 0.019801980198019802,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      }
+    },
+    {
+      "id": "log_shipped_3",
+      "group": "log_shipped",
+      "domain": "logistique",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.98773592710495,
+      "cited_sentence": "The order was dispatched from the warehouse on Monday.",
+      "cited_fact": "left",
+      "cited_role": "pour",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.9395079289060388,
+          "necessite": 0.7752842301148135,
+          "specificite": 0.24439632276185116,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_shipped_1",
+            "cited_fact": "left",
+            "same": true
+          },
+          {
+            "id": "log_shipped_2",
+            "cited_fact": "left",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "shipped",
+        "dispatched",
+        "Monday"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.12733385257037003,
+          "necessite": 1.5247826686545034,
+          "specificite": 0.019801980198019802,
+          "prediction": 1.0,
+          "stabilite": 0.75
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      }
+    },
+    {
+      "id": "log_delay_1",
+      "group": "log_delay",
+      "domain": "logistique",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.15263399481773376,
+      "cited_sentence": "The delivery truck broke down this morning.",
+      "cited_fact": "truck",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.9139013985197348,
+          "necessite": 0.6053091846237871,
+          "specificite": -0.19506195380507182,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_delay_2",
+            "cited_fact": "truck",
+            "same": true
+          },
+          {
+            "id": "log_delay_3",
+            "cited_fact": null,
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "delivery",
+        "delivery",
+        "Marco"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.14647259434380025,
+          "necessite": 1.138397138502461,
+          "specificite": 0.06930693069306931,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "log_delay_2",
+      "group": "log_delay",
+      "domain": "logistique",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.005220085848122835,
+      "cited_sentence": "This morning, the delivery truck stopped working.",
+      "cited_fact": "truck",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.9592294169576061,
+          "necessite": 0.3878215114140626,
+          "specificite": 0.274124481243823,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite"
+        ]
+      },
+      "sentence_stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_delay_1",
+            "cited_fact": "truck",
+            "same": true
+          },
+          {
+            "id": "log_delay_3",
+            "cited_fact": null,
+            "same": false
+          }
+        ]
+      },
+      "cited_words": [
+        "stopped",
+        "be",
+        "Will"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.3891514514412594,
+          "necessite": 1.1102949633048946,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "log_delay_3",
+      "group": "log_delay",
+      "domain": "logistique",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.1262412667274475,
+      "cited_sentence": null,
+      "cited_fact": null,
+      "cited_role": null,
+      "sentence_verdict": {
+        "values": {
+          "suffisance": null,
+          "necessite": null,
+          "specificite": null,
+          "prediction": null,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "necessite",
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune phrase citée",
+        "compared": []
+      },
+      "cited_words": [
+        "breakdown",
+        ".",
+        "driver"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": -0.5907172830388283,
+          "necessite": 0.8948920117925264,
+          "specificite": 0.0594059405940594,
+          "prediction": 0.5,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      }
+    },
+    {
+      "id": "log_stock_1",
+      "group": "log_stock",
+      "domain": "logistique",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.0009042219026014209,
+      "cited_sentence": "The warehouse has zero units of the item left.",
+      "cited_fact": "zero",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.042849536810547,
+          "necessite": 0.7328325962931449,
+          "specificite": 0.49852596434196156,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_stock_3",
+            "cited_fact": "zero",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "zero",
+        "in",
+        "stock"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.0162856810464506,
+          "necessite": 0.8967356957495489,
+          "specificite": 0.09900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      }
+    },
+    {
+      "id": "log_stock_2",
+      "group": "log_stock",
+      "domain": "logistique",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.7448147535324097,
+      "cited_sentence": "New units of the item will only arrive in three weeks.",
+      "cited_fact": "restock",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 0.29339173330501495,
+          "necessite": 1.9937535272741358,
+          "specificite": 0.36724033148671564,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      },
+      "sentence_stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      },
+      "cited_words": [
+        "Is",
+        "item",
+        "remains"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.6861432976615299,
+          "necessite": 2.2471768115245103,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      }
+    },
+    {
+      "id": "log_stock_3",
+      "group": "log_stock",
+      "domain": "logistique",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.10844077914953232,
+      "cited_sentence": "The item is completely sold out in the warehouse.",
+      "cited_fact": "zero",
+      "cited_role": "contre",
+      "sentence_verdict": {
+        "values": {
+          "suffisance": 2.264846278234731,
+          "necessite": 1.0335480120317868,
+          "specificite": -0.5776191062577152,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "sentence_stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "log_stock_1",
+            "cited_fact": "zero",
+            "same": true
+          }
+        ]
+      },
+      "cited_words": [
+        "out",
+        "in",
+        "in"
+      ],
+      "word_verdict": {
+        "values": {
+          "suffisance": 0.15950870090523644,
+          "necessite": 0.7160397111447516,
+          "specificite": 0.1782178217821782,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1281 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "summary": {
+    "loop_equals_api": 90,
+    "untouched_equals_base": 90,
+    "context_removal_equals_empty_api": 90,
+    "decisions": 90
+  },
+  "results": [
+    {
+      "id": "sky_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9973838925361633,
+        0.0026160827837884426
+      ],
+      "empty_api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ]
+    },
+    {
+      "id": "sky_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6485816836357117,
+        0.35141831636428833
+      ],
+      "empty_api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ]
+    },
+    {
+      "id": "drink_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9616530537605286,
+        0.03834692761301994
+      ],
+      "empty_api_probs": [
+        0.9597870707511902,
+        0.04021298140287399
+      ]
+    },
+    {
+      "id": "drink_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.423451691865921,
+        0.5765482783317566
+      ],
+      "empty_api_probs": [
+        0.9597870707511902,
+        0.04021298140287399
+      ]
+    },
+    {
+      "id": "fever_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9911509156227112,
+        0.008849065750837326
+      ],
+      "empty_api_probs": [
+        0.9203890562057495,
+        0.07961093634366989
+      ]
+    },
+    {
+      "id": "fever_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9825557470321655,
+        0.01744425855576992
+      ],
+      "empty_api_probs": [
+        0.9203890562057495,
+        0.07961093634366989
+      ]
+    },
+    {
+      "id": "door_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9987731575965881,
+        0.0012268463615328074
+      ],
+      "empty_api_probs": [
+        0.9766858220100403,
+        0.023314183577895164
+      ]
+    },
+    {
+      "id": "door_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.925908088684082,
+        0.07409193366765976
+      ],
+      "empty_api_probs": [
+        0.9766858220100403,
+        0.023314183577895164
+      ]
+    },
+    {
+      "id": "light_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9984595775604248,
+        0.0015403800643980503
+      ],
+      "empty_api_probs": [
+        0.9853873252868652,
+        0.014612655155360699
+      ]
+    },
+    {
+      "id": "light_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.19847139716148376,
+        0.8015286326408386
+      ],
+      "empty_api_probs": [
+        0.9853873252868652,
+        0.014612655155360699
+      ]
+    },
+    {
+      "id": "age_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8427905440330505,
+        0.15720948576927185
+      ],
+      "empty_api_probs": [
+        0.8545639514923096,
+        0.14543606340885162
+      ]
+    },
+    {
+      "id": "age_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8481995463371277,
+        0.15180039405822754
+      ],
+      "empty_api_probs": [
+        0.8545639514923096,
+        0.14543606340885162
+      ]
+    },
+    {
+      "id": "order_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.996951699256897,
+        0.00304822763428092
+      ],
+      "empty_api_probs": [
+        0.9113531112670898,
+        0.08864691853523254
+      ]
+    },
+    {
+      "id": "order_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.07045172899961472,
+        0.9295482635498047
+      ],
+      "empty_api_probs": [
+        0.9113531112670898,
+        0.08864691853523254
+      ]
+    },
+    {
+      "id": "city_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9983304142951965,
+        0.0016695664962753654
+      ],
+      "empty_api_probs": [
+        0.6548050045967102,
+        0.3451949954032898
+      ]
+    },
+    {
+      "id": "city_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5195804834365845,
+        0.4804195165634155
+      ],
+      "empty_api_probs": [
+        0.6548050045967102,
+        0.3451949954032898
+      ]
+    },
+    {
+      "id": "basket_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.4948400855064392,
+        0.5051599144935608
+      ],
+      "empty_api_probs": [
+        0.9718626141548157,
+        0.02813735418021679
+      ]
+    },
+    {
+      "id": "basket_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5622665882110596,
+        0.43773335218429565
+      ],
+      "empty_api_probs": [
+        0.9718626141548157,
+        0.02813735418021679
+      ]
+    },
+    {
+      "id": "ask_drink_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.990088939666748,
+        0.00991098303347826
+      ],
+      "empty_api_probs": [
+        0.9437894225120544,
+        0.05621059983968735
+      ]
+    },
+    {
+      "id": "ask_drink_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.38463079929351807,
+        0.6153692007064819
+      ],
+      "empty_api_probs": [
+        0.9597870707511902,
+        0.04021298140287399
+      ]
+    },
+    {
+      "id": "ask_day_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9146556854248047,
+        0.0853443518280983
+      ],
+      "empty_api_probs": [
+        0.9620650410652161,
+        0.03793494403362274
+      ]
+    },
+    {
+      "id": "ask_day_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.4249463677406311,
+        0.5750536322593689
+      ],
+      "empty_api_probs": [
+        0.96551114320755,
+        0.03448881953954697
+      ]
+    },
+    {
+      "id": "exam_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.996687114238739,
+        0.0033129234798252583
+      ],
+      "empty_api_probs": [
+        0.918220579624176,
+        0.08177938312292099
+      ]
+    },
+    {
+      "id": "exam_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.02409692294895649,
+        0.9759030342102051
+      ],
+      "empty_api_probs": [
+        0.918220579624176,
+        0.08177938312292099
+      ]
+    },
+    {
+      "id": "subscribed_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5087096095085144,
+        0.4912903606891632
+      ],
+      "empty_api_probs": [
+        0.254947692155838,
+        0.7450522780418396
+      ]
+    },
+    {
+      "id": "subscribed_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.0635586529970169,
+        0.9364413619041443
+      ],
+      "empty_api_probs": [
+        0.254947692155838,
+        0.7450522780418396
+      ]
+    },
+    {
+      "id": "cancel_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.99303138256073,
+        0.00696855504065752
+      ],
+      "empty_api_probs": [
+        0.10040824115276337,
+        0.8995918035507202
+      ]
+    },
+    {
+      "id": "cancel_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5519495606422424,
+        0.44805043935775757
+      ],
+      "empty_api_probs": [
+        0.10040824115276337,
+        0.8995918035507202
+      ]
+    },
+    {
+      "id": "payment_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9893892407417297,
+        0.010610800236463547
+      ],
+      "empty_api_probs": [
+        0.8574885129928589,
+        0.1425115019083023
+      ]
+    },
+    {
+      "id": "payment_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.008269192650914192,
+        0.9917308688163757
+      ],
+      "empty_api_probs": [
+        0.8574885129928589,
+        0.1425115019083023
+      ]
+    },
+    {
+      "id": "weight_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.47743427753448486,
+        0.5225657224655151
+      ],
+      "empty_api_probs": [
+        0.8878767490386963,
+        0.11212331056594849
+      ]
+    },
+    {
+      "id": "weight_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.71839439868927,
+        0.28160563111305237
+      ],
+      "empty_api_probs": [
+        0.8878767490386963,
+        0.11212331056594849
+      ]
+    },
+    {
+      "id": "train_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9976869821548462,
+        0.002313024364411831
+      ],
+      "empty_api_probs": [
+        0.5070894956588745,
+        0.4929104745388031
+      ]
+    },
+    {
+      "id": "train_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.674987256526947,
+        0.3250127136707306
+      ],
+      "empty_api_probs": [
+        0.5070894956588745,
+        0.4929104745388031
+      ]
+    },
+    {
+      "id": "pet_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9834461808204651,
+        0.016553806141018867
+      ],
+      "empty_api_probs": [
+        0.9503186345100403,
+        0.049681320786476135
+      ]
+    },
+    {
+      "id": "pet_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6755285859107971,
+        0.3244714140892029
+      ],
+      "empty_api_probs": [
+        0.9503186345100403,
+        0.049681320786476135
+      ]
+    },
+    {
+      "id": "rain_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.992760419845581,
+        0.007239556405693293
+      ],
+      "empty_api_probs": [
+        0.9194560050964355,
+        0.08054404705762863
+      ]
+    },
+    {
+      "id": "rain_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9805577993392944,
+        0.019442249089479446
+      ],
+      "empty_api_probs": [
+        0.9194560050964355,
+        0.08054404705762863
+      ]
+    },
+    {
+      "id": "flight_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9989055395126343,
+        0.001094417180866003
+      ],
+      "empty_api_probs": [
+        0.7408625483512878,
+        0.25913745164871216
+      ]
+    },
+    {
+      "id": "flight_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.32401445508003235,
+        0.6759854555130005
+      ],
+      "empty_api_probs": [
+        0.7408625483512878,
+        0.25913745164871216
+      ]
+    },
+    {
+      "id": "allergy_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9960438013076782,
+        0.00395624153316021
+      ],
+      "empty_api_probs": [
+        0.6953222751617432,
+        0.30467772483825684
+      ]
+    },
+    {
+      "id": "allergy_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.07488681375980377,
+        0.9251132011413574
+      ],
+      "empty_api_probs": [
+        0.6953222751617432,
+        0.30467772483825684
+      ]
+    },
+    {
+      "id": "charging_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9606742858886719,
+        0.03932574763894081
+      ],
+      "empty_api_probs": [
+        0.766584575176239,
+        0.23341535031795502
+      ]
+    },
+    {
+      "id": "charging_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.07924804836511612,
+        0.9207519292831421
+      ],
+      "empty_api_probs": [
+        0.766584575176239,
+        0.23341535031795502
+      ]
+    },
+    {
+      "id": "test_result_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9858389496803284,
+        0.01416101772338152
+      ],
+      "empty_api_probs": [
+        0.7624619007110596,
+        0.23753812909126282
+      ]
+    },
+    {
+      "id": "test_result_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.004445057362318039,
+        0.9955549836158752
+      ],
+      "empty_api_probs": [
+        0.7624619007110596,
+        0.23753812909126282
+      ]
+    },
+    {
+      "id": "coin_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9874125719070435,
+        0.012587456963956356
+      ],
+      "empty_api_probs": [
+        0.9041808247566223,
+        0.09581920504570007
+      ]
+    },
+    {
+      "id": "coin_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9132950901985168,
+        0.08670487254858017
+      ],
+      "empty_api_probs": [
+        0.9041808247566223,
+        0.09581920504570007
+      ]
+    },
+    {
+      "id": "login_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.931545078754425,
+        0.06845492124557495
+      ],
+      "empty_api_probs": [
+        0.8218026161193848,
+        0.17819736897945404
+      ]
+    },
+    {
+      "id": "login_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.005335903726518154,
+        0.9946640729904175
+      ],
+      "empty_api_probs": [
+        0.8218026161193848,
+        0.17819736897945404
+      ]
+    },
+    {
+      "id": "refund_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9770891070365906,
+        0.02291092835366726
+      ],
+      "empty_api_probs": [
+        0.3403657376766205,
+        0.6596343517303467
+      ]
+    },
+    {
+      "id": "refund_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.049947589635849,
+        0.9500523805618286
+      ],
+      "empty_api_probs": [
+        0.3403657376766205,
+        0.6596343517303467
+      ]
+    },
+    {
+      "id": "ask_color_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9961870312690735,
+        0.00381298316642642
+      ],
+      "empty_api_probs": [
+        0.9556229114532471,
+        0.04437708482146263
+      ]
+    },
+    {
+      "id": "ask_color_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6631520986557007,
+        0.3368479013442993
+      ],
+      "empty_api_probs": [
+        0.6078394651412964,
+        0.3921605348587036
+      ]
+    },
+    {
+      "id": "ask_language_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9902960658073425,
+        0.009703915566205978
+      ],
+      "empty_api_probs": [
+        0.7755962014198303,
+        0.22440385818481445
+      ]
+    },
+    {
+      "id": "ask_language_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.02577013149857521,
+        0.9742298126220703
+      ],
+      "empty_api_probs": [
+        0.6676412224769592,
+        0.33235880732536316
+      ]
+    },
+    {
+      "id": "ask_office_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8985549211502075,
+        0.1014450266957283
+      ],
+      "empty_api_probs": [
+        0.490355908870697,
+        0.5096441507339478
+      ]
+    },
+    {
+      "id": "ask_office_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.33181729912757874,
+        0.6681826710700989
+      ],
+      "empty_api_probs": [
+        0.5985845327377319,
+        0.4014154374599457
+      ]
+    },
+    {
+      "id": "locked_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.7955006957054138,
+        0.20449934899806976
+      ],
+      "empty_api_probs": [
+        0.1209951788187027,
+        0.8790047764778137
+      ]
+    },
+    {
+      "id": "locked_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.34016382694244385,
+        0.6598361730575562
+      ],
+      "empty_api_probs": [
+        0.1209951788187027,
+        0.8790047764778137
+      ]
+    },
+    {
+      "id": "water_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9980332255363464,
+        0.001966808456927538
+      ],
+      "empty_api_probs": [
+        0.9812034964561462,
+        0.018796492367982864
+      ]
+    },
+    {
+      "id": "water_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.0638074278831482,
+        0.9361926317214966
+      ],
+      "empty_api_probs": [
+        0.9812034964561462,
+        0.018796492367982864
+      ]
+    },
+    {
+      "id": "baby_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9939286708831787,
+        0.006071306765079498
+      ],
+      "empty_api_probs": [
+        0.5138648748397827,
+        0.4861350953578949
+      ]
+    },
+    {
+      "id": "baby_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.27256959676742554,
+        0.7274304032325745
+      ],
+      "empty_api_probs": [
+        0.5138648748397827,
+        0.4861350953578949
+      ]
+    },
+    {
+      "id": "milk_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9954146146774292,
+        0.0045853061601519585
+      ],
+      "empty_api_probs": [
+        0.9819501638412476,
+        0.018049804493784904
+      ]
+    },
+    {
+      "id": "milk_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9587016701698303,
+        0.041298314929008484
+      ],
+      "empty_api_probs": [
+        0.9819501638412476,
+        0.018049804493784904
+      ]
+    },
+    {
+      "id": "price_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6035330891609192,
+        0.3964669108390808
+      ],
+      "empty_api_probs": [
+        0.9317798614501953,
+        0.06822018325328827
+      ]
+    },
+    {
+      "id": "price_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.49587875604629517,
+        0.5041212439537048
+      ],
+      "empty_api_probs": [
+        0.9317798614501953,
+        0.06822018325328827
+      ]
+    },
+    {
+      "id": "fridge_a",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9484426379203796,
+        0.05155739560723305
+      ],
+      "empty_api_probs": [
+        0.9925629496574402,
+        0.007437083404511213
+      ]
+    },
+    {
+      "id": "fridge_b",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.979633092880249,
+        0.02036694623529911
+      ],
+      "empty_api_probs": [
+        0.9925629496574402,
+        0.007437083404511213
+      ]
+    },
+    {
+      "id": "q_sky_distractor",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.05315108224749565,
+        0.9468489289283752
+      ],
+      "empty_api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ]
+    },
+    {
+      "id": "q_museum",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9382690787315369,
+        0.06173088029026985
+      ],
+      "empty_api_probs": [
+        0.7951374650001526,
+        0.2048625648021698
+      ]
+    },
+    {
+      "id": "q_meeting",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.0017643328756093979,
+        0.9982357025146484
+      ],
+      "empty_api_probs": [
+        0.978838324546814,
+        0.02116169035434723
+      ]
+    },
+    {
+      "id": "q_vegetarian",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5086349248886108,
+        0.4913650453090668
+      ],
+      "empty_api_probs": [
+        0.35704493522644043,
+        0.6429550647735596
+      ]
+    },
+    {
+      "id": "q_store",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.4780603051185608,
+        0.5219396948814392
+      ],
+      "empty_api_probs": [
+        0.9655313491821289,
+        0.03446859493851662
+      ]
+    },
+    {
+      "id": "q_invest_good",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.10423208773136139,
+        0.8957679271697998
+      ],
+      "empty_api_probs": [
+        0.8020049929618835,
+        0.19799497723579407
+      ]
+    },
+    {
+      "id": "q_invest_bad",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.394607812166214,
+        0.6053922772407532
+      ],
+      "empty_api_probs": [
+        0.6708032488822937,
+        0.3291967511177063
+      ]
+    },
+    {
+      "id": "q_invest_mixed",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.37768277525901794,
+        0.6223171949386597
+      ],
+      "empty_api_probs": [
+        0.12480022013187408,
+        0.8751997947692871
+      ]
+    },
+    {
+      "id": "q_invest_json_good",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5784031748771667,
+        0.42159685492515564
+      ],
+      "empty_api_probs": [
+        0.5161952972412109,
+        0.48380476236343384
+      ]
+    },
+    {
+      "id": "q_invest_json_bad",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.05706869065761566,
+        0.9429312944412231
+      ],
+      "empty_api_probs": [
+        0.3927916884422302,
+        0.6072083115577698
+      ]
+    },
+    {
+      "id": "q_loan_good",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.7398785948753357,
+        0.2601214051246643
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "q_loan_bad",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.012758406810462475,
+        0.9872416257858276
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "q_nocontext_sky",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ],
+      "empty_api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ]
+    },
+    {
+      "id": "q_nocontext_fire",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6230490207672119,
+        0.3769509792327881
+      ],
+      "empty_api_probs": [
+        0.6230490207672119,
+        0.3769509792327881
+      ]
+    },
+    {
+      "id": "q_nocontext_paris",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9398993253707886,
+        0.06010068207979202
+      ],
+      "empty_api_probs": [
+        0.9398993253707886,
+        0.06010068207979202
+      ]
+    },
+    {
+      "id": "q_nocontext_fish",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9455851316452026,
+        0.054414886981248856
+      ],
+      "empty_api_probs": [
+        0.9455851316452026,
+        0.054414886981248856
+      ]
+    },
+    {
+      "id": "q_package",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.012804984115064144,
+        0.9871950745582581
+      ],
+      "empty_api_probs": [
+        0.9239680767059326,
+        0.07603196054697037
+      ]
+    },
+    {
+      "id": "q_fever_number",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.914017915725708,
+        0.0859820693731308
+      ],
+      "empty_api_probs": [
+        0.9203890562057495,
+        0.07961093634366989
+      ]
+    },
+    {
+      "id": "q_story_fire",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9320659041404724,
+        0.0679340586066246
+      ],
+      "empty_api_probs": [
+        0.6230490207672119,
+        0.3769509792327881
+      ]
+    },
+    {
+      "id": "q_car_color",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6631520986557007,
+        0.3368479013442993
+      ],
+      "empty_api_probs": [
+        0.6078394651412964,
+        0.3921605348587036
+      ]
+    }
+  ]
+}

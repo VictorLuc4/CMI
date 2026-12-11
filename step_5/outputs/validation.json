@@ -1,0 +1,23 @@
+{
+  "failures": [],
+  "criteria": {
+    "une justification par paire": true,
+    "chaque nombre cité est celui du fichier": true,
+    "le squelette est complet": true,
+    "aucune tête de l'attention 10": true,
+    "aucun modèle n'est chargé": true
+  },
+  "direct_winners": {
+    "city": "head.0.mlp@marqueurs",
+    "fever": "head.0.mlp@marqueurs",
+    "light": "head.0.mlp@marqueurs",
+    "ask_day": "head.0.mlp@marqueurs",
+    "age": "head.0.mlp@marqueurs",
+    "ask_drink": "head.0.mlp@marqueurs",
+    "sky": "head.0.mlp@marqueurs",
+    "basket": "head.0.mlp@marqueurs",
+    "door": "head.0.mlp@marqueurs",
+    "order": "head.0.mlp@marqueurs",
+    "drink": "head.0.mlp@marqueurs"
+  }
+}

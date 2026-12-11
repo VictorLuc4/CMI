@@ -1,0 +1,212 @@
+{
+  "summary": {
+    "decisions": 36,
+    "sentences_identical": 36,
+    "words_identical": 36,
+    "pools_equal": true,
+    "manifest_environment": {
+      "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+      "machine": "arm64",
+      "python": "3.13.13",
+      "torch": "2.15.0",
+      "transformers": "5.22.1",
+      "model": "LiquidAI/d1-omni-600M",
+      "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+      "device": "mps",
+      "dtype": "torch.float32"
+    },
+    "replay_environment": {
+      "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+      "machine": "arm64",
+      "python": "3.13.13",
+      "torch": "2.15.0",
+      "transformers": "5.22.1",
+      "model": "LiquidAI/d1-omni-600M",
+      "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+      "device": "mps",
+      "dtype": "torch.float32"
+    }
+  },
+  "results": [
+    {
+      "id": "inv_strong_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_strong_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_strong_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_fraud_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_fraud_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_fraud_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_loss_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_loss_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "inv_loss_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_good_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_good_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_good_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_bad_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_bad_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_bad_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_debt_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_debt_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "loan_debt_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_fever_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_fever_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_fever_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_allergy_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_allergy_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_allergy_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_fit_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_fit_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "med_fit_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_shipped_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_shipped_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_shipped_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_delay_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_delay_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_delay_3",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_stock_1",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_stock_2",
+      "sentences_identical": true,
+      "words_identical": true
+    },
+    {
+      "id": "log_stock_3",
+      "sentences_identical": true,
+      "words_identical": true
+    }
+  ]
+}

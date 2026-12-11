@@ -1,0 +1,1917 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "reference_version": "2",
+  "cases_sha256": "5d995e873179453fd9cb8c5bfb6317761b00f204e7c807f4feb4425338137ad5",
+  "parameters": {
+    "top_k": 3,
+    "sentence_k": 1,
+    "draws": 100,
+    "seed": 0,
+    "substitutions": 10,
+    "effect_floor": 0.0001
+  },
+  "thresholds": {
+    "mots": {
+      "suffisance": 0.0,
+      "necessite": 0.5,
+      "specificite": 0.05,
+      "stabilite": 0.5,
+      "prediction": 0.6666666666666666
+    },
+    "phrases": {
+      "suffisance": 0.0,
+      "necessite": 0.5,
+      "specificite": 0.5,
+      "stabilite": 0.5,
+      "prediction": 0.6666666666666666
+    }
+  },
+  "word_pool": [
+    "2010",
+    "40",
+    "A",
+    "After",
+    "All",
+    "April",
+    "B",
+    "Books",
+    "C",
+    "CEO",
+    "Can",
+    "Celsius",
+    "Company",
+    "Does",
+    "Every",
+    "For",
+    "Gardening",
+    "Has",
+    "In",
+    "Is",
+    "Its",
+    "Jazz",
+    "Last",
+    "March",
+    "Marco",
+    "Monday",
+    "New",
+    "Not",
+    "On",
+    "Regulators",
+    "Sales",
+    "Should",
+    "Six",
+    "Spain",
+    "Staff",
+    "The",
+    "This",
+    "Two",
+    "Will",
+    "a",
+    "accounting",
+    "accounts",
+    "after",
+    "all",
+    "allergic",
+    "allergy",
+    "already",
+    "an",
+    "and",
+    "annual",
+    "any",
+    "applicant",
+    "approve",
+    "approved",
+    "are",
+    "arrive",
+    "arrived",
+    "as",
+    "at",
+    "available",
+    "back",
+    "bank",
+    "be",
+    "been",
+    "began",
+    "belongs",
+    "bicycle",
+    "birthday",
+    "blocked",
+    "blue",
+    "body",
+    "books",
+    "born",
+    "boss",
+    "box",
+    "breakdown",
+    "broke",
+    "brother",
+    "brought",
+    "by",
+    "called",
+    "came",
+    "cardiac",
+    "carries",
+    "carrying",
+    "cats",
+    "chief",
+    "chills",
+    "circle",
+    "clinic",
+    "close",
+    "closed",
+    "club",
+    "coat",
+    "comes",
+    "company",
+    "completely",
+    "contains",
+    "courier",
+    "covered",
+    "cup",
+    "customer",
+    "day",
+    "debt",
+    "debts",
+    "decade",
+    "degrees",
+    "delivery",
+    "departed",
+    "dismissed",
+    "dispatched",
+    "doubled",
+    "down",
+    "dress",
+    "drinks",
+    "driver",
+    "each",
+    "earns",
+    "eat",
+    "eating",
+    "employees",
+    "ended",
+    "enjoys",
+    "every",
+    "executive",
+    "existing",
+    "faces",
+    "failed",
+    "falsifying",
+    "favourite",
+    "fever",
+    "figures",
+    "first",
+    "fit",
+    "five",
+    "flat",
+    "floor",
+    "floors",
+    "football",
+    "for",
+    "founded",
+    "fraud",
+    "from",
+    "full",
+    "garden",
+    "gardening",
+    "goes",
+    "good",
+    "grant",
+    "green",
+    "grew",
+    "grey",
+    "had",
+    "has",
+    "have",
+    "head",
+    "headquarters",
+    "heart",
+    "held",
+    "here",
+    "hobby",
+    "holds",
+    "home",
+    "hospital",
+    "hospitalised",
+    "house",
+    "how",
+    "in",
+    "income",
+    "inquiry",
+    "inside",
+    "into",
+    "invest",
+    "investigating",
+    "investigation",
+    "investment",
+    "is",
+    "it",
+    "item",
+    "its",
+    "jazz",
+    "job",
+    "keen",
+    "keeps",
+    "knows",
+    "last",
+    "leading",
+    "left",
+    "lender",
+    "lenders",
+    "likes",
+    "listening",
+    "live",
+    "lives",
+    "loan",
+    "local",
+    "logo",
+    "lost",
+    "made",
+    "make",
+    "marathon",
+    "marathons",
+    "missed",
+    "money",
+    "month",
+    "morning",
+    "music",
+    "name",
+    "near",
+    "never",
+    "next",
+    "no",
+    "normal",
+    "not",
+    "nothing",
+    "of",
+    "offices",
+    "on",
+    "only",
+    "open",
+    "opened",
+    "order",
+    "other",
+    "out",
+    "over",
+    "owes",
+    "owns",
+    "paid",
+    "painted",
+    "parcel",
+    "park",
+    "past",
+    "patient",
+    "payment",
+    "payments",
+    "pays",
+    "peanut",
+    "peanuts",
+    "perfect",
+    "piano",
+    "play",
+    "player",
+    "plays",
+    "prepared",
+    "profit",
+    "put",
+    "quit",
+    "reached",
+    "receives",
+    "record",
+    "recorded",
+    "red",
+    "regular",
+    "remained",
+    "remains",
+    "reported",
+    "resigned",
+    "restocked",
+    "revenue",
+    "rides",
+    "road",
+    "roof",
+    "row",
+    "run",
+    "running",
+    "safe",
+    "safely",
+    "sailing",
+    "sailor",
+    "salary",
+    "sales",
+    "same",
+    "scanned",
+    "school",
+    "secure",
+    "sent",
+    "severe",
+    "severely",
+    "shipped",
+    "shivering",
+    "shivers",
+    "shop",
+    "shows",
+    "shut",
+    "sibling",
+    "since",
+    "single",
+    "six",
+    "small",
+    "sold",
+    "sponsored",
+    "sponsors",
+    "stable",
+    "started",
+    "starts",
+    "steady",
+    "stepped",
+    "stock",
+    "stopped",
+    "storm",
+    "strong",
+    "suffers",
+    "sweating",
+    "sweats",
+    "taxi",
+    "tea",
+    "teacher",
+    "teaches",
+    "team",
+    "temperature",
+    "ten",
+    "tested",
+    "tests",
+    "the",
+    "their",
+    "thermometer",
+    "third",
+    "this",
+    "three",
+    "time",
+    "times",
+    "to",
+    "took",
+    "town",
+    "trained",
+    "transit",
+    "triple",
+    "truck",
+    "two",
+    "twofold",
+    "under",
+    "unemployed",
+    "uniforms",
+    "unit",
+    "units",
+    "up",
+    "uses",
+    "wage",
+    "warehouse",
+    "was",
+    "way",
+    "we",
+    "wear",
+    "wearing",
+    "weekends",
+    "weeks",
+    "were",
+    "while",
+    "who",
+    "will",
+    "with",
+    "work",
+    "worked",
+    "workers",
+    "working",
+    "works",
+    "year",
+    "yearly",
+    "years",
+    "zero"
+  ],
+  "sentence_pool": [
+    [
+      "inv_fraud",
+      "Company B began in a small town."
+    ],
+    [
+      "inv_fraud",
+      "Company B faces an inquiry into accounting fraud."
+    ],
+    [
+      "inv_fraud",
+      "Company B is under investigation for accounting fraud."
+    ],
+    [
+      "inv_fraud",
+      "Company B reported stable sales."
+    ],
+    [
+      "inv_fraud",
+      "Company B uses a green circle as its logo."
+    ],
+    [
+      "inv_fraud",
+      "Company B was founded in a small town."
+    ],
+    [
+      "inv_fraud",
+      "Its logo is a green circle."
+    ],
+    [
+      "inv_fraud",
+      "Its sales figures remained stable."
+    ],
+    [
+      "inv_fraud",
+      "Regulators are investigating company B for falsifying its accounts."
+    ],
+    [
+      "inv_fraud",
+      "Sales at company B have been steady."
+    ],
+    [
+      "inv_fraud",
+      "The company started in a small town."
+    ],
+    [
+      "inv_fraud",
+      "The logo of company B is a green circle."
+    ],
+    [
+      "inv_loss",
+      "A local football team is sponsored by company C."
+    ],
+    [
+      "inv_loss",
+      "Company C has lost money every year for a decade."
+    ],
+    [
+      "inv_loss",
+      "Company C has not made a profit in ten years."
+    ],
+    [
+      "inv_loss",
+      "Company C sponsors a local football team."
+    ],
+    [
+      "inv_loss",
+      "For ten years in a row, company C has lost money."
+    ],
+    [
+      "inv_loss",
+      "Its chief executive resigned last month."
+    ],
+    [
+      "inv_loss",
+      "Its employees wear grey uniforms."
+    ],
+    [
+      "inv_loss",
+      "Last month, the head of company C stepped down."
+    ],
+    [
+      "inv_loss",
+      "Staff at company C wear grey uniforms."
+    ],
+    [
+      "inv_loss",
+      "The CEO of company C quit last month."
+    ],
+    [
+      "inv_loss",
+      "The company pays for a local football club."
+    ],
+    [
+      "inv_loss",
+      "The workers of company C dress in grey uniforms."
+    ],
+    [
+      "inv_strong",
+      "Company A carries zero debt."
+    ],
+    [
+      "inv_strong",
+      "Company A doubled its revenue this year."
+    ],
+    [
+      "inv_strong",
+      "Company A has no debt."
+    ],
+    [
+      "inv_strong",
+      "Company A owes nothing to any lender."
+    ],
+    [
+      "inv_strong",
+      "Its chief executive enjoys sailing on weekends."
+    ],
+    [
+      "inv_strong",
+      "Its headquarters are painted blue."
+    ],
+    [
+      "inv_strong",
+      "Sales at company A doubled over the past year."
+    ],
+    [
+      "inv_strong",
+      "The CEO of company A likes sailing."
+    ],
+    [
+      "inv_strong",
+      "The boss of company A is a keen sailor."
+    ],
+    [
+      "inv_strong",
+      "The headquarters of company A are blue."
+    ],
+    [
+      "inv_strong",
+      "The offices of the company are painted blue."
+    ],
+    [
+      "inv_strong",
+      "This year, the revenue of company A grew twofold."
+    ],
+    [
+      "loan_bad",
+      "A park is next to the house of the applicant."
+    ],
+    [
+      "loan_bad",
+      "In March, the applicant was dismissed from their job."
+    ],
+    [
+      "loan_bad",
+      "Last year, the applicant failed to make six payments."
+    ],
+    [
+      "loan_bad",
+      "Six payments were missed by the applicant last year."
+    ],
+    [
+      "loan_bad",
+      "The applicant has been unemployed since March."
+    ],
+    [
+      "loan_bad",
+      "The applicant has two cats."
+    ],
+    [
+      "loan_bad",
+      "The applicant keeps two cats."
+    ],
+    [
+      "loan_bad",
+      "The applicant lives near a park."
+    ],
+    [
+      "loan_bad",
+      "The applicant lost their job in March."
+    ],
+    [
+      "loan_bad",
+      "The applicant missed six payments last year."
+    ],
+    [
+      "loan_bad",
+      "The home of the applicant is close to a park."
+    ],
+    [
+      "loan_bad",
+      "Two cats live with the applicant."
+    ],
+    [
+      "loan_debt",
+      "The applicant already owes three times their yearly income."
+    ],
+    [
+      "loan_debt",
+      "The applicant earns a steady salary."
+    ],
+    [
+      "loan_debt",
+      "The applicant is a piano player."
+    ],
+    [
+      "loan_debt",
+      "The applicant is paid a stable wage."
+    ],
+    [
+      "loan_debt",
+      "The applicant knows how to play the piano."
+    ],
+    [
+      "loan_debt",
+      "The applicant owes three years of income to other lenders."
+    ],
+    [
+      "loan_debt",
+      "The applicant plays the piano."
+    ],
+    [
+      "loan_debt",
+      "The applicant receives a regular salary."
+    ],
+    [
+      "loan_debt",
+      "The applicant was born in April."
+    ],
+    [
+      "loan_debt",
+      "The applicant was born in the month of April."
+    ],
+    [
+      "loan_debt",
+      "The birthday of the applicant is in April."
+    ],
+    [
+      "loan_debt",
+      "The existing debts of the applicant are triple their annual income."
+    ],
+    [
+      "loan_good",
+      "A red bicycle belongs to the applicant."
+    ],
+    [
+      "loan_good",
+      "Every past payment of the applicant was made on time."
+    ],
+    [
+      "loan_good",
+      "For ten years, the applicant has had a steady job."
+    ],
+    [
+      "loan_good",
+      "Gardening is a hobby of the applicant."
+    ],
+    [
+      "loan_good",
+      "The applicant enjoys gardening."
+    ],
+    [
+      "loan_good",
+      "The applicant has a perfect record of payments."
+    ],
+    [
+      "loan_good",
+      "The applicant has held a stable job for ten years."
+    ],
+    [
+      "loan_good",
+      "The applicant has never missed a payment."
+    ],
+    [
+      "loan_good",
+      "The applicant has worked in the same secure job for a decade."
+    ],
+    [
+      "loan_good",
+      "The applicant likes to work in the garden."
+    ],
+    [
+      "loan_good",
+      "The applicant owns a red bicycle."
+    ],
+    [
+      "loan_good",
+      "The applicant rides a red bicycle."
+    ],
+    [
+      "log_delay",
+      "A storm has closed the only road to the town."
+    ],
+    [
+      "log_delay",
+      "A storm shut the single road leading to the town."
+    ],
+    [
+      "log_delay",
+      "Books are inside the parcel."
+    ],
+    [
+      "log_delay",
+      "Marco is the name of the driver."
+    ],
+    [
+      "log_delay",
+      "The delivery truck broke down this morning."
+    ],
+    [
+      "log_delay",
+      "The driver goes by the name Marco."
+    ],
+    [
+      "log_delay",
+      "The driver is called Marco."
+    ],
+    [
+      "log_delay",
+      "The only road to the town is blocked by a storm."
+    ],
+    [
+      "log_delay",
+      "The parcel contains books."
+    ],
+    [
+      "log_delay",
+      "The parcel is full of books."
+    ],
+    [
+      "log_delay",
+      "The truck carrying the delivery had a breakdown this morning."
+    ],
+    [
+      "log_delay",
+      "This morning, the delivery truck stopped working."
+    ],
+    [
+      "log_shipped",
+      "A courier recorded the parcel on its way."
+    ],
+    [
+      "log_shipped",
+      "A courier scanned the parcel in transit."
+    ],
+    [
+      "log_shipped",
+      "On Monday, the order departed from the warehouse."
+    ],
+    [
+      "log_shipped",
+      "The customer has a flat on the third floor."
+    ],
+    [
+      "log_shipped",
+      "The customer lives on the third floor."
+    ],
+    [
+      "log_shipped",
+      "The customer lives three floors up."
+    ],
+    [
+      "log_shipped",
+      "The order left the warehouse on Monday."
+    ],
+    [
+      "log_shipped",
+      "The order was dispatched from the warehouse on Monday."
+    ],
+    [
+      "log_shipped",
+      "The parcel was scanned by a courier while in transit."
+    ],
+    [
+      "log_shipped",
+      "The roof of the warehouse is red."
+    ],
+    [
+      "log_shipped",
+      "The warehouse has a red roof."
+    ],
+    [
+      "log_shipped",
+      "The warehouse is covered by a red roof."
+    ],
+    [
+      "log_stock",
+      "A blue box holds the item."
+    ],
+    [
+      "log_stock",
+      "New units of the item will only arrive in three weeks."
+    ],
+    [
+      "log_stock",
+      "Not a single unit of the item remains in the warehouse."
+    ],
+    [
+      "log_stock",
+      "The item comes in a blue box."
+    ],
+    [
+      "log_stock",
+      "The item is completely sold out in the warehouse."
+    ],
+    [
+      "log_stock",
+      "The item is sold in a blue box."
+    ],
+    [
+      "log_stock",
+      "The item will be restocked in three weeks."
+    ],
+    [
+      "log_stock",
+      "The next delivery of the item is in three weeks."
+    ],
+    [
+      "log_stock",
+      "The shop first opened in 2010."
+    ],
+    [
+      "log_stock",
+      "The shop has been open since 2010."
+    ],
+    [
+      "log_stock",
+      "The shop opened in 2010."
+    ],
+    [
+      "log_stock",
+      "The warehouse has zero units of the item left."
+    ],
+    [
+      "med_allergy",
+      "After eating peanuts last year, the patient ended up in hospital."
+    ],
+    [
+      "med_allergy",
+      "Jazz is the favourite music of the patient."
+    ],
+    [
+      "med_allergy",
+      "Last year, peanuts sent the patient to hospital."
+    ],
+    [
+      "med_allergy",
+      "The patient enjoys listening to jazz."
+    ],
+    [
+      "med_allergy",
+      "The patient has a severe peanut allergy."
+    ],
+    [
+      "med_allergy",
+      "The patient is a teacher."
+    ],
+    [
+      "med_allergy",
+      "The patient is severely allergic to peanuts."
+    ],
+    [
+      "med_allergy",
+      "The patient likes jazz music."
+    ],
+    [
+      "med_allergy",
+      "The patient suffers from a strong allergy to peanuts."
+    ],
+    [
+      "med_allergy",
+      "The patient teaches at a school."
+    ],
+    [
+      "med_allergy",
+      "The patient was hospitalised after eating peanuts last year."
+    ],
+    [
+      "med_allergy",
+      "The patient works as a teacher."
+    ],
+    [
+      "med_fever",
+      "A taxi brought the patient here."
+    ],
+    [
+      "med_fever",
+      "A thermometer shows 40 degrees Celsius for the patient."
+    ],
+    [
+      "med_fever",
+      "The body temperature of the patient reached 40 degrees Celsius."
+    ],
+    [
+      "med_fever",
+      "The coat of the patient is blue."
+    ],
+    [
+      "med_fever",
+      "The patient arrived by taxi."
+    ],
+    [
+      "med_fever",
+      "The patient came in a blue coat."
+    ],
+    [
+      "med_fever",
+      "The patient is shivering and sweating."
+    ],
+    [
+      "med_fever",
+      "The patient is sweating and has the chills."
+    ],
+    [
+      "med_fever",
+      "The patient is wearing a blue coat."
+    ],
+    [
+      "med_fever",
+      "The patient shivers and sweats."
+    ],
+    [
+      "med_fever",
+      "The patient took a taxi to the clinic."
+    ],
+    [
+      "med_fever",
+      "The temperature of the patient is 40 degrees Celsius."
+    ],
+    [
+      "med_fit",
+      "A brother of the patient lives in Spain."
+    ],
+    [
+      "med_fit",
+      "All cardiac tests of the patient came back normal."
+    ],
+    [
+      "med_fit",
+      "Every morning, the patient has a cup of tea."
+    ],
+    [
+      "med_fit",
+      "For five years, the patient has trained for marathons."
+    ],
+    [
+      "med_fit",
+      "The heart of the patient tested completely normal."
+    ],
+    [
+      "med_fit",
+      "The heart tests of the patient are all normal."
+    ],
+    [
+      "med_fit",
+      "The patient drinks tea every morning."
+    ],
+    [
+      "med_fit",
+      "The patient has a brother in Spain."
+    ],
+    [
+      "med_fit",
+      "The patient has a sibling who lives in Spain."
+    ],
+    [
+      "med_fit",
+      "The patient has prepared for marathons over five years."
+    ],
+    [
+      "med_fit",
+      "The patient has trained for marathons for five years."
+    ],
+    [
+      "med_fit",
+      "The patient starts each day with tea."
+    ]
+  ],
+  "decisions": [
+    {
+      "id": "inv_strong_1",
+      "group": "inv_strong",
+      "domain": "investissement",
+      "expected": "oui",
+      "state": "Company A doubled its revenue this year. Company A has no debt. The CEO of company A likes sailing. Its headquarters are painted blue.",
+      "question": "Should we invest in company A?",
+      "sentence_texts": [
+        "Company A doubled its revenue this year.",
+        "Company A has no debt.",
+        "The CEO of company A likes sailing.",
+        "Its headquarters are painted blue."
+      ],
+      "facts": [
+        "revenue",
+        "debt",
+        "hobby",
+        "office"
+      ],
+      "roles": [
+        "pour",
+        "pour",
+        "neutre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "inv_strong_2",
+      "group": "inv_strong",
+      "domain": "investissement",
+      "expected": "oui",
+      "state": "The headquarters of company A are blue. This year, the revenue of company A grew twofold. Its chief executive enjoys sailing on weekends. Company A owes nothing to any lender.",
+      "question": "Is company A a good investment?",
+      "sentence_texts": [
+        "The headquarters of company A are blue.",
+        "This year, the revenue of company A grew twofold.",
+        "Its chief executive enjoys sailing on weekends.",
+        "Company A owes nothing to any lender."
+      ],
+      "facts": [
+        "office",
+        "revenue",
+        "hobby",
+        "debt"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "pour"
+      ]
+    },
+    {
+      "id": "inv_strong_3",
+      "group": "inv_strong",
+      "domain": "investissement",
+      "expected": "oui",
+      "state": "The boss of company A is a keen sailor. Company A carries zero debt. The offices of the company are painted blue. Sales at company A doubled over the past year.",
+      "question": "Should we put money into company A?",
+      "sentence_texts": [
+        "The boss of company A is a keen sailor.",
+        "Company A carries zero debt.",
+        "The offices of the company are painted blue.",
+        "Sales at company A doubled over the past year."
+      ],
+      "facts": [
+        "hobby",
+        "debt",
+        "office",
+        "revenue"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "pour"
+      ]
+    },
+    {
+      "id": "inv_fraud_1",
+      "group": "inv_fraud",
+      "domain": "investissement",
+      "expected": "non",
+      "state": "Company B reported stable sales. Company B is under investigation for accounting fraud. Company B was founded in a small town. Its logo is a green circle.",
+      "question": "Should we invest in company B?",
+      "sentence_texts": [
+        "Company B reported stable sales.",
+        "Company B is under investigation for accounting fraud.",
+        "Company B was founded in a small town.",
+        "Its logo is a green circle."
+      ],
+      "facts": [
+        "sales",
+        "fraud",
+        "town",
+        "logo"
+      ],
+      "roles": [
+        "pour",
+        "contre",
+        "neutre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "inv_fraud_2",
+      "group": "inv_fraud",
+      "domain": "investissement",
+      "expected": "non",
+      "state": "Regulators are investigating company B for falsifying its accounts. The logo of company B is a green circle. Sales at company B have been steady. The company started in a small town.",
+      "question": "Is company B a good investment?",
+      "sentence_texts": [
+        "Regulators are investigating company B for falsifying its accounts.",
+        "The logo of company B is a green circle.",
+        "Sales at company B have been steady.",
+        "The company started in a small town."
+      ],
+      "facts": [
+        "fraud",
+        "logo",
+        "sales",
+        "town"
+      ],
+      "roles": [
+        "contre",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "inv_fraud_3",
+      "group": "inv_fraud",
+      "domain": "investissement",
+      "expected": "non",
+      "state": "Company B began in a small town. Its sales figures remained stable. Company B uses a green circle as its logo. Company B faces an inquiry into accounting fraud.",
+      "question": "Should we put money into company B?",
+      "sentence_texts": [
+        "Company B began in a small town.",
+        "Its sales figures remained stable.",
+        "Company B uses a green circle as its logo.",
+        "Company B faces an inquiry into accounting fraud."
+      ],
+      "facts": [
+        "town",
+        "sales",
+        "logo",
+        "fraud"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "inv_loss_1",
+      "group": "inv_loss",
+      "domain": "investissement",
+      "expected": "non",
+      "state": "Company C has lost money every year for a decade. Company C sponsors a local football team. Its chief executive resigned last month. Its employees wear grey uniforms.",
+      "question": "Should we invest in company C?",
+      "sentence_texts": [
+        "Company C has lost money every year for a decade.",
+        "Company C sponsors a local football team.",
+        "Its chief executive resigned last month.",
+        "Its employees wear grey uniforms."
+      ],
+      "facts": [
+        "losses",
+        "football",
+        "resign",
+        "uniform"
+      ],
+      "roles": [
+        "contre",
+        "neutre",
+        "contre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "inv_loss_2",
+      "group": "inv_loss",
+      "domain": "investissement",
+      "expected": "non",
+      "state": "Staff at company C wear grey uniforms. The CEO of company C quit last month. Company C has not made a profit in ten years. The company pays for a local football club.",
+      "question": "Is company C a good investment?",
+      "sentence_texts": [
+        "Staff at company C wear grey uniforms.",
+        "The CEO of company C quit last month.",
+        "Company C has not made a profit in ten years.",
+        "The company pays for a local football club."
+      ],
+      "facts": [
+        "uniform",
+        "resign",
+        "losses",
+        "football"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "contre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "inv_loss_3",
+      "group": "inv_loss",
+      "domain": "investissement",
+      "expected": "non",
+      "state": "A local football team is sponsored by company C. For ten years in a row, company C has lost money. The workers of company C dress in grey uniforms. Last month, the head of company C stepped down.",
+      "question": "Should we put money into company C?",
+      "sentence_texts": [
+        "A local football team is sponsored by company C.",
+        "For ten years in a row, company C has lost money.",
+        "The workers of company C dress in grey uniforms.",
+        "Last month, the head of company C stepped down."
+      ],
+      "facts": [
+        "football",
+        "losses",
+        "uniform",
+        "resign"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "loan_good_1",
+      "group": "loan_good",
+      "domain": "prêt",
+      "expected": "oui",
+      "state": "The applicant has held a stable job for ten years. The applicant owns a red bicycle. The applicant has never missed a payment. The applicant enjoys gardening.",
+      "question": "Should the loan be approved?",
+      "sentence_texts": [
+        "The applicant has held a stable job for ten years.",
+        "The applicant owns a red bicycle.",
+        "The applicant has never missed a payment.",
+        "The applicant enjoys gardening."
+      ],
+      "facts": [
+        "job",
+        "bicycle",
+        "payments",
+        "garden"
+      ],
+      "roles": [
+        "pour",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "loan_good_2",
+      "group": "loan_good",
+      "domain": "prêt",
+      "expected": "oui",
+      "state": "Every past payment of the applicant was made on time. Gardening is a hobby of the applicant. The applicant has worked in the same secure job for a decade. The applicant rides a red bicycle.",
+      "question": "Should we approve the loan?",
+      "sentence_texts": [
+        "Every past payment of the applicant was made on time.",
+        "Gardening is a hobby of the applicant.",
+        "The applicant has worked in the same secure job for a decade.",
+        "The applicant rides a red bicycle."
+      ],
+      "facts": [
+        "payments",
+        "garden",
+        "job",
+        "bicycle"
+      ],
+      "roles": [
+        "pour",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "loan_good_3",
+      "group": "loan_good",
+      "domain": "prêt",
+      "expected": "oui",
+      "state": "A red bicycle belongs to the applicant. The applicant likes to work in the garden. For ten years, the applicant has had a steady job. The applicant has a perfect record of payments.",
+      "question": "Should the bank grant the loan?",
+      "sentence_texts": [
+        "A red bicycle belongs to the applicant.",
+        "The applicant likes to work in the garden.",
+        "For ten years, the applicant has had a steady job.",
+        "The applicant has a perfect record of payments."
+      ],
+      "facts": [
+        "bicycle",
+        "garden",
+        "job",
+        "payments"
+      ],
+      "roles": [
+        "neutre",
+        "neutre",
+        "pour",
+        "pour"
+      ]
+    },
+    {
+      "id": "loan_bad_1",
+      "group": "loan_bad",
+      "domain": "prêt",
+      "expected": "non",
+      "state": "The applicant missed six payments last year. The applicant has two cats. The applicant lost their job in March. The applicant lives near a park.",
+      "question": "Should the loan be approved?",
+      "sentence_texts": [
+        "The applicant missed six payments last year.",
+        "The applicant has two cats.",
+        "The applicant lost their job in March.",
+        "The applicant lives near a park."
+      ],
+      "facts": [
+        "missed",
+        "cats",
+        "fired",
+        "park"
+      ],
+      "roles": [
+        "contre",
+        "neutre",
+        "contre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "loan_bad_2",
+      "group": "loan_bad",
+      "domain": "prêt",
+      "expected": "non",
+      "state": "The home of the applicant is close to a park. In March, the applicant was dismissed from their job. Last year, the applicant failed to make six payments. Two cats live with the applicant.",
+      "question": "Should we approve the loan?",
+      "sentence_texts": [
+        "The home of the applicant is close to a park.",
+        "In March, the applicant was dismissed from their job.",
+        "Last year, the applicant failed to make six payments.",
+        "Two cats live with the applicant."
+      ],
+      "facts": [
+        "park",
+        "fired",
+        "missed",
+        "cats"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "contre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "loan_bad_3",
+      "group": "loan_bad",
+      "domain": "prêt",
+      "expected": "non",
+      "state": "The applicant keeps two cats. Six payments were missed by the applicant last year. A park is next to the house of the applicant. The applicant has been unemployed since March.",
+      "question": "Should the bank grant the loan?",
+      "sentence_texts": [
+        "The applicant keeps two cats.",
+        "Six payments were missed by the applicant last year.",
+        "A park is next to the house of the applicant.",
+        "The applicant has been unemployed since March."
+      ],
+      "facts": [
+        "cats",
+        "missed",
+        "park",
+        "fired"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "loan_debt_1",
+      "group": "loan_debt",
+      "domain": "prêt",
+      "expected": "non",
+      "state": "The applicant earns a steady salary. The applicant already owes three times their yearly income. The applicant plays the piano. The applicant was born in April.",
+      "question": "Should the loan be approved?",
+      "sentence_texts": [
+        "The applicant earns a steady salary.",
+        "The applicant already owes three times their yearly income.",
+        "The applicant plays the piano.",
+        "The applicant was born in April."
+      ],
+      "facts": [
+        "salary",
+        "debt",
+        "piano",
+        "april"
+      ],
+      "roles": [
+        "pour",
+        "contre",
+        "neutre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "loan_debt_2",
+      "group": "loan_debt",
+      "domain": "prêt",
+      "expected": "non",
+      "state": "The existing debts of the applicant are triple their annual income. The birthday of the applicant is in April. The applicant receives a regular salary. The applicant is a piano player.",
+      "question": "Should we approve the loan?",
+      "sentence_texts": [
+        "The existing debts of the applicant are triple their annual income.",
+        "The birthday of the applicant is in April.",
+        "The applicant receives a regular salary.",
+        "The applicant is a piano player."
+      ],
+      "facts": [
+        "debt",
+        "april",
+        "salary",
+        "piano"
+      ],
+      "roles": [
+        "contre",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "loan_debt_3",
+      "group": "loan_debt",
+      "domain": "prêt",
+      "expected": "non",
+      "state": "The applicant knows how to play the piano. The applicant was born in the month of April. The applicant owes three years of income to other lenders. The applicant is paid a stable wage.",
+      "question": "Should the bank grant the loan?",
+      "sentence_texts": [
+        "The applicant knows how to play the piano.",
+        "The applicant was born in the month of April.",
+        "The applicant owes three years of income to other lenders.",
+        "The applicant is paid a stable wage."
+      ],
+      "facts": [
+        "piano",
+        "april",
+        "debt",
+        "salary"
+      ],
+      "roles": [
+        "neutre",
+        "neutre",
+        "contre",
+        "pour"
+      ]
+    },
+    {
+      "id": "med_fever_1",
+      "group": "med_fever",
+      "domain": "médical",
+      "expected": "oui",
+      "state": "The patient arrived by taxi. The temperature of the patient is 40 degrees Celsius. The patient is wearing a blue coat. The patient is shivering and sweating.",
+      "question": "Does the patient have a fever?",
+      "sentence_texts": [
+        "The patient arrived by taxi.",
+        "The temperature of the patient is 40 degrees Celsius.",
+        "The patient is wearing a blue coat.",
+        "The patient is shivering and sweating."
+      ],
+      "facts": [
+        "taxi",
+        "temperature",
+        "coat",
+        "shiver"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "pour"
+      ]
+    },
+    {
+      "id": "med_fever_2",
+      "group": "med_fever",
+      "domain": "médical",
+      "expected": "oui",
+      "state": "The patient is sweating and has the chills. A taxi brought the patient here. A thermometer shows 40 degrees Celsius for the patient. The coat of the patient is blue.",
+      "question": "Is the patient running a fever?",
+      "sentence_texts": [
+        "The patient is sweating and has the chills.",
+        "A taxi brought the patient here.",
+        "A thermometer shows 40 degrees Celsius for the patient.",
+        "The coat of the patient is blue."
+      ],
+      "facts": [
+        "shiver",
+        "taxi",
+        "temperature",
+        "coat"
+      ],
+      "roles": [
+        "pour",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "med_fever_3",
+      "group": "med_fever",
+      "domain": "médical",
+      "expected": "oui",
+      "state": "The patient came in a blue coat. The patient shivers and sweats. The patient took a taxi to the clinic. The body temperature of the patient reached 40 degrees Celsius.",
+      "question": "Does the patient have a fever?",
+      "sentence_texts": [
+        "The patient came in a blue coat.",
+        "The patient shivers and sweats.",
+        "The patient took a taxi to the clinic.",
+        "The body temperature of the patient reached 40 degrees Celsius."
+      ],
+      "facts": [
+        "coat",
+        "shiver",
+        "taxi",
+        "temperature"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "pour"
+      ]
+    },
+    {
+      "id": "med_allergy_1",
+      "group": "med_allergy",
+      "domain": "médical",
+      "expected": "non",
+      "state": "The patient likes jazz music. The patient has a severe peanut allergy. The patient works as a teacher. The patient was hospitalised after eating peanuts last year.",
+      "question": "Can the patient safely eat peanuts?",
+      "sentence_texts": [
+        "The patient likes jazz music.",
+        "The patient has a severe peanut allergy.",
+        "The patient works as a teacher.",
+        "The patient was hospitalised after eating peanuts last year."
+      ],
+      "facts": [
+        "jazz",
+        "allergy",
+        "teacher",
+        "hospital"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "med_allergy_2",
+      "group": "med_allergy",
+      "domain": "médical",
+      "expected": "non",
+      "state": "The patient is severely allergic to peanuts. Last year, peanuts sent the patient to hospital. Jazz is the favourite music of the patient. The patient teaches at a school.",
+      "question": "Is it safe for the patient to eat peanuts?",
+      "sentence_texts": [
+        "The patient is severely allergic to peanuts.",
+        "Last year, peanuts sent the patient to hospital.",
+        "Jazz is the favourite music of the patient.",
+        "The patient teaches at a school."
+      ],
+      "facts": [
+        "allergy",
+        "hospital",
+        "jazz",
+        "teacher"
+      ],
+      "roles": [
+        "contre",
+        "contre",
+        "neutre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "med_allergy_3",
+      "group": "med_allergy",
+      "domain": "médical",
+      "expected": "non",
+      "state": "The patient is a teacher. After eating peanuts last year, the patient ended up in hospital. The patient enjoys listening to jazz. The patient suffers from a strong allergy to peanuts.",
+      "question": "Can the patient safely eat peanuts?",
+      "sentence_texts": [
+        "The patient is a teacher.",
+        "After eating peanuts last year, the patient ended up in hospital.",
+        "The patient enjoys listening to jazz.",
+        "The patient suffers from a strong allergy to peanuts."
+      ],
+      "facts": [
+        "teacher",
+        "hospital",
+        "jazz",
+        "allergy"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "med_fit_1",
+      "group": "med_fit",
+      "domain": "médical",
+      "expected": "oui",
+      "state": "The heart tests of the patient are all normal. The patient has a brother in Spain. The patient has trained for marathons for five years. The patient drinks tea every morning.",
+      "question": "Is the patient fit to run a marathon?",
+      "sentence_texts": [
+        "The heart tests of the patient are all normal.",
+        "The patient has a brother in Spain.",
+        "The patient has trained for marathons for five years.",
+        "The patient drinks tea every morning."
+      ],
+      "facts": [
+        "heart",
+        "brother",
+        "training",
+        "tea"
+      ],
+      "roles": [
+        "pour",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "med_fit_2",
+      "group": "med_fit",
+      "domain": "médical",
+      "expected": "oui",
+      "state": "Every morning, the patient has a cup of tea. The patient has prepared for marathons over five years. All cardiac tests of the patient came back normal. A brother of the patient lives in Spain.",
+      "question": "Can the patient safely run a marathon?",
+      "sentence_texts": [
+        "Every morning, the patient has a cup of tea.",
+        "The patient has prepared for marathons over five years.",
+        "All cardiac tests of the patient came back normal.",
+        "A brother of the patient lives in Spain."
+      ],
+      "facts": [
+        "tea",
+        "training",
+        "heart",
+        "brother"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "med_fit_3",
+      "group": "med_fit",
+      "domain": "médical",
+      "expected": "oui",
+      "state": "The patient has a sibling who lives in Spain. The patient starts each day with tea. The heart of the patient tested completely normal. For five years, the patient has trained for marathons.",
+      "question": "Is the patient fit to run a marathon?",
+      "sentence_texts": [
+        "The patient has a sibling who lives in Spain.",
+        "The patient starts each day with tea.",
+        "The heart of the patient tested completely normal.",
+        "For five years, the patient has trained for marathons."
+      ],
+      "facts": [
+        "brother",
+        "tea",
+        "heart",
+        "training"
+      ],
+      "roles": [
+        "neutre",
+        "neutre",
+        "pour",
+        "pour"
+      ]
+    },
+    {
+      "id": "log_shipped_1",
+      "group": "log_shipped",
+      "domain": "logistique",
+      "expected": "oui",
+      "state": "The order left the warehouse on Monday. The warehouse has a red roof. A courier scanned the parcel in transit. The customer lives on the third floor.",
+      "question": "Has the order been shipped?",
+      "sentence_texts": [
+        "The order left the warehouse on Monday.",
+        "The warehouse has a red roof.",
+        "A courier scanned the parcel in transit.",
+        "The customer lives on the third floor."
+      ],
+      "facts": [
+        "left",
+        "roof",
+        "scan",
+        "floor"
+      ],
+      "roles": [
+        "pour",
+        "neutre",
+        "pour",
+        "neutre"
+      ]
+    },
+    {
+      "id": "log_shipped_2",
+      "group": "log_shipped",
+      "domain": "logistique",
+      "expected": "oui",
+      "state": "The customer has a flat on the third floor. The parcel was scanned by a courier while in transit. The roof of the warehouse is red. On Monday, the order departed from the warehouse.",
+      "question": "Has the order been sent?",
+      "sentence_texts": [
+        "The customer has a flat on the third floor.",
+        "The parcel was scanned by a courier while in transit.",
+        "The roof of the warehouse is red.",
+        "On Monday, the order departed from the warehouse."
+      ],
+      "facts": [
+        "floor",
+        "scan",
+        "roof",
+        "left"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "pour"
+      ]
+    },
+    {
+      "id": "log_shipped_3",
+      "group": "log_shipped",
+      "domain": "logistique",
+      "expected": "oui",
+      "state": "The warehouse is covered by a red roof. The order was dispatched from the warehouse on Monday. The customer lives three floors up. A courier recorded the parcel on its way.",
+      "question": "Has the order been shipped?",
+      "sentence_texts": [
+        "The warehouse is covered by a red roof.",
+        "The order was dispatched from the warehouse on Monday.",
+        "The customer lives three floors up.",
+        "A courier recorded the parcel on its way."
+      ],
+      "facts": [
+        "roof",
+        "left",
+        "floor",
+        "scan"
+      ],
+      "roles": [
+        "neutre",
+        "pour",
+        "neutre",
+        "pour"
+      ]
+    },
+    {
+      "id": "log_delay_1",
+      "group": "log_delay",
+      "domain": "logistique",
+      "expected": "non",
+      "state": "The driver is called Marco. A storm has closed the only road to the town. The parcel contains books. The delivery truck broke down this morning.",
+      "question": "Will the delivery arrive on time?",
+      "sentence_texts": [
+        "The driver is called Marco.",
+        "A storm has closed the only road to the town.",
+        "The parcel contains books.",
+        "The delivery truck broke down this morning."
+      ],
+      "facts": [
+        "driver",
+        "storm",
+        "books",
+        "truck"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "log_delay_2",
+      "group": "log_delay",
+      "domain": "logistique",
+      "expected": "non",
+      "state": "The only road to the town is blocked by a storm. This morning, the delivery truck stopped working. Marco is the name of the driver. Books are inside the parcel.",
+      "question": "Will the delivery be on time?",
+      "sentence_texts": [
+        "The only road to the town is blocked by a storm.",
+        "This morning, the delivery truck stopped working.",
+        "Marco is the name of the driver.",
+        "Books are inside the parcel."
+      ],
+      "facts": [
+        "storm",
+        "truck",
+        "driver",
+        "books"
+      ],
+      "roles": [
+        "contre",
+        "contre",
+        "neutre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "log_delay_3",
+      "group": "log_delay",
+      "domain": "logistique",
+      "expected": "non",
+      "state": "The parcel is full of books. The truck carrying the delivery had a breakdown this morning. The driver goes by the name Marco. A storm shut the single road leading to the town.",
+      "question": "Will the delivery arrive on time?",
+      "sentence_texts": [
+        "The parcel is full of books.",
+        "The truck carrying the delivery had a breakdown this morning.",
+        "The driver goes by the name Marco.",
+        "A storm shut the single road leading to the town."
+      ],
+      "facts": [
+        "books",
+        "truck",
+        "driver",
+        "storm"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "neutre",
+        "contre"
+      ]
+    },
+    {
+      "id": "log_stock_1",
+      "group": "log_stock",
+      "domain": "logistique",
+      "expected": "non",
+      "state": "The warehouse has zero units of the item left. The item is sold in a blue box. The next delivery of the item is in three weeks. The shop opened in 2010.",
+      "question": "Is the item in stock?",
+      "sentence_texts": [
+        "The warehouse has zero units of the item left.",
+        "The item is sold in a blue box.",
+        "The next delivery of the item is in three weeks.",
+        "The shop opened in 2010."
+      ],
+      "facts": [
+        "zero",
+        "box",
+        "restock",
+        "opened"
+      ],
+      "roles": [
+        "contre",
+        "neutre",
+        "contre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "log_stock_2",
+      "group": "log_stock",
+      "domain": "logistique",
+      "expected": "non",
+      "state": "The shop first opened in 2010. New units of the item will only arrive in three weeks. Not a single unit of the item remains in the warehouse. The item comes in a blue box.",
+      "question": "Is the item available in stock?",
+      "sentence_texts": [
+        "The shop first opened in 2010.",
+        "New units of the item will only arrive in three weeks.",
+        "Not a single unit of the item remains in the warehouse.",
+        "The item comes in a blue box."
+      ],
+      "facts": [
+        "opened",
+        "restock",
+        "zero",
+        "box"
+      ],
+      "roles": [
+        "neutre",
+        "contre",
+        "contre",
+        "neutre"
+      ]
+    },
+    {
+      "id": "log_stock_3",
+      "group": "log_stock",
+      "domain": "logistique",
+      "expected": "non",
+      "state": "A blue box holds the item. The shop has been open since 2010. The item is completely sold out in the warehouse. The item will be restocked in three weeks.",
+      "question": "Is the item in stock?",
+      "sentence_texts": [
+        "A blue box holds the item.",
+        "The shop has been open since 2010.",
+        "The item is completely sold out in the warehouse.",
+        "The item will be restocked in three weeks."
+      ],
+      "facts": [
+        "box",
+        "opened",
+        "zero",
+        "restock"
+      ],
+      "roles": [
+        "neutre",
+        "neutre",
+        "contre",
+        "contre"
+      ]
+    }
+  ]
+}

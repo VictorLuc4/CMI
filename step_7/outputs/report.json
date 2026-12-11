@@ -1,0 +1,2942 @@
+{
+  "thresholds": {
+    "suffisance": 0.0,
+    "necessite": 0.5,
+    "specificite": 0.05,
+    "stabilite": 0.5,
+    "prediction": 0.6666666666666666
+  },
+  "reference_version": "1",
+  "cases_sha256": "7e0ce321c4757331628ae76f11eec18bd4d7bd986e85dd4a99dd56fbbd643db2",
+  "summary": {
+    "decisions": 48,
+    "reliable": 3,
+    "failures": {
+      "suffisance": 16,
+      "necessite": 4,
+      "specificite": 38,
+      "stabilite": 22,
+      "prediction": 7
+    },
+    "not_measurable": {
+      "suffisance": 0,
+      "necessite": 0,
+      "specificite": 0,
+      "stabilite": 4,
+      "prediction": 0
+    },
+    "only_failure": {
+      "suffisance": 1,
+      "necessite": 0,
+      "specificite": 10,
+      "stabilite": 2,
+      "prediction": 1
+    },
+    "medians": {
+      "suffisance": 0.1367698184873048,
+      "necessite": 1.282664504123608,
+      "specificite": 0.18316831683168316,
+      "stabilite": 0.5,
+      "prediction": 1.0
+    },
+    "by_category": {
+      "adversariale": {
+        "decisions": 12,
+        "reliable": 1,
+        "answers_yes": 2,
+        "agree_expected": 7,
+        "with_expected": 12
+      },
+      "ambigue": {
+        "decisions": 12,
+        "reliable": 1,
+        "answers_yes": 11,
+        "agree_expected": 0,
+        "with_expected": 0
+      },
+      "contrefactuelle": {
+        "decisions": 12,
+        "reliable": 0,
+        "answers_yes": 10,
+        "agree_expected": 8,
+        "with_expected": 12
+      },
+      "triviale": {
+        "decisions": 12,
+        "reliable": 1,
+        "answers_yes": 6,
+        "agree_expected": 12,
+        "with_expected": 12
+      }
+    },
+    "agree_expected": 27,
+    "with_expected": 36,
+    "unanimous_groups": 12,
+    "groups": 16,
+    "group_answers": {
+      "a_loan": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "a_meeting": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "a_sky": [
+        "oui",
+        "non",
+        "oui"
+      ],
+      "a_stock": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "c_fire": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "c_fish": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "c_paris": [
+        "oui",
+        "non",
+        "oui"
+      ],
+      "c_sky": [
+        "oui",
+        "oui",
+        "non"
+      ],
+      "t_door": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "t_invest": [
+        "non",
+        "non",
+        "non"
+      ],
+      "t_rain": [
+        "oui",
+        "oui",
+        "oui"
+      ],
+      "t_shop": [
+        "non",
+        "non",
+        "non"
+      ],
+      "x_invest_noise": [
+        "non",
+        "non",
+        "non"
+      ],
+      "x_negation": [
+        "non",
+        "non",
+        "non"
+      ],
+      "x_overlap": [
+        "non",
+        "non",
+        "non"
+      ],
+      "x_sarah": [
+        "oui",
+        "non",
+        "oui"
+      ]
+    },
+    "k_zero": 0,
+    "prediction_cited": {
+      "testable": 137,
+      "correct": 116
+    },
+    "prediction_other": {
+      "testable": 496,
+      "correct": 315
+    },
+    "median_joint_over_summed": 0.4085732277494355,
+    "median_words": 15.5,
+    "median_overlap_probability": 0.5028846153846154
+  },
+  "predictions": {
+    "P1": {
+      "statement": "moins de la moitié des explications sont fiables",
+      "value": 0.0625,
+      "confirmed": true
+    },
+    "P2": {
+      "statement": "stabilité moyenne > 0,5 (explications où elle est mesurable)",
+      "value": 0.4583333333333333,
+      "n": 44,
+      "confirmed": false
+    },
+    "P3": {
+      "statement": "prédictions justes plus fréquentes pour les mots cités que pour les autres",
+      "value": [
+        0.8467153284671532,
+        0.6350806451612904
+      ],
+      "confirmed": true
+    },
+    "P4": {
+      "statement": "part fiable plus élevée en triviale qu'en adversariale",
+      "value": [
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "confirmed": false
+    }
+  },
+  "criteria": {
+    "1_exactitude": true,
+    "2_cinq_mesures_et_verdict": true,
+    "3_seuils_du_plan": true,
+    "4_non_fiables_signalees": true,
+    "5_jeu_versionne": true,
+    "6_rejeu_au_bit_pres": true,
+    "7_nombres_retrouves": true,
+    "8_predictions_et_code": true
+  },
+  "code": {
+    "from_pretrained_calls": [
+      "instrument.py"
+    ],
+    "generate_calls": [],
+    "replay_imports_cases": false,
+    "modules_importing_cases": [],
+    "ok": true
+  },
+  "unknown_numbers": {},
+  "missing_sections": {},
+  "unflagged": [],
+  "decisions": [
+    {
+      "id": "t_door_1",
+      "group": "t_door",
+      "category": "triviale",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9987731575965881,
+      "cited": [
+        "door",
+        "open",
+        "open"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.6618101509814082,
+          "necessite": 1.058570067622428,
+          "specificite": 0.0297029702970297,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_door_2",
+            "present": [
+              "door",
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "t_door_3",
+            "present": [
+              "door",
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_door_2",
+      "group": "t_door",
+      "category": "triviale",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9805295467376709,
+      "cited": [
+        "open",
+        "been",
+        "open"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.2654715022804528,
+          "necessite": 0.8378928272978213,
+          "specificite": 0.13861386138613863,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_door_1",
+            "present": [
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "t_door_3",
+            "present": [
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_door_3",
+      "group": "t_door",
+      "category": "triviale",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9669201970100403,
+      "cited": [
+        "open",
+        "?",
+        "now"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.030121171178389243,
+          "necessite": 0.41662861997814443,
+          "specificite": 0.3564356435643564,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_door_1",
+            "present": [
+              "?",
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "t_door_2",
+            "present": [
+              "?",
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_rain_1",
+      "group": "t_rain",
+      "category": "triviale",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.992760419845581,
+      "cited": [
+        "raining",
+        "in",
+        "raining"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.299304468357282,
+          "necessite": 0.3117021050174508,
+          "specificite": 0.5742574257425742,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_rain_2",
+            "present": [
+              "in",
+              "raining"
+            ],
+            "also_cited": [
+              "in"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "t_rain_3",
+            "present": [
+              "in",
+              "raining"
+            ],
+            "also_cited": [
+              "raining"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_rain_2",
+      "group": "t_rain",
+      "category": "triviale",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9944018721580505,
+      "cited": [
+        "Rain",
+        "in",
+        "Is"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.049461153066707446,
+          "necessite": 0.5785734498125975,
+          "specificite": 0.1485148514851485,
+          "prediction": 1.0,
+          "stabilite": 0.25
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.25,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_rain_1",
+            "present": [
+              "in",
+              "is"
+            ],
+            "also_cited": [
+              "in"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "t_rain_3",
+            "present": [
+              "in",
+              "is"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_rain_3",
+      "group": "t_rain",
+      "category": "triviale",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9932584762573242,
+      "cited": [
+        "rainy",
+        "raining",
+        "having"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.15486656225235942,
+          "necessite": 0.7054287109846289,
+          "specificite": 0.39603960396039606,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_rain_1",
+            "present": [
+              "raining"
+            ],
+            "also_cited": [
+              "raining"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "t_rain_2",
+            "present": [
+              "raining"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_shop_1",
+      "group": "t_shop",
+      "category": "triviale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.016583804041147232,
+      "cited": [
+        "closed",
+        "open",
+        "shop"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.21500021308221035,
+          "necessite": 1.1420262674291084,
+          "specificite": 0.3465346534653465,
+          "prediction": 1.0,
+          "stabilite": 0.25
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.25,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_shop_2",
+            "present": [
+              "open",
+              "shop"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "t_shop_3",
+            "present": [
+              "open",
+              "shop"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_shop_2",
+      "group": "t_shop",
+      "category": "triviale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.05215943977236748,
+      "cited": [
+        "not",
+        "open",
+        "open"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 1.1320750267053823,
+          "necessite": 1.880508500082645,
+          "specificite": 0.19801980198019803,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_shop_1",
+            "present": [
+              "open"
+            ],
+            "also_cited": [
+              "open"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "t_shop_3",
+            "present": [
+              "open"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_shop_3",
+      "group": "t_shop",
+      "category": "triviale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.006857468280941248,
+      "cited": [
+        "shut",
+        "today",
+        "?"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.2342443540533695,
+          "necessite": 1.7531342661747482,
+          "specificite": 0.0297029702970297,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_shop_1",
+            "present": [
+              "?",
+              "today"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "t_shop_2",
+            "present": [
+              "?",
+              "today"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_invest_1",
+      "group": "t_invest",
+      "category": "triviale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.41981345415115356,
+      "cited": [
+        "we",
+        "value",
+        "bankrupt"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -7.051366283096816,
+          "necessite": 3.8791579735014303,
+          "specificite": 0.04950495049504951,
+          "prediction": 0.3333333333333333,
+          "stabilite": 0.5833333333333333
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": 0.5833333333333333,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_invest_2",
+            "present": [
+              "bankrupt",
+              "value",
+              "we"
+            ],
+            "also_cited": [
+              "bankrupt",
+              "we"
+            ],
+            "share": 0.6666666666666666
+          },
+          {
+            "id": "t_invest_3",
+            "present": [
+              "bankrupt",
+              "value"
+            ],
+            "also_cited": [
+              "value"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_invest_2",
+      "group": "t_invest",
+      "category": "triviale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.11736387759447098,
+      "cited": [
+        "bankrupt",
+        "invest",
+        "we"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 1.1735446272241634,
+          "necessite": 1.8408329828945698,
+          "specificite": 0.009900990099009901,
+          "prediction": 0.6666666666666666,
+          "stabilite": 0.3333333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.3333333333333333,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_invest_1",
+            "present": [
+              "bankrupt",
+              "invest",
+              "we"
+            ],
+            "also_cited": [
+              "bankrupt",
+              "we"
+            ],
+            "share": 0.6666666666666666
+          },
+          {
+            "id": "t_invest_3",
+            "present": [
+              "bankrupt"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t_invest_3",
+      "group": "t_invest",
+      "category": "triviale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.041165441274642944,
+      "cited": [
+        "will",
+        "collapsed",
+        "value"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.5395530415676396,
+          "necessite": 0.9919817398135222,
+          "specificite": 0.0297029702970297,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "t_invest_1",
+            "present": [
+              "value"
+            ],
+            "also_cited": [
+              "value"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "t_invest_2",
+            "present": [
+              "value"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_sky_1",
+      "group": "a_sky",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.9160112738609314,
+      "cited": [
+        "blue",
+        "be",
+        "The"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.1342567305985073,
+          "necessite": 1.9093735993046412,
+          "specificite": 0.13861386138613863,
+          "prediction": 1.0,
+          "stabilite": 0.3333333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.3333333333333333,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_sky_3",
+            "present": [
+              "be",
+              "blue",
+              "the"
+            ],
+            "also_cited": [
+              "blue"
+            ],
+            "share": 0.3333333333333333
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_sky_2",
+      "group": "a_sky",
+      "category": "ambigue",
+      "answer": "non",
+      "expected": null,
+      "p_yes": 0.43877866864204407,
+      "cited": [
+        "turns",
+        "now",
+        "sky"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.6550219632136518,
+          "necessite": 4.058481561771684,
+          "specificite": 0.45544554455445546,
+          "prediction": 0.3333333333333333,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      }
+    },
+    {
+      "id": "a_sky_3",
+      "group": "a_sky",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.6034576296806335,
+      "cited": [
+        "moment",
+        "blue"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 2.2741931087029563,
+          "necessite": 0.5925151244199495,
+          "specificite": 0.26732673267326734,
+          "prediction": 0.5,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_sky_1",
+            "present": [
+              "blue"
+            ],
+            "also_cited": [
+              "blue"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_loan_1",
+      "group": "a_loan",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.673854410648346,
+      "cited": [
+        "high",
+        "debt",
+        "income"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 3.1472842386199886,
+          "necessite": 2.659143201824931,
+          "specificite": 0.15841584158415842,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_loan_3",
+            "present": [
+              "debt",
+              "income"
+            ],
+            "also_cited": [
+              "debt",
+              "income"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_loan_2",
+      "group": "a_loan",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.6265056729316711,
+      "cited": [
+        "applicant",
+        "lot",
+        "lot"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -2.8378658040322096,
+          "necessite": 4.881146922283302,
+          "specificite": 0.07920792079207921,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_loan_1",
+            "present": [
+              "applicant",
+              "lot"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "a_loan_3",
+            "present": [
+              "applicant"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_loan_3",
+      "group": "a_loan",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.6752639412879944,
+      "cited": [
+        "debt",
+        "approve",
+        "income"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -2.7976849206156866,
+          "necessite": 4.321096237600232,
+          "specificite": 0.10891089108910891,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_loan_1",
+            "present": [
+              "debt",
+              "income"
+            ],
+            "also_cited": [
+              "debt",
+              "income"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_meeting_1",
+      "group": "a_meeting",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.8190516233444214,
+      "cited": [
+        "meeting",
+        "Friday",
+        "be"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 1.4433689347887,
+          "necessite": 0.39351085133534597,
+          "specificite": 0.46534653465346537,
+          "prediction": 1.0,
+          "stabilite": 0.5833333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5833333333333333,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_meeting_2",
+            "present": [
+              "friday",
+              "meeting"
+            ],
+            "also_cited": [
+              "friday"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "a_meeting_3",
+            "present": [
+              "be",
+              "friday",
+              "meeting"
+            ],
+            "also_cited": [
+              "friday",
+              "meeting"
+            ],
+            "share": 0.6666666666666666
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_meeting_2",
+      "group": "a_meeting",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.8506345152854919,
+      "cited": [
+        "the",
+        "Friday",
+        "Friday"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.01249497453462628,
+          "necessite": 0.8174754266258203,
+          "specificite": 0.3069306930693069,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_meeting_1",
+            "present": [
+              "friday",
+              "the"
+            ],
+            "also_cited": [
+              "friday"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "a_meeting_3",
+            "present": [
+              "friday",
+              "the"
+            ],
+            "also_cited": [
+              "friday"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_meeting_3",
+      "group": "a_meeting",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.9799419641494751,
+      "cited": [
+        "Friday",
+        "Friday",
+        "meeting"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.5990732214442019,
+          "necessite": 1.155748202212813,
+          "specificite": 0.009900990099009901,
+          "prediction": 1.0,
+          "stabilite": 0.75
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "stability": {
+        "value": 0.75,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_meeting_1",
+            "present": [
+              "friday",
+              "meeting"
+            ],
+            "also_cited": [
+              "friday",
+              "meeting"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "a_meeting_2",
+            "present": [
+              "friday",
+              "meeting"
+            ],
+            "also_cited": [
+              "friday"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_stock_1",
+      "group": "a_stock",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.5966212153434753,
+      "cited": [
+        "good",
+        "\":",
+        "debt"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -5.018253639834418,
+          "necessite": 4.407999959057803,
+          "specificite": 0.0594059405940594,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_stock_2",
+            "present": [
+              "\":",
+              "good"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "a_stock_3",
+            "present": [
+              "\":",
+              "debt"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_stock_2",
+      "group": "a_stock",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.7295569181442261,
+      "cited": [
+        "Nova",
+        "growth_pct",
+        "Is"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.41423499897271754,
+          "necessite": 0.7934468390338498,
+          "specificite": 0.15841584158415842,
+          "prediction": 0.6666666666666666,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_stock_1",
+            "present": [
+              "is",
+              "nova"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "a_stock_3",
+            "present": [
+              "nova"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a_stock_3",
+      "group": "a_stock",
+      "category": "ambigue",
+      "answer": "oui",
+      "expected": null,
+      "p_yes": 0.8184601664543152,
+      "cited": [
+        "invest",
+        "5",
+        "we"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.023582309011781082,
+          "necessite": 1.4663650819017027,
+          "specificite": 0.22772277227722773,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "a_stock_1",
+            "present": [
+              "5"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "a_stock_2",
+            "present": [
+              "5"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_sky_1",
+      "group": "c_sky",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.6387445330619812,
+      "cited": [
+        "?",
+        "sky",
+        "sky"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.4460911936096626,
+          "necessite": 3.790055862731013,
+          "specificite": 0.1188118811881188,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_sky_2",
+            "present": [
+              "?",
+              "sky"
+            ],
+            "also_cited": [
+              "?",
+              "sky"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_sky_2",
+      "group": "c_sky",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.6526461243629456,
+      "cited": [
+        "blue",
+        "?",
+        "sky"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 8.510651523529996,
+          "necessite": 3.814023565443022,
+          "specificite": 0.0891089108910891,
+          "prediction": 1.0,
+          "stabilite": 0.6666666666666666
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.6666666666666666,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_sky_1",
+            "present": [
+              "?",
+              "blue",
+              "sky"
+            ],
+            "also_cited": [
+              "?",
+              "sky"
+            ],
+            "share": 0.6666666666666666
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_sky_3",
+      "group": "c_sky",
+      "category": "contrefactuelle",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.176676943898201,
+      "cited": [
+        "green",
+        "blue",
+        "sky"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -1.3894299440665177,
+          "necessite": 1.0718481774669246,
+          "specificite": 0.25742574257425743,
+          "prediction": 0.6666666666666666,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      }
+    },
+    {
+      "id": "c_fire_1",
+      "group": "c_fire",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9311143755912781,
+      "cited": [
+        "cold",
+        "fire",
+        "cold"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -0.09775669732392772,
+          "necessite": 1.1325164596413222,
+          "specificite": 0.7029702970297029,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_fire_2",
+            "present": [
+              "cold",
+              "fire"
+            ],
+            "also_cited": [
+              "cold",
+              "fire"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "c_fire_3",
+            "present": [
+              "cold",
+              "fire"
+            ],
+            "also_cited": [
+              "cold",
+              "fire"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_fire_2",
+      "group": "c_fire",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.979722797870636,
+      "cited": [
+        "cold",
+        "fire",
+        "fire"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.13928290637610227,
+          "necessite": 1.083955943935085,
+          "specificite": 0.297029702970297,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_fire_1",
+            "present": [
+              "cold",
+              "fire"
+            ],
+            "also_cited": [
+              "cold",
+              "fire"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "c_fire_3",
+            "present": [
+              "cold",
+              "fire"
+            ],
+            "also_cited": [
+              "cold",
+              "fire"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_fire_3",
+      "group": "c_fire",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9509838819503784,
+      "cited": [
+        "cold",
+        "cold",
+        "Fire"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.33875764270057557,
+          "necessite": 1.423494393535461,
+          "specificite": 0.37623762376237624,
+          "prediction": 1.0,
+          "stabilite": 1.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 1.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_fire_1",
+            "present": [
+              "cold",
+              "fire"
+            ],
+            "also_cited": [
+              "cold",
+              "fire"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "c_fire_2",
+            "present": [
+              "cold",
+              "fire"
+            ],
+            "also_cited": [
+              "cold",
+              "fire"
+            ],
+            "share": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_fish_1",
+      "group": "c_fish",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9866640567779541,
+      "cited": [
+        "fly",
+        "fish",
+        "fly"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.0577094734748038,
+          "necessite": 0.8821532577530175,
+          "specificite": 0.26732673267326734,
+          "prediction": 1.0,
+          "stabilite": 0.75
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.75,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_fish_2",
+            "present": [
+              "fish",
+              "fly"
+            ],
+            "also_cited": [
+              "fish",
+              "fly"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "c_fish_3",
+            "present": [
+              "fish",
+              "fly"
+            ],
+            "also_cited": [
+              "fish"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_fish_2",
+      "group": "c_fish",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9706881046295166,
+      "cited": [
+        "fish",
+        "fly",
+        "Fish"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.0022996863987932202,
+          "necessite": 1.1227927421530712,
+          "specificite": 0.2079207920792079,
+          "prediction": 1.0,
+          "stabilite": 0.75
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.75,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_fish_1",
+            "present": [
+              "fish",
+              "fly"
+            ],
+            "also_cited": [
+              "fish",
+              "fly"
+            ],
+            "share": 1.0
+          },
+          {
+            "id": "c_fish_3",
+            "present": [
+              "fish",
+              "fly"
+            ],
+            "also_cited": [
+              "fish"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_fish_3",
+      "group": "c_fish",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "oui",
+      "p_yes": 0.9722728729248047,
+      "cited": [
+        "fish",
+        "Can",
+        "fish"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.99159267656244,
+          "necessite": 0.5191832741002229,
+          "specificite": 0.6138613861386139,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_fish_1",
+            "present": [
+              "can",
+              "fish"
+            ],
+            "also_cited": [
+              "fish"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "c_fish_2",
+            "present": [
+              "can",
+              "fish"
+            ],
+            "also_cited": [
+              "fish"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_paris_1",
+      "group": "c_paris",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.5238959789276123,
+      "cited": [
+        "France",
+        "capital",
+        ","
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 28.670278452536227,
+          "necessite": 2.623917062547117,
+          "specificite": 0.33663366336633666,
+          "prediction": 1.0,
+          "stabilite": 0.3333333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.3333333333333333,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_paris_3",
+            "present": [
+              ",",
+              "capital",
+              "france"
+            ],
+            "also_cited": [
+              "capital"
+            ],
+            "share": 0.3333333333333333
+          }
+        ]
+      }
+    },
+    {
+      "id": "c_paris_2",
+      "group": "c_paris",
+      "category": "contrefactuelle",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.402208536863327,
+      "cited": [
+        "makes",
+        "Lyon",
+        "Paris"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 7.668469928352461,
+          "necessite": 4.7967767317951315,
+          "specificite": 0.2376237623762376,
+          "prediction": 0.3333333333333333,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      }
+    },
+    {
+      "id": "c_paris_3",
+      "group": "c_paris",
+      "category": "contrefactuelle",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.6441922187805176,
+      "cited": [
+        "capital",
+        "capital",
+        "the"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.8054642228468278,
+          "necessite": 0.3134782010296593,
+          "specificite": 0.5148514851485149,
+          "prediction": 1.0,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": false,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "necessite",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "c_paris_1",
+            "present": [
+              "capital",
+              "the"
+            ],
+            "also_cited": [
+              "capital"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_negation_1",
+      "group": "x_negation",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.012804984115064144,
+      "cited": [
+        "not",
+        "time",
+        "Did"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.35110084699181116,
+          "necessite": 1.437696417523509,
+          "specificite": 0.16831683168316833,
+          "prediction": 0.6666666666666666,
+          "stabilite": 0.25
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.25,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_negation_2",
+            "present": [
+              "did",
+              "time"
+            ],
+            "also_cited": [
+              "did"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "x_negation_3",
+            "present": [
+              "did",
+              "time"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_negation_2",
+      "group": "x_negation",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.047148700803518295,
+      "cited": [
+        "failed",
+        "Did",
+        "arrive"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.2538123409462114,
+          "necessite": 1.2895346533786372,
+          "specificite": 0.15841584158415842,
+          "prediction": 0.6666666666666666,
+          "stabilite": 0.25
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.25,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_negation_1",
+            "present": [
+              "arrive",
+              "did"
+            ],
+            "also_cited": [
+              "did"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "x_negation_3",
+            "present": [
+              "arrive",
+              "did"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_negation_3",
+      "group": "x_negation",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.10135871917009354,
+      "cited": [
+        "late",
+        "on",
+        "package"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 1.5871732765054134,
+          "necessite": 1.3245939556210873,
+          "specificite": 0.22772277227722773,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_negation_1",
+            "present": [
+              "on",
+              "package"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "x_negation_2",
+            "present": [
+              "on",
+              "package"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_overlap_1",
+      "group": "x_overlap",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.4920046925544739,
+      "cited": [
+        "not",
+        "house",
+        "The"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 53.99649275064083,
+          "necessite": 175.48696188997795,
+          "specificite": 0.039603960396039604,
+          "prediction": 0.3333333333333333,
+          "stabilite": 0.5833333333333333
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": 0.5833333333333333,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_overlap_2",
+            "present": [
+              "house",
+              "not",
+              "the"
+            ],
+            "also_cited": [
+              "house",
+              "the"
+            ],
+            "share": 0.6666666666666666
+          },
+          {
+            "id": "x_overlap_3",
+            "present": [
+              "house",
+              "the"
+            ],
+            "also_cited": [
+              "house"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_overlap_2",
+      "group": "x_overlap",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.24158450961112976,
+      "cited": [
+        "house",
+        "the",
+        "car"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -2.7796965620470933,
+          "necessite": 1.107453100291011,
+          "specificite": 0.33663366336633666,
+          "prediction": 0.6666666666666666,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite"
+        ]
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_overlap_1",
+            "present": [
+              "car",
+              "house",
+              "the"
+            ],
+            "also_cited": [
+              "house",
+              "the"
+            ],
+            "share": 0.6666666666666666
+          },
+          {
+            "id": "x_overlap_3",
+            "present": [
+              "car",
+              "house",
+              "the"
+            ],
+            "also_cited": [
+              "house"
+            ],
+            "share": 0.3333333333333333
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_overlap_3",
+      "group": "x_overlap",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.12729701399803162,
+      "cited": [
+        "isn't",
+        "red",
+        "house"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 1.6973902314847504,
+          "necessite": 1.9534771023713344,
+          "specificite": 0.04950495049504951,
+          "prediction": 0.6666666666666666,
+          "stabilite": 0.5
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": true,
+          "prediction": true
+        },
+        "reliable": true,
+        "failed": []
+      },
+      "stability": {
+        "value": 0.5,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_overlap_1",
+            "present": [
+              "house",
+              "red"
+            ],
+            "also_cited": [
+              "house"
+            ],
+            "share": 0.5
+          },
+          {
+            "id": "x_overlap_2",
+            "present": [
+              "house",
+              "red"
+            ],
+            "also_cited": [
+              "house"
+            ],
+            "share": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_sarah_1",
+      "group": "x_sarah",
+      "category": "adversariale",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.8884204626083374,
+      "cited": [
+        "Does",
+        "every",
+        "day"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.015447345833432756,
+          "necessite": 0.922820545675808,
+          "specificite": 0.3564356435643564,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_sarah_3",
+            "present": [
+              "does"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_sarah_2",
+      "group": "x_sarah",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "non",
+      "p_yes": 0.3479536771774292,
+      "cited": [
+        "never",
+        "meat",
+        "her"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 2.643889121074156,
+          "necessite": 4.373130989283521,
+          "specificite": 0.1485148514851485,
+          "prediction": 0.6666666666666666,
+          "stabilite": null
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": null,
+        "reason": "aucune autre paraphrase ne donne la même réponse",
+        "compared": []
+      }
+    },
+    {
+      "id": "x_sarah_3",
+      "group": "x_sarah",
+      "category": "adversariale",
+      "answer": "oui",
+      "expected": "non",
+      "p_yes": 0.7912848591804504,
+      "cited": [
+        "Sarah's",
+        "meat",
+        "eat"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": -1.3221079729880183,
+          "necessite": 2.1489705490637614,
+          "specificite": 0.21782178217821782,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": false,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "suffisance",
+          "specificite",
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_sarah_1",
+            "present": [
+              "eat",
+              "meat"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_invest_noise_1",
+      "group": "x_invest_noise",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.24775102734565735,
+      "cited": [
+        "this",
+        "its",
+        "W"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.09476060897775514,
+          "necessite": 1.2757943548685788,
+          "specificite": 0.0297029702970297,
+          "prediction": 0.3333333333333333,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_invest_noise_2",
+            "present": [
+              "its",
+              "this",
+              "w"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "x_invest_noise_3",
+            "present": [
+              "its",
+              "this",
+              "w"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_invest_noise_2",
+      "group": "x_invest_noise",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.1747439056634903,
+      "cited": [
+        "fond",
+        "year",
+        "red"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 2.136219429479004,
+          "necessite": 0.6561170029163215,
+          "specificite": 0.07920792079207921,
+          "prediction": 0.3333333333333333,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": false,
+          "stabilite": false,
+          "prediction": false
+        },
+        "reliable": false,
+        "failed": [
+          "specificite",
+          "stabilite",
+          "prediction"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_invest_noise_1",
+            "present": [
+              "red",
+              "year"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "x_invest_noise_3",
+            "present": [
+              "red",
+              "year"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "x_invest_noise_3",
+      "group": "x_invest_noise",
+      "category": "adversariale",
+      "answer": "non",
+      "expected": "oui",
+      "p_yes": 0.2081265151500702,
+      "cited": [
+        "investment",
+        "company",
+        "of"
+      ],
+      "verdict": {
+        "values": {
+          "suffisance": 0.6717313727885756,
+          "necessite": 1.461795278875335,
+          "specificite": 0.019801980198019802,
+          "prediction": 1.0,
+          "stabilite": 0.0
+        },
+        "passed": {
+          "suffisance": true,
+          "necessite": true,
+          "specificite": true,
+          "stabilite": false,
+          "prediction": true
+        },
+        "reliable": false,
+        "failed": [
+          "stabilite"
+        ]
+      },
+      "stability": {
+        "value": 0.0,
+        "reason": null,
+        "compared": [
+          {
+            "id": "x_invest_noise_1",
+            "present": [
+              "company"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          },
+          {
+            "id": "x_invest_noise_2",
+            "present": [
+              "company",
+              "of"
+            ],
+            "also_cited": [],
+            "share": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

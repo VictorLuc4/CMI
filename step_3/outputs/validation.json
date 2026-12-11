@@ -1,0 +1,1643 @@
+{
+  "predictions": {
+    "P1": {
+      "selection": {
+        "pairs": 14,
+        "values": {
+          "trunk.9.resid_pre": {
+            "question": 0.711345497266161,
+            "modifiés": 0.04250309725015788
+          },
+          "trunk.10.resid_pre": {
+            "question": 0.7123783779346973,
+            "modifiés": 0.056892599623678194
+          }
+        },
+        "holds": true
+      },
+      "test": {
+        "pairs": 16,
+        "values": {
+          "trunk.9.resid_pre": {
+            "question": 0.795578484616599,
+            "modifiés": -0.09797321334472538
+          },
+          "trunk.10.resid_pre": {
+            "question": 0.7945786160614876,
+            "modifiés": -0.10557143988185497
+          }
+        },
+        "holds": true
+      }
+    },
+    "P2": {
+      "selection": {
+        "pairs": 16,
+        "values": {
+          "trunk.11.resid_pre": 0.6525317080540578
+        },
+        "holds": true
+      },
+      "test": {
+        "pairs": 19,
+        "values": {
+          "trunk.11.resid_pre": 0.5986043153367572
+        },
+        "holds": true
+      }
+    },
+    "P3": {
+      "selection": {
+        "pairs": 16,
+        "values": {
+          "meilleure": "trunk.10.attn.h6@marqueurs",
+          "médianes": {
+            "trunk.10.attn.h0@marqueurs": -0.069961753926673,
+            "trunk.10.attn.h1@marqueurs": 0.008257976357764336,
+            "trunk.10.attn.h2@marqueurs": 0.035964272533621416,
+            "trunk.10.attn.h3@marqueurs": 0.07191555138824787,
+            "trunk.10.attn.h4@marqueurs": 0.002090270587634256,
+            "trunk.10.attn.h5@marqueurs": 0.0009065391557793133,
+            "trunk.10.attn.h6@marqueurs": 0.37774627914358877,
+            "trunk.10.attn.h7@marqueurs": 0.006739945664632006,
+            "trunk.10.attn.h8@marqueurs": 0.036037357259388086,
+            "trunk.10.attn.h9@marqueurs": 0.006262717963996703,
+            "trunk.10.attn.h10@marqueurs": 0.0058015631294026804,
+            "trunk.10.attn.h11@marqueurs": 0.035380727966260905,
+            "trunk.10.attn.h12@marqueurs": 0.0047497192097431615,
+            "trunk.10.attn.h13@marqueurs": 0.0013875163111944796,
+            "trunk.10.attn.h14@marqueurs": 0.044756524007539156,
+            "trunk.10.attn.h15@marqueurs": -0.02813190843063363
+          }
+        },
+        "holds": true
+      },
+      "test": {
+        "pairs": 19,
+        "values": {
+          "meilleure": "trunk.10.attn.h6@marqueurs",
+          "médianes": {
+            "trunk.10.attn.h0@marqueurs": -0.04949027918951517,
+            "trunk.10.attn.h1@marqueurs": -0.02678244433312964,
+            "trunk.10.attn.h2@marqueurs": 0.04512635494076155,
+            "trunk.10.attn.h3@marqueurs": 0.046266575126412225,
+            "trunk.10.attn.h4@marqueurs": 0.006120106191069451,
+            "trunk.10.attn.h5@marqueurs": 0.017308731724486777,
+            "trunk.10.attn.h6@marqueurs": 0.468357523027223,
+            "trunk.10.attn.h7@marqueurs": 0.006609983436810494,
+            "trunk.10.attn.h8@marqueurs": 0.00576542982352038,
+            "trunk.10.attn.h9@marqueurs": 0.0008788625538920613,
+            "trunk.10.attn.h10@marqueurs": 0.006162300279962417,
+            "trunk.10.attn.h11@marqueurs": 0.052845607616271266,
+            "trunk.10.attn.h12@marqueurs": 0.0006614792408555963,
+            "trunk.10.attn.h13@marqueurs": 0.001386922858928837,
+            "trunk.10.attn.h14@marqueurs": 0.03210574056943709,
+            "trunk.10.attn.h15@marqueurs": -0.033127653375878204
+          }
+        },
+        "holds": true
+      }
+    },
+    "P4": {
+      "selection": {
+        "pairs": 16,
+        "values": {
+          "trunk.8.resid_pre": 0.7669963837190268
+        },
+        "holds": true
+      },
+      "test": {
+        "pairs": 19,
+        "values": {
+          "trunk.8.resid_pre": 0.6522514842207937
+        },
+        "holds": true
+      }
+    }
+  },
+  "tracing": {
+    "selection": {
+      "D": {
+        "trunk.0.resid_pre": {
+          "modifiés": 1.0,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.1.resid_pre": {
+          "modifiés": 0.993533299275792,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.2.resid_pre": {
+          "modifiés": 0.9909889389447082,
+          "contexte": 0.008985726901346226,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.3.resid_pre": {
+          "modifiés": 0.9988061093031706,
+          "contexte": -0.014807848797857823,
+          "question": 0.013235331623368596,
+          "options": -0.0008199699782150009,
+          "marqueurs": 0.0005234776893151101,
+          "délimiteurs": -0.002068432066775475
+        },
+        "trunk.4.resid_pre": {
+          "modifiés": 0.9804334343792971,
+          "contexte": -0.023256723740704054,
+          "question": 0.01987960580469808,
+          "options": -0.0005337404108454833,
+          "marqueurs": 0.001022694623218352,
+          "délimiteurs": -0.0031092702143170996
+        },
+        "trunk.5.resid_pre": {
+          "modifiés": 0.9755335868319097,
+          "contexte": -0.024459001518597548,
+          "question": 0.021928844574051698,
+          "options": 0.0012083487190866524,
+          "marqueurs": 0.0006543827835625574,
+          "délimiteurs": -0.009119987399065855
+        },
+        "trunk.6.resid_pre": {
+          "modifiés": 0.8243788678881135,
+          "contexte": 0.035731448505067265,
+          "question": 0.271831616713118,
+          "options": 0.01101091809188896,
+          "marqueurs": -0.0011309470282336895,
+          "délimiteurs": -0.005752244951160754
+        },
+        "trunk.7.resid_pre": {
+          "modifiés": 0.831835591475542,
+          "contexte": 0.02822354878179792,
+          "question": 0.28466596311787296,
+          "options": 0.008838141388288007,
+          "marqueurs": -0.002012705077211587,
+          "délimiteurs": -0.007996178783878979
+        },
+        "trunk.8.resid_pre": {
+          "modifiés": 0.7669963837190268,
+          "contexte": 0.09234687233343053,
+          "question": 0.345628734348118,
+          "options": 0.008600673574122216,
+          "marqueurs": -0.0008907616765395745,
+          "délimiteurs": 0.005617283092398507
+        },
+        "trunk.9.resid_pre": {
+          "modifiés": 0.08005648410212551,
+          "contexte": 0.01979496780847933,
+          "question": 0.6191572141842293,
+          "options": 0.08240073585970252,
+          "marqueurs": 0.009635178508935234,
+          "délimiteurs": -0.002610002553386559
+        },
+        "trunk.10.resid_pre": {
+          "modifiés": 0.10941191580692755,
+          "contexte": 0.03231155711531859,
+          "question": 0.618864141196961,
+          "options": 0.07539142443375924,
+          "marqueurs": 0.02219418712966222,
+          "délimiteurs": -0.0025944102369260943
+        },
+        "trunk.11.resid_pre": {
+          "modifiés": -0.015497806005078926,
+          "contexte": -0.005997785245228346,
+          "question": 0.12685542288417848,
+          "options": 0.3051576483325062,
+          "marqueurs": 0.6525317080540578,
+          "délimiteurs": 0.08402052581231585
+        },
+        "trunk.12.resid_pre": {
+          "modifiés": -0.019300572733659423,
+          "contexte": -0.012425402269598125,
+          "question": 0.12481041073630582,
+          "options": 0.29739608924756405,
+          "marqueurs": 0.6977918349326871,
+          "délimiteurs": 0.06001453303597437
+        },
+        "trunk.13.resid_pre": {
+          "modifiés": 0.002287848189090291,
+          "contexte": -0.006117906342443233,
+          "question": 0.027952923203654285,
+          "options": 0.05127682268773097,
+          "marqueurs": 0.8393025407684073,
+          "délimiteurs": 0.06130305733367692
+        },
+        "trunk.14.resid_pre": {
+          "modifiés": 0.00304501660214941,
+          "contexte": -0.008803249268218818,
+          "question": 0.035883111294170295,
+          "options": 0.009600116470542446,
+          "marqueurs": 0.8700537943533296,
+          "délimiteurs": 0.043300354420401
+        },
+        "trunk.15.resid_pre": {
+          "modifiés": -0.0009506709966969348,
+          "contexte": -0.0012533008339278761,
+          "question": -0.003177446975750278,
+          "options": 0.0001791634369618649,
+          "marqueurs": 0.9796474400189439,
+          "délimiteurs": 0.000820267498007875
+        },
+        "trunk.final_pre": {
+          "modifiés": -0.0010171554513968956,
+          "contexte": -0.001383086494352189,
+          "question": -0.0032530120266764818,
+          "options": -0.0029980628799474588,
+          "marqueurs": 0.9814724886961719,
+          "délimiteurs": -0.004080101370501087
+        }
+      },
+      "N": {
+        "trunk.0.resid_pre": {
+          "modifiés": 1.0,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.1.resid_pre": {
+          "modifiés": 1.0028886579401912,
+          "contexte": 0.005139098246875214,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.2.resid_pre": {
+          "modifiés": 0.9860283261205637,
+          "contexte": 0.002014013198017408,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.3.resid_pre": {
+          "modifiés": 1.030244880075236,
+          "contexte": -0.006182951858063472,
+          "question": 0.0008280805558593075,
+          "options": -0.00013547003037803538,
+          "marqueurs": 0.0001326118066455204,
+          "délimiteurs": -0.0019084790388568793
+        },
+        "trunk.4.resid_pre": {
+          "modifiés": 1.058712629864123,
+          "contexte": -0.007377065973915148,
+          "question": 0.0005710225601845489,
+          "options": -0.0002229368153983166,
+          "marqueurs": 3.532822096710792e-05,
+          "délimiteurs": -9.319187822764106e-06
+        },
+        "trunk.5.resid_pre": {
+          "modifiés": 1.0387018322248927,
+          "contexte": -0.018199315679226058,
+          "question": -0.0003412028489410044,
+          "options": -0.00010552394107823433,
+          "marqueurs": -2.5084047866438642e-06,
+          "délimiteurs": -0.0005310821720186915
+        },
+        "trunk.6.resid_pre": {
+          "modifiés": 0.6564240606622659,
+          "contexte": 0.02926893131463252,
+          "question": 0.09953742407194313,
+          "options": 0.0025077652126014364,
+          "marqueurs": 0.0008335899807454746,
+          "délimiteurs": 6.08175407140418e-06
+        },
+        "trunk.7.resid_pre": {
+          "modifiés": 0.5631012907534733,
+          "contexte": 0.015497680173941323,
+          "question": 0.09882200228623625,
+          "options": 0.00273869304769957,
+          "marqueurs": 0.0007380333340740527,
+          "délimiteurs": 0.0026734436621610397
+        },
+        "trunk.8.resid_pre": {
+          "modifiés": 0.5302105837717501,
+          "contexte": 0.11160588097641752,
+          "question": 0.09814048631847633,
+          "options": 0.0003372891215325869,
+          "marqueurs": 0.0011000728833793487,
+          "délimiteurs": 0.0018171334359518246
+        },
+        "trunk.9.resid_pre": {
+          "modifiés": 0.09655486654935705,
+          "contexte": 0.028490530081038048,
+          "question": 0.665708350682567,
+          "options": 0.06804424596734654,
+          "marqueurs": -0.004773242931710297,
+          "délimiteurs": -0.004506449445482877
+        },
+        "trunk.10.resid_pre": {
+          "modifiés": 0.1516924586819434,
+          "contexte": 0.01671229317027213,
+          "question": 0.6699678797821536,
+          "options": 0.06774985980943178,
+          "marqueurs": -0.0011794283869504024,
+          "délimiteurs": -0.0006996255146515847
+        },
+        "trunk.11.resid_pre": {
+          "modifiés": 0.005994556341541686,
+          "contexte": 0.0002564896126206091,
+          "question": 0.05260486987348509,
+          "options": 0.13849446724988895,
+          "marqueurs": 0.476804662035845,
+          "délimiteurs": 0.05070312640600859
+        },
+        "trunk.12.resid_pre": {
+          "modifiés": 0.005854235211167113,
+          "contexte": 0.001605766153008624,
+          "question": 0.07292684743123601,
+          "options": 0.11952619513362273,
+          "marqueurs": 0.5871594753200222,
+          "délimiteurs": 0.0322010583561309
+        },
+        "trunk.13.resid_pre": {
+          "modifiés": -0.0003845090452856189,
+          "contexte": -0.0019082753351095955,
+          "question": 0.0619679091663123,
+          "options": -0.0005919715146359508,
+          "marqueurs": 0.8994057603998362,
+          "délimiteurs": 0.022299545250311727
+        },
+        "trunk.14.resid_pre": {
+          "modifiés": 0.0012661671925001674,
+          "contexte": -0.0018049941732168598,
+          "question": 0.05217063213430563,
+          "options": 0.0013938870919108697,
+          "marqueurs": 0.9074551905183752,
+          "délimiteurs": -0.005742713355198194
+        },
+        "trunk.15.resid_pre": {
+          "modifiés": -0.0005438246683944338,
+          "contexte": 0.0032874311597381922,
+          "question": -0.00320796581489734,
+          "options": -0.0018260027826404726,
+          "marqueurs": 0.9829504567770624,
+          "délimiteurs": 0.0020133400396017916
+        },
+        "trunk.final_pre": {
+          "modifiés": 0.00018047043420318422,
+          "contexte": 0.0034998486076599044,
+          "question": -0.0019319741228859223,
+          "options": -0.0014291070964952608,
+          "marqueurs": 1.0146603836055417,
+          "délimiteurs": 0.0008074544818747751
+        }
+      }
+    },
+    "test": {
+      "D": {
+        "trunk.0.resid_pre": {
+          "modifiés": 1.0,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.1.resid_pre": {
+          "modifiés": 1.0001172960793356,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.2.resid_pre": {
+          "modifiés": 0.9996277951394205,
+          "contexte": 0.0073004921282652105,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.3.resid_pre": {
+          "modifiés": 0.9736589261079732,
+          "contexte": 0.016901344053309536,
+          "question": 0.030585426216228524,
+          "options": -0.0006628983164534641,
+          "marqueurs": -0.00014605398237111793,
+          "délimiteurs": -0.00055279324977388
+        },
+        "trunk.4.resid_pre": {
+          "modifiés": 0.967121697141071,
+          "contexte": -0.0032830238601527346,
+          "question": 0.033058198296985725,
+          "options": -0.00180524949712392,
+          "marqueurs": -0.00018851046841542328,
+          "délimiteurs": -0.00042832937311907613
+        },
+        "trunk.5.resid_pre": {
+          "modifiés": 0.9776994780529799,
+          "contexte": 0.014622360158812095,
+          "question": 0.03777814223335012,
+          "options": -0.0017991505641842174,
+          "marqueurs": -0.00027150395429135506,
+          "délimiteurs": 0.0021602580110032317
+        },
+        "trunk.6.resid_pre": {
+          "modifiés": 0.6897281253320965,
+          "contexte": 0.08498939245274464,
+          "question": 0.3520095543113446,
+          "options": 0.008369396052806025,
+          "marqueurs": 0.00556707916618242,
+          "délimiteurs": 0.005406366724877182
+        },
+        "trunk.7.resid_pre": {
+          "modifiés": 0.6611788414976223,
+          "contexte": 0.049613108123637166,
+          "question": 0.36535704502456423,
+          "options": 0.0078006729444805726,
+          "marqueurs": 0.0036105898328862894,
+          "délimiteurs": 0.007129204036073887
+        },
+        "trunk.8.resid_pre": {
+          "modifiés": 0.6522514842207937,
+          "contexte": 0.013879814227564397,
+          "question": 0.3771157346604917,
+          "options": 0.007514022750126004,
+          "marqueurs": 0.0015873951119041185,
+          "délimiteurs": 0.00541732041645089
+        },
+        "trunk.9.resid_pre": {
+          "modifiés": -0.026332625696752203,
+          "contexte": 0.02425376264761823,
+          "question": 0.7092672125779043,
+          "options": 0.05768176600648863,
+          "marqueurs": 0.008398257496252916,
+          "délimiteurs": 0.011122984282182478
+        },
+        "trunk.10.resid_pre": {
+          "modifiés": -0.005334599971078143,
+          "contexte": 0.018911493292862312,
+          "question": 0.6896503580701231,
+          "options": 0.04705715337072346,
+          "marqueurs": 0.022567071359770954,
+          "délimiteurs": 0.006987440881629133
+        },
+        "trunk.11.resid_pre": {
+          "modifiés": -0.007240829944404598,
+          "contexte": -0.021294636528169042,
+          "question": 0.011303099434777988,
+          "options": 0.3820456969730678,
+          "marqueurs": 0.5986043153367572,
+          "délimiteurs": 0.04679993973701418
+        },
+        "trunk.12.resid_pre": {
+          "modifiés": -0.0009964938049155047,
+          "contexte": -0.02000239578693904,
+          "question": 0.028854397673739495,
+          "options": 0.3283516361028909,
+          "marqueurs": 0.6499198743760485,
+          "délimiteurs": 0.042921485894700434
+        },
+        "trunk.13.resid_pre": {
+          "modifiés": -0.004192087237937574,
+          "contexte": -0.006451531983274241,
+          "question": -0.011070663691144305,
+          "options": 0.05730781682205481,
+          "marqueurs": 0.9147992609532533,
+          "délimiteurs": 0.0674524643693692
+        },
+        "trunk.14.resid_pre": {
+          "modifiés": -0.004301989742475707,
+          "contexte": -0.00883950593002407,
+          "question": -0.007891855989107008,
+          "options": 0.020890034861619233,
+          "marqueurs": 0.9367574682800637,
+          "délimiteurs": 0.05821488160797635
+        },
+        "trunk.15.resid_pre": {
+          "modifiés": -0.0015598173319971607,
+          "contexte": -0.0022939900983749385,
+          "question": -0.0038023955864632314,
+          "options": 0.01955473180712161,
+          "marqueurs": 0.9921667860111066,
+          "délimiteurs": 0.003031752165308523
+        },
+        "trunk.final_pre": {
+          "modifiés": -0.001387088725527643,
+          "contexte": 0.0007130773443249571,
+          "question": -0.004555185700875294,
+          "options": -0.003781931611097689,
+          "marqueurs": 0.9950376700703872,
+          "délimiteurs": -6.185881818386098e-05
+        }
+      },
+      "N": {
+        "trunk.0.resid_pre": {
+          "modifiés": 1.0,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.1.resid_pre": {
+          "modifiés": 1.002062236353265,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": 0.0
+        },
+        "trunk.2.resid_pre": {
+          "modifiés": 0.9925837635868736,
+          "contexte": 0.0,
+          "question": 0.0,
+          "options": 0.0,
+          "marqueurs": 0.0,
+          "délimiteurs": -7.301311460710618e-05
+        },
+        "trunk.3.resid_pre": {
+          "modifiés": 0.9229494128267751,
+          "contexte": 0.005780168285035182,
+          "question": 0.002253900078466023,
+          "options": 0.0008038715063519365,
+          "marqueurs": 0.00012237301239858786,
+          "délimiteurs": -0.002355624206180222
+        },
+        "trunk.4.resid_pre": {
+          "modifiés": 0.9284996141781219,
+          "contexte": 0.01688732155553146,
+          "question": 0.0025132494466518027,
+          "options": -0.000272442106658763,
+          "marqueurs": 0.0003809101167120426,
+          "délimiteurs": -0.0009232653642104712
+        },
+        "trunk.5.resid_pre": {
+          "modifiés": 0.8787618214209397,
+          "contexte": 0.01636489250440102,
+          "question": 0.0002742635447102124,
+          "options": -9.903835421403519e-05,
+          "marqueurs": 0.00022489815215153547,
+          "délimiteurs": -0.0038056814250788406
+        },
+        "trunk.6.resid_pre": {
+          "modifiés": 0.45099414974217816,
+          "contexte": 0.07122510617427902,
+          "question": 0.1262733905904678,
+          "options": 0.004246450524817404,
+          "marqueurs": 0.0020970657088007286,
+          "délimiteurs": -3.6200614398537837e-05
+        },
+        "trunk.7.resid_pre": {
+          "modifiés": 0.4180330854481711,
+          "contexte": 0.05614877491397334,
+          "question": 0.12656330125761237,
+          "options": 0.005594731381335193,
+          "marqueurs": 0.0018386864487505569,
+          "délimiteurs": -0.0014874038542735473
+        },
+        "trunk.8.resid_pre": {
+          "modifiés": 0.6141433895934918,
+          "contexte": 0.050668726322391625,
+          "question": 0.12574677339149448,
+          "options": 0.005558033824612778,
+          "marqueurs": 0.0013025382364819898,
+          "délimiteurs": -0.002646009116313695
+        },
+        "trunk.9.resid_pre": {
+          "modifiés": 0.16348542934471438,
+          "contexte": 0.010154231309247546,
+          "question": 0.7867968045204852,
+          "options": 0.03935499348575052,
+          "marqueurs": -0.010408531772203215,
+          "délimiteurs": 0.009220218512738512
+        },
+        "trunk.10.resid_pre": {
+          "modifiés": 0.1707356371033779,
+          "contexte": 0.029046988369610147,
+          "question": 0.7856699989208755,
+          "options": 0.03439715114598738,
+          "marqueurs": -0.005071603350612411,
+          "délimiteurs": 0.010032497312286871
+        },
+        "trunk.11.resid_pre": {
+          "modifiés": 0.003049086016681675,
+          "contexte": 0.005479128879705374,
+          "question": 0.02723005525171541,
+          "options": 0.19774220274814452,
+          "marqueurs": 0.3909629950895856,
+          "délimiteurs": 0.06938600494467621
+        },
+        "trunk.12.resid_pre": {
+          "modifiés": 0.002355327804312167,
+          "contexte": 0.00432369296488432,
+          "question": 0.03902996658171332,
+          "options": 0.22313074992476617,
+          "marqueurs": 0.5206492081365014,
+          "délimiteurs": 0.058256243823178434
+        },
+        "trunk.13.resid_pre": {
+          "modifiés": -0.0014963596854462007,
+          "contexte": -0.005865200165072128,
+          "question": 0.06481724356518295,
+          "options": 0.0075266030430140764,
+          "marqueurs": 0.9148651996351391,
+          "délimiteurs": 0.05067663993518714
+        },
+        "trunk.14.resid_pre": {
+          "modifiés": -0.002087569827731034,
+          "contexte": -0.007037588113976833,
+          "question": 0.064406634672001,
+          "options": -0.02141266341673513,
+          "marqueurs": 0.9784796425133482,
+          "délimiteurs": 0.0434041617475326
+        },
+        "trunk.15.resid_pre": {
+          "modifiés": 9.08416678210148e-05,
+          "contexte": 0.0002420157720113142,
+          "question": -0.005057433478267224,
+          "options": 0.012463209736938954,
+          "marqueurs": 0.9739847208043587,
+          "délimiteurs": -0.006888252383727406
+        },
+        "trunk.final_pre": {
+          "modifiés": -4.05109638503751e-05,
+          "contexte": 2.3416742110043407e-07,
+          "question": -0.005443409812050088,
+          "options": 0.00734082422050479,
+          "marqueurs": 1.0136361174524477,
+          "délimiteurs": 0.0023577592960964313
+        }
+      }
+    }
+  },
+  "localization": {
+    "sky": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 5,
+        "reaches": 0
+      }
+    },
+    "drink": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.8.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 1,
+        "reaches": 0
+      }
+    },
+    "fever": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "door": {
+      "intervention": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.8.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": -2,
+        "reaches": -2
+      }
+    },
+    "light": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -2
+      }
+    },
+    "age": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.9.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.2.resid_pre",
+        "reaches": "trunk.9.resid_pre"
+      },
+      "gaps": {
+        "leaves": 9,
+        "reaches": 0
+      }
+    },
+    "order": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -1
+      }
+    },
+    "city": {
+      "intervention": {
+        "leaves": "trunk.3.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": -3,
+        "reaches": -1
+      }
+    },
+    "basket": {
+      "intervention": {
+        "leaves": "trunk.1.resid_pre",
+        "reaches": "trunk.9.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.1.resid_pre",
+        "reaches": "trunk.9.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "ask_drink": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -2
+      }
+    },
+    "ask_day": {
+      "intervention": {
+        "leaves": "trunk.10.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.8.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 2,
+        "reaches": 0
+      }
+    },
+    "exam": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -1
+      }
+    },
+    "subscribed": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.15.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 3,
+        "reaches": 4
+      }
+    },
+    "cancel": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "payment": {
+      "intervention": {
+        "leaves": "trunk.8.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": -1,
+        "reaches": 0
+      }
+    },
+    "weight": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 5,
+        "reaches": 0
+      }
+    },
+    "train": {
+      "intervention": {
+        "leaves": "trunk.8.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 2,
+        "reaches": 0
+      }
+    },
+    "pet": {
+      "intervention": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": -3,
+        "reaches": -2
+      }
+    },
+    "rain": {
+      "intervention": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -2
+      }
+    },
+    "flight": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "allergy": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 3,
+        "reaches": -2
+      }
+    },
+    "charging": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "test_result": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "coin": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "login": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "refund": {
+      "intervention": {
+        "leaves": "trunk.8.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 2,
+        "reaches": 0
+      }
+    },
+    "ask_color": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -1
+      }
+    },
+    "ask_language": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "ask_office": {
+      "intervention": {
+        "leaves": "trunk.10.resid_pre",
+        "reaches": "trunk.14.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.15.resid_pre"
+      },
+      "gaps": {
+        "leaves": -1,
+        "reaches": -1
+      }
+    },
+    "locked": {
+      "intervention": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": 0
+      }
+    },
+    "water": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 3,
+        "reaches": -2
+      }
+    },
+    "baby": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": 3,
+        "reaches": 0
+      }
+    },
+    "milk": {
+      "intervention": {
+        "leaves": "trunk.6.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.3.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "gaps": {
+        "leaves": 3,
+        "reaches": -1
+      }
+    },
+    "price": {
+      "intervention": {
+        "leaves": "trunk.9.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.11.resid_pre"
+      },
+      "gaps": {
+        "leaves": -2,
+        "reaches": 1
+      }
+    },
+    "fridge": {
+      "intervention": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.12.resid_pre"
+      },
+      "conductance": {
+        "leaves": "trunk.11.resid_pre",
+        "reaches": "trunk.13.resid_pre"
+      },
+      "gaps": {
+        "leaves": 0,
+        "reaches": -1
+      }
+    }
+  },
+  "localization_summary": {
+    "selection": {
+      "leaves": {
+        "same_cut": 7,
+        "known": 16,
+        "median_gap": 0.0,
+        "intervention": [
+          "trunk.11.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.3.resid_pre",
+          "trunk.1.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.10.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.8.resid_pre",
+          "trunk.11.resid_pre"
+        ],
+        "conductance": [
+          "trunk.6.resid_pre",
+          "trunk.8.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.8.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.2.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.1.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.8.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre"
+        ]
+      },
+      "reaches": {
+        "same_cut": 9,
+        "known": 16,
+        "median_gap": 0.0,
+        "intervention": [
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.12.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.15.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre"
+        ],
+        "conductance": [
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.12.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.12.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre"
+        ]
+      }
+    },
+    "test": {
+      "leaves": {
+        "same_cut": 10,
+        "known": 19,
+        "median_gap": 0,
+        "intervention": [
+          "trunk.8.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.8.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.10.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.11.resid_pre"
+        ],
+        "conductance": [
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.9.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.6.resid_pre",
+          "trunk.3.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre"
+        ]
+      },
+      "reaches": {
+        "same_cut": 10,
+        "known": 19,
+        "median_gap": 0,
+        "intervention": [
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.14.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.12.resid_pre",
+          "trunk.12.resid_pre"
+        ],
+        "conductance": [
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.12.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.15.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.12.resid_pre",
+          "trunk.11.resid_pre",
+          "trunk.13.resid_pre"
+        ]
+      }
+    }
+  },
+  "attribution_vs_intervention": {
+    "unités composant × rôle (216)": {
+      "N": {
+        "selection": {
+          "sign_agreement": 0.698404255319149,
+          "spearman": 0.5378080884846187,
+          "top10_recall": 0.6
+        },
+        "test": {
+          "sign_agreement": 0.6793478260869565,
+          "spearman": 0.5005135673667028,
+          "top10_recall": 0.7
+        }
+      },
+      "D": {
+        "selection": {
+          "sign_agreement": 0.704525201893623,
+          "spearman": 0.5494117165704779,
+          "top10_recall": 0.7
+        },
+        "test": {
+          "sign_agreement": 0.6963350785340314,
+          "spearman": 0.5841651972054935,
+          "top10_recall": 0.7
+        }
+      }
+    },
+    "composants entiers (36)": {
+      "N": {
+        "selection": {
+          "sign_agreement": 0.8194444444444444,
+          "spearman": 0.6761904761904762,
+          "top10_recall": 0.7
+        },
+        "test": {
+          "sign_agreement": 0.8333333333333334,
+          "spearman": 0.6996138996138996,
+          "top10_recall": 0.7
+        }
+      },
+      "D": {
+        "selection": {
+          "sign_agreement": 0.8194444444444444,
+          "spearman": 0.7427284427284427,
+          "top10_recall": 0.8
+        },
+        "test": {
+          "sign_agreement": 0.8333333333333334,
+          "spearman": 0.7714285714285715,
+          "top10_recall": 0.7
+        }
+      }
+    },
+    "têtes × rôle (576)": {
+      "N": {
+        "selection": {
+          "sign_agreement": 0.669361805994932,
+          "spearman": 0.4423288283217913,
+          "top10_recall": 0.5
+        },
+        "test": {
+          "sign_agreement": 0.6512455516014235,
+          "spearman": 0.39511032828473114,
+          "top10_recall": 0.5
+        }
+      },
+      "D": {
+        "selection": {
+          "sign_agreement": 0.6886982733781057,
+          "spearman": 0.48493880767588476,
+          "top10_recall": 0.6
+        },
+        "test": {
+          "sign_agreement": 0.6678635547576302,
+          "spearman": 0.4590819097745057,
+          "top10_recall": 0.6
+        }
+      }
+    },
+    "têtes entières (96)": {
+      "N": {
+        "selection": {
+          "sign_agreement": 0.671875,
+          "spearman": 0.5783301682040152,
+          "top10_recall": 0.6
+        },
+        "test": {
+          "sign_agreement": 0.6770833333333334,
+          "spearman": 0.5564432989690722,
+          "top10_recall": 0.6
+        }
+      },
+      "D": {
+        "selection": {
+          "sign_agreement": 0.734375,
+          "spearman": 0.6411353771025502,
+          "top10_recall": 0.6
+        },
+        "test": {
+          "sign_agreement": 0.7083333333333334,
+          "spearman": 0.548657080846446,
+          "top10_recall": 0.6
+        }
+      }
+    },
+    "cases du flux résiduel": {
+      "N": {
+        "selection": {
+          "sign_agreement": 0.7091308727905485,
+          "spearman": 0.5417105060487366,
+          "top10_recall": 0.8
+        },
+        "test": {
+          "sign_agreement": 0.6986754966887417,
+          "spearman": 0.5113967718111365,
+          "top10_recall": 0.9
+        }
+      },
+      "D": {
+        "selection": {
+          "sign_agreement": 0.6931137395131344,
+          "spearman": 0.5125569895857982,
+          "top10_recall": 0.8
+        },
+        "test": {
+          "sign_agreement": 0.6962524654832347,
+          "spearman": 0.4947554642277123,
+          "top10_recall": 0.8
+        }
+      }
+    }
+  },
+  "sets": {
+    "H2": {
+      "selection": {
+        "pairs": 16,
+        "flips": 10,
+        "median_N": 1.000131888228702,
+        "median_S": 0.0026153808387478165,
+        "reproduction_rate": 0.0,
+        "inversion_rate": 1.0,
+        "median_p": 0.019801980198019802,
+        "p_at_most_0.05": 14,
+        "above_all_random": 7,
+        "median_random_N": 0.0713649243017892,
+        "median_coverage": 0.024853801169590642
+      },
+      "test": {
+        "pairs": 19,
+        "flips": 12,
+        "median_N": 1.0012140117237676,
+        "median_S": 0.0005866816524380798,
+        "reproduction_rate": 0.0,
+        "inversion_rate": 1.0,
+        "median_p": 0.009900990099009901,
+        "p_at_most_0.05": 18,
+        "above_all_random": 11,
+        "median_random_N": 0.09720688970117897,
+        "median_coverage": 0.024691358024691357
+      }
+    },
+    "H3": {
+      "selection": {
+        "pairs": 16,
+        "flips": 10,
+        "median_N": 1.0000005501598976,
+        "median_S": 0.8016993486015426,
+        "reproduction_rate": 0.9,
+        "inversion_rate": 1.0,
+        "median_p": 0.009900990099009901,
+        "p_at_most_0.05": 15,
+        "above_all_random": 14,
+        "median_random_N": 0.04751421995653765,
+        "median_coverage": 0.3140432098765432
+      },
+      "test": {
+        "pairs": 19,
+        "flips": 12,
+        "median_N": 1.0000022451621373,
+        "median_S": 0.7211858671414255,
+        "reproduction_rate": 0.8333333333333334,
+        "inversion_rate": 1.0,
+        "median_p": 0.009900990099009901,
+        "p_at_most_0.05": 18,
+        "above_all_random": 16,
+        "median_random_N": 0.11785422074055116,
+        "median_coverage": 0.3140432098765432
+      }
+    }
+  },
+  "H3": {
+    "size": 77,
+    "units": [
+      "head.0.mlp@marqueurs",
+      "trunk.4.mlp@modifiés",
+      "trunk.10.attn@marqueurs",
+      "trunk.15.mlp@marqueurs",
+      "trunk.14.mlp@marqueurs",
+      "trunk.8.attn@question",
+      "trunk.14.attn@marqueurs",
+      "head.1.mlp@marqueurs",
+      "trunk.0.mlp@modifiés",
+      "trunk.9.conv@question",
+      "trunk.10.mlp@marqueurs",
+      "trunk.9.mlp@question",
+      "trunk.13.mlp@marqueurs",
+      "trunk.12.attn@marqueurs",
+      "trunk.8.mlp@question",
+      "trunk.10.attn@options",
+      "trunk.11.mlp@marqueurs",
+      "trunk.10.mlp@question",
+      "trunk.10.mlp@options",
+      "trunk.12.mlp@marqueurs",
+      "trunk.8.attn@modifiés",
+      "trunk.10.attn@question",
+      "trunk.7.mlp@modifiés",
+      "trunk.8.attn@options",
+      "trunk.11.conv@marqueurs",
+      "trunk.11.mlp@question",
+      "trunk.6.mlp@modifiés",
+      "trunk.10.attn@délimiteurs",
+      "head.0.attn@marqueurs",
+      "trunk.12.attn@question",
+      "trunk.5.attn@question",
+      "trunk.13.mlp@question",
+      "trunk.8.mlp@options",
+      "trunk.11.conv@question",
+      "trunk.5.attn@contexte",
+      "trunk.13.conv@marqueurs",
+      "trunk.7.conv@modifiés",
+      "trunk.6.mlp@question",
+      "trunk.7.mlp@question",
+      "trunk.9.mlp@options",
+      "trunk.7.mlp@contexte",
+      "trunk.5.mlp@question",
+      "trunk.10.mlp@délimiteurs",
+      "trunk.12.mlp@question",
+      "trunk.11.mlp@options",
+      "trunk.12.mlp@délimiteurs",
+      "trunk.9.mlp@contexte",
+      "trunk.9.mlp@modifiés",
+      "trunk.5.mlp@modifiés",
+      "trunk.13.mlp@délimiteurs",
+      "trunk.1.mlp@modifiés",
+      "trunk.15.conv@marqueurs",
+      "trunk.5.attn@modifiés",
+      "trunk.2.mlp@modifiés",
+      "trunk.9.conv@modifiés",
+      "trunk.4.mlp@question",
+      "trunk.8.mlp@contexte",
+      "trunk.8.attn@contexte",
+      "trunk.13.mlp@options",
+      "trunk.13.conv@question",
+      "trunk.7.conv@question",
+      "head.1.attn@marqueurs",
+      "trunk.11.conv@options",
+      "trunk.8.mlp@modifiés",
+      "trunk.2.attn@modifiés",
+      "trunk.11.mlp@délimiteurs",
+      "trunk.2.mlp@question",
+      "trunk.4.conv@question",
+      "trunk.14.attn@options",
+      "trunk.13.conv@délimiteurs",
+      "trunk.9.conv@délimiteurs",
+      "trunk.0.conv@contexte",
+      "trunk.3.conv@modifiés",
+      "trunk.5.mlp@délimiteurs",
+      "trunk.15.mlp@options",
+      "trunk.15.mlp@délimiteurs",
+      "trunk.1.mlp@contexte"
+    ]
+  },
+  "H2": {
+    "units": [
+      "trunk.8.attn@question",
+      "trunk.10.attn@marqueurs",
+      "trunk.10.attn@options",
+      "trunk.12.attn@marqueurs",
+      "trunk.14.attn@marqueurs",
+      "trunk.14.mlp@marqueurs",
+      "trunk.15.mlp@marqueurs",
+      "head.0.mlp@marqueurs"
+    ]
+  },
+  "criteria": {
+    "1. jeu de test (taille, inversions, JSON, question seule)": true,
+    "2. boucle recopiée = API au bit près": true,
+    "3. interventions exactes (identité, coupes complètes, univers)": true,
+    "4. D et N mesurés partout": true,
+    "5. conductance complète à 1 % et comparée": true,
+    "6. H2 et H3 mesurés sur les deux jeux": true,
+    "7. prédictions et localisation évaluées": true
+  }
+}

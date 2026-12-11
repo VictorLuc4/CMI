@@ -1,0 +1,440 @@
+{
+  "parameters": {
+    "SUFFICIENCY_TARGET": 0.8,
+    "RANDOM_SETS": 100,
+    "SEED": 0,
+    "P_VALUE": 0.05,
+    "MIN_ABS_DELTA": 0.01,
+    "SIGNIFICANCE": 0.0001
+  },
+  "summary": {
+    "decisions": 33,
+    "reliable": 11,
+    "with_circuit": 11,
+    "not_analysed": {},
+    "sizes": {
+      "inv_strong_2": 24,
+      "inv_fraud_2": 66,
+      "inv_fraud_3": 169,
+      "med_fit_1": 168,
+      "med_fit_2": 83,
+      "med_fit_3": 152,
+      "log_shipped_1": 38,
+      "log_shipped_3": 32,
+      "log_delay_1": 28,
+      "log_stock_1": 209,
+      "log_stock_3": 56
+    },
+    "coverages": {
+      "inv_strong_2": 0.04616588419405321,
+      "inv_fraud_2": 0.31220657276995306,
+      "inv_fraud_3": 0.7847222222222222,
+      "med_fit_1": 0.7457561728395061,
+      "med_fit_2": 0.3567251461988304,
+      "med_fit_3": 0.69,
+      "log_shipped_1": 0.16145833333333334,
+      "log_shipped_3": 0.15136876006441224,
+      "log_delay_1": 0.07583774250440917,
+      "log_stock_1": 0.9722222222222222,
+      "log_stock_3": 0.2777777777777778
+    },
+    "S": {
+      "inv_strong_2": 0.8174365912107581,
+      "inv_fraud_2": 0.8055013325897041,
+      "inv_fraud_3": 0.8625970530824378,
+      "med_fit_1": 0.8027818046270969,
+      "med_fit_2": 0.8914586550607362,
+      "med_fit_3": 0.8460929960610293,
+      "log_shipped_1": 0.807379500828969,
+      "log_shipped_3": 0.8133138039839153,
+      "log_delay_1": 0.8420502598732774,
+      "log_stock_1": 1.3234657652283424,
+      "log_stock_3": 0.8352350150523925
+    },
+    "N": {
+      "inv_strong_2": 0.9967689370506729,
+      "inv_fraud_2": 0.9999999216315782,
+      "inv_fraud_3": 0.9999986729964735,
+      "med_fit_1": 0.9999998727582063,
+      "med_fit_2": 1.0000205259954158,
+      "med_fit_3": 1.0000038114600407,
+      "log_shipped_1": 1.0002846609528262,
+      "log_shipped_3": 1.0002575659526567,
+      "log_delay_1": 0.9934446085333347,
+      "log_stock_1": 1.0,
+      "log_stock_3": 1.0000136127419665
+    },
+    "p_values": {
+      "inv_strong_2": 0.21782178217821782,
+      "inv_fraud_2": 0.2376237623762376,
+      "inv_fraud_3": null,
+      "med_fit_1": null,
+      "med_fit_2": 0.009900990099009901,
+      "med_fit_3": null,
+      "log_shipped_1": 0.31683168316831684,
+      "log_shipped_3": 0.31683168316831684,
+      "log_delay_1": 0.4158415841584158,
+      "log_stock_1": null,
+      "log_stock_3": 0.3069306930693069
+    },
+    "reproduces": 11,
+    "inverts": 11,
+    "median_size": 66,
+    "median_coverage": 0.31220657276995306,
+    "roles_in_circuits": {
+      "inv_strong_2": [
+        "citée",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "inv_fraud_2": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "inv_fraud_3": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "med_fit_1": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "med_fit_2": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "med_fit_3": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "log_shipped_1": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs"
+      ],
+      "log_shipped_3": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs"
+      ],
+      "log_delay_1": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "question"
+      ],
+      "log_stock_1": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ],
+      "log_stock_3": [
+        "citée",
+        "contexte",
+        "délimiteurs",
+        "marqueurs",
+        "options",
+        "question"
+      ]
+    },
+    "relay_in": [
+      "inv_strong_2",
+      "inv_fraud_2",
+      "inv_fraud_3",
+      "med_fit_1",
+      "med_fit_2",
+      "med_fit_3",
+      "log_shipped_1",
+      "log_shipped_3",
+      "log_delay_1",
+      "log_stock_1",
+      "log_stock_3"
+    ],
+    "jaccard_intra": 0.2625427204374573,
+    "jaccard_inter": 0.25333333333333335,
+    "jaccard_pairs": [
+      16,
+      39
+    ],
+    "units_in_all_circuits": [
+      "head.0.mlp@marqueurs",
+      "head.1.mlp@marqueurs",
+      "trunk.14.attn@marqueurs",
+      "trunk.14.mlp@marqueurs",
+      "trunk.15.mlp@marqueurs"
+    ],
+    "size_vs_abs_delta_spearman": 0.7818181818181819,
+    "top_reader": {
+      "inv_strong_2": "trunk.0.conv@citée",
+      "inv_fraud_2": "trunk.0.conv@citée",
+      "inv_fraud_3": "trunk.0.conv@citée",
+      "med_fit_1": "trunk.0.conv@citée",
+      "med_fit_2": "trunk.0.conv@citée",
+      "med_fit_3": "trunk.0.conv@citée",
+      "log_shipped_1": "trunk.0.conv@citée",
+      "log_shipped_3": "trunk.0.conv@citée",
+      "log_delay_1": "trunk.0.conv@délimiteurs",
+      "log_stock_1": "trunk.0.conv@citée",
+      "log_stock_3": "trunk.0.conv@citée"
+    },
+    "top_writer": {
+      "inv_strong_2": "head.0.mlp@marqueurs",
+      "inv_fraud_2": "head.0.mlp@marqueurs",
+      "inv_fraud_3": "head.0.mlp@marqueurs",
+      "med_fit_1": "head.0.mlp@marqueurs",
+      "med_fit_2": "head.0.mlp@marqueurs",
+      "med_fit_3": "head.0.mlp@marqueurs",
+      "log_shipped_1": "head.0.mlp@marqueurs",
+      "log_shipped_3": "head.0.mlp@marqueurs",
+      "log_delay_1": "head.0.mlp@marqueurs",
+      "log_stock_1": "head.0.mlp@marqueurs",
+      "log_stock_3": "head.0.mlp@marqueurs"
+    },
+    "search_seconds": {
+      "inv_strong_2": 399.4731054999993,
+      "inv_fraud_2": 996.1969670409999,
+      "inv_fraud_3": 1599.150164458999,
+      "med_fit_1": 1520.5714298329985,
+      "med_fit_2": 1161.8124252909984,
+      "med_fit_3": 1681.738489542,
+      "log_shipped_1": 628.0710652080015,
+      "log_shipped_3": 608.1086142080021,
+      "log_delay_1": 451.2100839170016,
+      "log_stock_1": 1651.3561479579985,
+      "log_stock_3": 770.7460913340001
+    },
+    "edges_seconds": {
+      "inv_strong_2": 23.530823417000647,
+      "inv_fraud_2": 172.80998979200012,
+      "inv_fraud_3": 868.3010565000004,
+      "med_fit_1": 895.8557424169994,
+      "med_fit_2": 264.7152202090001,
+      "med_fit_3": 789.643566625,
+      "log_shipped_1": 52.67350562499996,
+      "log_shipped_3": 42.599424667001585,
+      "log_delay_1": 27.113097375000507,
+      "log_stock_1": 1304.757297125001,
+      "log_stock_3": 107.58906037499764
+    },
+    "edges_count": {
+      "inv_strong_2": 320,
+      "inv_fraud_2": 2217,
+      "inv_fraud_3": 14185,
+      "med_fit_1": 14025,
+      "med_fit_2": 3477,
+      "med_fit_3": 11498,
+      "log_shipped_1": 762,
+      "log_shipped_3": 551,
+      "log_delay_1": 428,
+      "log_stock_1": 21649,
+      "log_stock_3": 1608
+    }
+  },
+  "comparison": {
+    "top_unit_by_N": {
+      "inv_strong_2": "trunk.10.attn@marqueurs",
+      "inv_fraud_2": "trunk.0.conv@citée",
+      "inv_fraud_3": "head.0.mlp@marqueurs",
+      "med_fit_1": "trunk.0.conv@citée",
+      "med_fit_2": "trunk.0.mlp@citée",
+      "med_fit_3": "trunk.0.conv@citée",
+      "log_shipped_1": "trunk.8.mlp@question",
+      "log_shipped_3": "trunk.5.mlp@citée",
+      "log_delay_1": "trunk.2.mlp@délimiteurs",
+      "log_stock_1": "trunk.0.conv@citée",
+      "log_stock_3": "trunk.1.conv@citée",
+      "inv_strong_1": "trunk.5.attn@citée",
+      "inv_strong_3": "trunk.0.mlp@citée",
+      "inv_fraud_1": "trunk.6.mlp@citée",
+      "inv_loss_1": "trunk.2.attn@citée",
+      "inv_loss_2": "trunk.0.conv@citée",
+      "inv_loss_3": "trunk.0.conv@citée",
+      "loan_good_1": "trunk.0.conv@citée",
+      "loan_good_2": "trunk.2.attn@délimiteurs",
+      "loan_good_3": "trunk.8.attn@citée",
+      "loan_bad_1": "trunk.8.mlp@question",
+      "loan_bad_2": "trunk.4.mlp@délimiteurs",
+      "loan_bad_3": "trunk.4.conv@citée",
+      "loan_debt_2": "trunk.0.conv@citée",
+      "loan_debt_3": "trunk.0.conv@citée",
+      "med_fever_2": "trunk.8.attn@question",
+      "med_fever_3": "trunk.0.mlp@citée",
+      "med_allergy_1": "head.0.mlp@marqueurs",
+      "med_allergy_2": "trunk.0.conv@citée",
+      "med_allergy_3": "trunk.8.attn@question",
+      "log_shipped_2": "trunk.5.attn@citée",
+      "log_delay_2": "trunk.0.conv@citée",
+      "log_stock_2": "trunk.2.attn@citée"
+    },
+    "top_unit_counts": {
+      "head.0.mlp@marqueurs": 2,
+      "trunk.0.conv@citée": 11,
+      "trunk.0.mlp@citée": 3,
+      "trunk.1.conv@citée": 1,
+      "trunk.10.attn@marqueurs": 1,
+      "trunk.2.attn@citée": 2,
+      "trunk.2.attn@délimiteurs": 1,
+      "trunk.2.mlp@délimiteurs": 1,
+      "trunk.4.conv@citée": 1,
+      "trunk.4.mlp@délimiteurs": 1,
+      "trunk.5.attn@citée": 2,
+      "trunk.5.mlp@citée": 1,
+      "trunk.6.mlp@citée": 1,
+      "trunk.8.attn@citée": 1,
+      "trunk.8.attn@question": 2,
+      "trunk.8.mlp@question": 2
+    },
+    "relay_N_median": {
+      "fiables": 0.9472943385661545,
+      "autres": 0.9264126347146543
+    },
+    "top5_frequency": {
+      "trunk.0.conv@citée": {
+        "fiables": 7,
+        "autres": 13
+      },
+      "head.0.mlp@marqueurs": {
+        "fiables": 8,
+        "autres": 11
+      },
+      "trunk.8.attn@question": {
+        "fiables": 6,
+        "autres": 8
+      },
+      "trunk.5.attn@citée": {
+        "fiables": 5,
+        "autres": 8
+      },
+      "trunk.10.attn@marqueurs": {
+        "fiables": 4,
+        "autres": 6
+      },
+      "trunk.2.attn@citée": {
+        "fiables": 3,
+        "autres": 7
+      },
+      "trunk.0.mlp@citée": {
+        "fiables": 2,
+        "autres": 5
+      },
+      "trunk.8.mlp@question": {
+        "fiables": 2,
+        "autres": 5
+      },
+      "trunk.2.mlp@citée": {
+        "fiables": 3,
+        "autres": 2
+      },
+      "trunk.15.mlp@marqueurs": {
+        "fiables": 1,
+        "autres": 3
+      },
+      "trunk.2.mlp@délimiteurs": {
+        "fiables": 1,
+        "autres": 3
+      },
+      "trunk.2.attn@délimiteurs": {
+        "fiables": 1,
+        "autres": 3
+      },
+      "trunk.5.mlp@citée": {
+        "fiables": 2,
+        "autres": 1
+      },
+      "trunk.9.mlp@citée": {
+        "fiables": 1,
+        "autres": 2
+      },
+      "trunk.9.mlp@question": {
+        "fiables": 0,
+        "autres": 3
+      }
+    }
+  },
+  "predictions": {
+    "P1": {
+      "value": 0.31220657276995306,
+      "confirmed": false,
+      "statement": "la part médiane du modèle couverte par les circuits est au plus 20 %"
+    },
+    "P2": {
+      "value": [
+        11,
+        11
+      ],
+      "confirmed": true,
+      "statement": "chaque circuit contient au moins une unité au rôle citée et une au rôle marqueurs"
+    },
+    "P3": {
+      "value": [
+        11,
+        11
+      ],
+      "confirmed": true,
+      "statement": "head.0.mlp@marqueurs est dans au moins 2/3 des circuits"
+    },
+    "P4": {
+      "value": [
+        0.2625427204374573,
+        0.25333333333333335
+      ],
+      "confirmed": true,
+      "statement": "le Jaccard médian entre circuits du même domaine dépasse celui entre domaines différents"
+    },
+    "P5": {
+      "value": [
+        1,
+        7
+      ],
+      "confirmed": false,
+      "statement": "là où elle est définie, la spécificité donne p ≤ 0,05 pour au moins 2/3 des circuits"
+    }
+  },
+  "criteria": {
+    "1_exactitude": true,
+    "2_effets_par_unite": true,
+    "3_circuits_mesures": true,
+    "4_aretes_et_graphes": true,
+    "5_justifications_et_nombres": true,
+    "6_rejeu_au_bit_pres": true,
+    "7_seuils_et_predictions": true,
+    "8_code": true
+  },
+  "code": {
+    "from_pretrained_calls": [
+      "instrument.py"
+    ],
+    "generate_calls": [],
+    "replay_reads_step8": [],
+    "ok": true
+  },
+  "unknown_numbers": {},
+  "missing_sections": []
+}

@@ -1,0 +1,507 @@
+{
+  "case": {
+    "id": "refund",
+    "state": "I was charged twice this month, please refund one of them.",
+    "question": "Is the customer asking for a refund?",
+    "expected": "yes"
+  },
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "ids": [
+    1,
+    17,
+    550,
+    953,
+    15418,
+    11126,
+    1033,
+    5805,
+    521,
+    8694,
+    53467,
+    1235,
+    803,
+    1377,
+    523,
+    18,
+    4940,
+    779,
+    13608,
+    14065,
+    875,
+    768,
+    53467,
+    540,
+    19,
+    16,
+    4831,
+    535,
+    1295,
+    521,
+    779,
+    8294,
+    2177,
+    1014,
+    3965,
+    20,
+    19,
+    16,
+    3347,
+    535,
+    18672,
+    521,
+    779,
+    8294,
+    10995,
+    20,
+    21
+  ],
+  "markers": [
+    25,
+    37
+  ],
+  "annotations": [
+    {
+      "position": 0,
+      "token_id": 1,
+      "token": "<|startoftext|>",
+      "segment": "bos",
+      "option": null,
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 1,
+      "token_id": 17,
+      "token": "<|reserved_7|>",
+      "segment": "state",
+      "option": null,
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 2,
+      "token_id": 550,
+      "token": "I",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 3,
+      "token_id": 953,
+      "token": "Ġwas",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 4,
+      "token_id": 15418,
+      "token": "Ġcharged",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 5,
+      "token_id": 11126,
+      "token": "Ġtwice",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 6,
+      "token_id": 1033,
+      "token": "Ġthis",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 7,
+      "token_id": 5805,
+      "token": "Ġmonth",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 8,
+      "token_id": 521,
+      "token": ",",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 9,
+      "token_id": 8694,
+      "token": "Ġplease",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 10,
+      "token_id": 53467,
+      "token": "Ġrefund",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 11,
+      "token_id": 1235,
+      "token": "Ġone",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 12,
+      "token_id": 803,
+      "token": "Ġof",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 13,
+      "token_id": 1377,
+      "token": "Ġthem",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 14,
+      "token_id": 523,
+      "token": ".",
+      "segment": "state",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 15,
+      "token_id": 18,
+      "token": "<|reserved_8|>",
+      "segment": "question",
+      "option": null,
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 16,
+      "token_id": 4940,
+      "token": "Is",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 17,
+      "token_id": 779,
+      "token": "Ġthe",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 18,
+      "token_id": 13608,
+      "token": "Ġcustomer",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 19,
+      "token_id": 14065,
+      "token": "Ġasking",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 20,
+      "token_id": 875,
+      "token": "Ġfor",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 21,
+      "token_id": 768,
+      "token": "Ġa",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 22,
+      "token_id": 53467,
+      "token": "Ġrefund",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 23,
+      "token_id": 540,
+      "token": "?",
+      "segment": "question",
+      "option": null,
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 24,
+      "token_id": 19,
+      "token": "<|reserved_9|>",
+      "segment": "option",
+      "option": "false",
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 25,
+      "token_id": 16,
+      "token": "<|mask|>",
+      "segment": "option",
+      "option": "false",
+      "is_special": true,
+      "is_marker": true
+    },
+    {
+      "position": 26,
+      "token_id": 4831,
+      "token": "Ġfalse",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 27,
+      "token_id": 535,
+      "token": ":",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 28,
+      "token_id": 1295,
+      "token": "Ġno",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 29,
+      "token_id": 521,
+      "token": ",",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 30,
+      "token_id": 779,
+      "token": "Ġthe",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 31,
+      "token_id": 8294,
+      "token": "Ġstatement",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 32,
+      "token_id": 2177,
+      "token": "Ġdoes",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 33,
+      "token_id": 1014,
+      "token": "Ġnot",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 34,
+      "token_id": 3965,
+      "token": "Ġhold",
+      "segment": "option",
+      "option": "false",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 35,
+      "token_id": 20,
+      "token": "<|reserved_10|>",
+      "segment": "option",
+      "option": "false",
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 36,
+      "token_id": 19,
+      "token": "<|reserved_9|>",
+      "segment": "option",
+      "option": "true",
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 37,
+      "token_id": 16,
+      "token": "<|mask|>",
+      "segment": "option",
+      "option": "true",
+      "is_special": true,
+      "is_marker": true
+    },
+    {
+      "position": 38,
+      "token_id": 3347,
+      "token": "Ġtrue",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 39,
+      "token_id": 535,
+      "token": ":",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 40,
+      "token_id": 18672,
+      "token": "Ġyes",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 41,
+      "token_id": 521,
+      "token": ",",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 42,
+      "token_id": 779,
+      "token": "Ġthe",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 43,
+      "token_id": 8294,
+      "token": "Ġstatement",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 44,
+      "token_id": 10995,
+      "token": "Ġholds",
+      "segment": "option",
+      "option": "true",
+      "is_special": false,
+      "is_marker": false
+    },
+    {
+      "position": 45,
+      "token_id": 20,
+      "token": "<|reserved_10|>",
+      "segment": "option",
+      "option": "true",
+      "is_special": true,
+      "is_marker": false
+    },
+    {
+      "position": 46,
+      "token_id": 21,
+      "token": "<|reserved_11|>",
+      "segment": "decide",
+      "option": null,
+      "is_special": true,
+      "is_marker": false
+    }
+  ],
+  "probs_yes_no": [
+    0.9984697699546814,
+    0.001530157751403749
+  ],
+  "logits_false_true": [
+    -2.0755574703216553,
+    8.7236328125
+  ],
+  "metric": 10.799190521240234,
+  "temperature": 1.6663223505020142
+}

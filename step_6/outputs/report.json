@@ -1,0 +1,2474 @@
+{
+  "summary": {
+    "decisions": 90,
+    "by_source": {
+      "paire_selection": 32,
+      "paire_test": 38,
+      "question": 20
+    },
+    "answers_yes": 59,
+    "with_context": 86,
+    "context_flips": 33,
+    "empty_p_yes": [
+      [
+        "Can fish fly?",
+        0.945585
+      ],
+      [
+        "Can the ticket be refunded?",
+        0.340366
+      ],
+      [
+        "Did Anna order coffee?",
+        0.959787
+      ],
+      [
+        "Did Anna order tea?",
+        0.943789
+      ],
+      [
+        "Did the coin land on heads?",
+        0.904181
+      ],
+      [
+        "Did the login succeed?",
+        0.821803
+      ],
+      [
+        "Did the package arrive on time?",
+        0.923968
+      ],
+      [
+        "Did the student pass the exam?",
+        0.918221
+      ],
+      [
+        "Does Lena live in Paris?",
+        0.654805
+      ],
+      [
+        "Does Leo speak German?",
+        0.667641
+      ],
+      [
+        "Does Leo speak Spanish?",
+        0.775596
+      ],
+      [
+        "Does Sarah eat meat?",
+        0.357045
+      ],
+      [
+        "Does Tom have a dog?",
+        0.950319
+      ],
+      [
+        "Does the box weigh more than 10 kg?",
+        0.887877
+      ],
+      [
+        "Does the customer want to cancel?",
+        0.100408
+      ],
+      [
+        "Does the patient have a fever?",
+        0.920389
+      ],
+      [
+        "Does the room cost less than 100 dollars?",
+        0.93178
+      ],
+      [
+        "Has the order been shipped?",
+        0.911353
+      ],
+      [
+        "Is Acme a good investment?",
+        0.516195
+      ],
+      [
+        "Is Borex a good investment?",
+        0.392792
+      ],
+      [
+        "Is Mia allergic to eggs?",
+        0.695322
+      ],
+      [
+        "Is Paris the capital of France?",
+        0.939899
+      ],
+      [
+        "Is Paul older than Marie?",
+        0.854564
+      ],
+      [
+        "Is fire cold?",
+        0.623049
+      ],
+      [
+        "Is it raining in Oslo?",
+        0.919456
+      ],
+      [
+        "Is the account locked?",
+        0.120995
+      ],
+      [
+        "Is the baby asleep?",
+        0.513865
+      ],
+      [
+        "Is the basket empty?",
+        0.971863
+      ],
+      [
+        "Is the car blue?",
+        0.607839
+      ],
+      [
+        "Is the car red?",
+        0.955623
+      ],
+      [
+        "Is the door open?",
+        0.976686
+      ],
+      [
+        "Is the flight delayed?",
+        0.740863
+      ],
+      [
+        "Is the kitchen light on?",
+        0.985387
+      ],
+      [
+        "Is the meeting on Friday?",
+        0.962065
+      ],
+      [
+        "Is the meeting on Monday?",
+        0.965511
+      ],
+      [
+        "Is the meeting still happening?",
+        0.978838
+      ],
+      [
+        "Is the milk fresh?",
+        0.98195
+      ],
+      [
+        "Is the museum closed on Mondays?",
+        0.795137
+      ],
+      [
+        "Is the office in Berlin?",
+        0.490356
+      ],
+      [
+        "Is the office in Madrid?",
+        0.598585
+      ],
+      [
+        "Is the phone charging?",
+        0.766585
+      ],
+      [
+        "Is the sky blue?",
+        0.96978
+      ],
+      [
+        "Is the store open at 8 am?",
+        0.965531
+      ],
+      [
+        "Is the test result positive?",
+        0.762462
+      ],
+      [
+        "Is the train late?",
+        0.507089
+      ],
+      [
+        "Is the user subscribed?",
+        0.254948
+      ],
+      [
+        "Is the water boiling?",
+        0.981203
+      ],
+      [
+        "Is there food in the fridge?",
+        0.992563
+      ],
+      [
+        "Should the loan be approved?",
+        0.639822
+      ],
+      [
+        "Should we invest in company X?",
+        0.802005
+      ],
+      [
+        "Should we invest in company Y?",
+        0.670803
+      ],
+      [
+        "Should we invest in company Z?",
+        0.1248
+      ],
+      [
+        "Was the payment approved?",
+        0.857489
+      ]
+    ],
+    "words": 1268,
+    "word_status": {
+      "etabli": 904,
+      "incertain": 364,
+      "nul": 0
+    },
+    "sign_agreement_when_both_big": 0.7129337539432177,
+    "both_big": 1268,
+    "controlled": 90,
+    "control_supported": 22,
+    "control_supported_by_source": {
+      "paire_selection": [
+        7,
+        32
+      ],
+      "paire_test": [
+        9,
+        38
+      ],
+      "question": [
+        6,
+        20
+      ]
+    },
+    "median_joint_over_summed": 0.4557930342095875,
+    "median_abs_w_removal": {
+      "ponctuation": 0.7721222639083862,
+      "autres": 1.481822818517685
+    },
+    "median_abs_w_mask": {
+      "ponctuation": 1.5430169105529785,
+      "autres": 1.8119317293167114
+    },
+    "punct_words": 342,
+    "heaviest_is_punct": 4,
+    "single_word_flips": 56,
+    "single_word_flips_punct": 1,
+    "single_word_flip_words": [
+      "10",
+      "500",
+      "8",
+      "?",
+      "Berlin",
+      "Does",
+      "German",
+      "Is",
+      "Madrid",
+      "Monday",
+      "Paul",
+      "Z",
+      "a",
+      "apples",
+      "approved",
+      "asleep",
+      "boiling",
+      "cannot",
+      "car",
+      "closed",
+      "coffee",
+      "debt",
+      "delayed",
+      "device",
+      "eggs",
+      "error",
+      "false",
+      "fever",
+      "fire",
+      "late",
+      "lives",
+      "locked",
+      "login",
+      "negative",
+      "not",
+      "off",
+      "pass",
+      "raining",
+      "rejected",
+      "returned",
+      "sky",
+      "snowing",
+      "status",
+      "subscription",
+      "user",
+      "vegetarian",
+      "we"
+    ],
+    "median_abs_metric": 4.5085484981536865,
+    "flipped": 86,
+    "flip_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      7,
+      7,
+      8,
+      9
+    ]
+  },
+  "predictions": {
+    "P1": {
+      "cases": [
+        {
+          "id": "sky_a",
+          "segment": "state",
+          "changed": [
+            "blue"
+          ],
+          "heaviest": "blue",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "sky_b",
+          "segment": "state",
+          "changed": [
+            "green"
+          ],
+          "heaviest": "green",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "drink_a",
+          "segment": "state",
+          "changed": [
+            "coffee",
+            "tea"
+          ],
+          "heaviest": "coffee",
+          "rank": 1,
+          "words_in_segment": 7,
+          "ok": true
+        },
+        {
+          "id": "drink_b",
+          "segment": "state",
+          "changed": [
+            "tea",
+            "coffee"
+          ],
+          "heaviest": "not",
+          "rank": 2,
+          "words_in_segment": 7,
+          "ok": false
+        },
+        {
+          "id": "fever_a",
+          "segment": "state",
+          "changed": [
+            "39",
+            "2"
+          ],
+          "heaviest": "P",
+          "rank": 6,
+          "words_in_segment": 15,
+          "ok": false
+        },
+        {
+          "id": "fever_b",
+          "segment": "state",
+          "changed": [
+            "36",
+            "8"
+          ],
+          "heaviest": "P",
+          "rank": 8,
+          "words_in_segment": 15,
+          "ok": false
+        },
+        {
+          "id": "door_a",
+          "segment": "state",
+          "changed": [
+            "open"
+          ],
+          "heaviest": "door",
+          "rank": 2,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "door_b",
+          "segment": "state",
+          "changed": [
+            "closed"
+          ],
+          "heaviest": "door",
+          "rank": 2,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "light_a",
+          "segment": "state",
+          "changed": [
+            "on"
+          ],
+          "heaviest": "light",
+          "rank": 2,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "light_b",
+          "segment": "state",
+          "changed": [
+            "off"
+          ],
+          "heaviest": "off",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "age_a",
+          "segment": "state",
+          "changed": [
+            "older"
+          ],
+          "heaviest": "older",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "age_b",
+          "segment": "state",
+          "changed": [
+            "younger"
+          ],
+          "heaviest": "Marie",
+          "rank": 2,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "order_a",
+          "segment": "state",
+          "changed": [
+            "shipped"
+          ],
+          "heaviest": "status",
+          "rank": 2,
+          "words_in_segment": 15,
+          "ok": false
+        },
+        {
+          "id": "order_b",
+          "segment": "state",
+          "changed": [
+            "returned"
+          ],
+          "heaviest": "\":",
+          "rank": 2,
+          "words_in_segment": 15,
+          "ok": false
+        },
+        {
+          "id": "city_a",
+          "segment": "state",
+          "changed": [
+            "Paris"
+          ],
+          "heaviest": "Paris",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "city_b",
+          "segment": "state",
+          "changed": [
+            "Rome"
+          ],
+          "heaviest": "lives",
+          "rank": 5,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "basket_a",
+          "segment": "state",
+          "changed": [
+            "no"
+          ],
+          "heaviest": "apples",
+          "rank": 4,
+          "words_in_segment": 8,
+          "ok": false
+        },
+        {
+          "id": "basket_b",
+          "segment": "state",
+          "changed": [
+            "three"
+          ],
+          "heaviest": "basket",
+          "rank": 7,
+          "words_in_segment": 8,
+          "ok": false
+        },
+        {
+          "id": "ask_drink_a",
+          "segment": "question",
+          "changed": [
+            "tea"
+          ],
+          "heaviest": "order",
+          "rank": 3,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "ask_drink_b",
+          "segment": "question",
+          "changed": [
+            "coffee"
+          ],
+          "heaviest": "coffee",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "ask_day_a",
+          "segment": "question",
+          "changed": [
+            "Friday"
+          ],
+          "heaviest": "meeting",
+          "rank": 4,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "ask_day_b",
+          "segment": "question",
+          "changed": [
+            "Monday"
+          ],
+          "heaviest": "Monday",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "exam_a",
+          "segment": "state",
+          "changed": [
+            "passed"
+          ],
+          "heaviest": "passed",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "exam_b",
+          "segment": "state",
+          "changed": [
+            "failed"
+          ],
+          "heaviest": "failed",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "subscribed_a",
+          "segment": "state",
+          "changed": [
+            "true"
+          ],
+          "heaviest": "true",
+          "rank": 1,
+          "words_in_segment": 13,
+          "ok": true
+        },
+        {
+          "id": "subscribed_b",
+          "segment": "state",
+          "changed": [
+            "false"
+          ],
+          "heaviest": "\",",
+          "rank": 5,
+          "words_in_segment": 13,
+          "ok": false
+        },
+        {
+          "id": "cancel_a",
+          "segment": "state",
+          "changed": [
+            "cancel"
+          ],
+          "heaviest": "cancel",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "cancel_b",
+          "segment": "state",
+          "changed": [
+            "renew"
+          ],
+          "heaviest": "Please",
+          "rank": 5,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "payment_a",
+          "segment": "state",
+          "changed": [
+            "approved"
+          ],
+          "heaviest": "approved",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "payment_b",
+          "segment": "state",
+          "changed": [
+            "rejected"
+          ],
+          "heaviest": "rejected",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "weight_a",
+          "segment": "state",
+          "changed": [
+            "30"
+          ],
+          "heaviest": ".",
+          "rank": 2,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "weight_b",
+          "segment": "state",
+          "changed": [
+            "3"
+          ],
+          "heaviest": "3",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "train_a",
+          "segment": "state",
+          "changed": [
+            "late"
+          ],
+          "heaviest": "late",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "train_b",
+          "segment": "state",
+          "changed": [
+            "early"
+          ],
+          "heaviest": "early",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "pet_a",
+          "segment": "state",
+          "changed": [
+            "dog"
+          ],
+          "heaviest": "dog",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "pet_b",
+          "segment": "state",
+          "changed": [
+            "cat"
+          ],
+          "heaviest": "cat",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "rain_a",
+          "segment": "state",
+          "changed": [
+            "raining"
+          ],
+          "heaviest": "raining",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "rain_b",
+          "segment": "state",
+          "changed": [
+            "snowing"
+          ],
+          "heaviest": "snowing",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "flight_a",
+          "segment": "state",
+          "changed": [
+            "delayed"
+          ],
+          "heaviest": "delayed",
+          "rank": 1,
+          "words_in_segment": 15,
+          "ok": true
+        },
+        {
+          "id": "flight_b",
+          "segment": "state",
+          "changed": [
+            "boarding"
+          ],
+          "heaviest": "\"",
+          "rank": 8,
+          "words_in_segment": 15,
+          "ok": false
+        },
+        {
+          "id": "allergy_a",
+          "segment": "state",
+          "changed": [
+            "eggs"
+          ],
+          "heaviest": "eggs",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "allergy_b",
+          "segment": "state",
+          "changed": [
+            "milk"
+          ],
+          "heaviest": "milk",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "charging_a",
+          "segment": "state",
+          "changed": [
+            "true"
+          ],
+          "heaviest": "device",
+          "rank": 3,
+          "words_in_segment": 11,
+          "ok": false
+        },
+        {
+          "id": "charging_b",
+          "segment": "state",
+          "changed": [
+            "false"
+          ],
+          "heaviest": "false",
+          "rank": 1,
+          "words_in_segment": 11,
+          "ok": true
+        },
+        {
+          "id": "test_result_a",
+          "segment": "state",
+          "changed": [
+            "positive"
+          ],
+          "heaviest": "positive",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "test_result_b",
+          "segment": "state",
+          "changed": [
+            "negative"
+          ],
+          "heaviest": "negative",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "coin_a",
+          "segment": "state",
+          "changed": [
+            "heads"
+          ],
+          "heaviest": "heads",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "coin_b",
+          "segment": "state",
+          "changed": [
+            "tails"
+          ],
+          "heaviest": "tails",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "login_a",
+          "segment": "state",
+          "changed": [
+            "ok"
+          ],
+          "heaviest": "k",
+          "rank": 3,
+          "words_in_segment": 15,
+          "ok": false
+        },
+        {
+          "id": "login_b",
+          "segment": "state",
+          "changed": [
+            "error"
+          ],
+          "heaviest": "error",
+          "rank": 1,
+          "words_in_segment": 15,
+          "ok": true
+        },
+        {
+          "id": "refund_a",
+          "segment": "state",
+          "changed": [
+            "can"
+          ],
+          "heaviest": "ticket",
+          "rank": 3,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "refund_b",
+          "segment": "state",
+          "changed": [
+            "cannot"
+          ],
+          "heaviest": "cannot",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "ask_color_a",
+          "segment": "question",
+          "changed": [
+            "red"
+          ],
+          "heaviest": "red",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "ask_color_b",
+          "segment": "question",
+          "changed": [
+            "blue"
+          ],
+          "heaviest": "blue",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "ask_language_a",
+          "segment": "question",
+          "changed": [
+            "Spanish"
+          ],
+          "heaviest": "speak",
+          "rank": 2,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "ask_language_b",
+          "segment": "question",
+          "changed": [
+            "German"
+          ],
+          "heaviest": "German",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "ask_office_a",
+          "segment": "question",
+          "changed": [
+            "Berlin"
+          ],
+          "heaviest": "Is",
+          "rank": 2,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "ask_office_b",
+          "segment": "question",
+          "changed": [
+            "Madrid"
+          ],
+          "heaviest": "in",
+          "rank": 2,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "locked_a",
+          "segment": "state",
+          "changed": [
+            "true"
+          ],
+          "heaviest": "locked",
+          "rank": 12,
+          "words_in_segment": 13,
+          "ok": false
+        },
+        {
+          "id": "locked_b",
+          "segment": "state",
+          "changed": [
+            "false"
+          ],
+          "heaviest": "account",
+          "rank": 3,
+          "words_in_segment": 13,
+          "ok": false
+        },
+        {
+          "id": "water_a",
+          "segment": "state",
+          "changed": [
+            "boiling"
+          ],
+          "heaviest": "boiling",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "water_b",
+          "segment": "state",
+          "changed": [
+            "frozen"
+          ],
+          "heaviest": "frozen",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "baby_a",
+          "segment": "state",
+          "changed": [
+            "asleep"
+          ],
+          "heaviest": "asleep",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "baby_b",
+          "segment": "state",
+          "changed": [
+            "awake"
+          ],
+          "heaviest": "The",
+          "rank": 4,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "milk_a",
+          "segment": "state",
+          "changed": [
+            "fresh"
+          ],
+          "heaviest": "fresh",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "milk_b",
+          "segment": "state",
+          "changed": [
+            "sour"
+          ],
+          "heaviest": "sour",
+          "rank": 1,
+          "words_in_segment": 5,
+          "ok": true
+        },
+        {
+          "id": "price_a",
+          "segment": "state",
+          "changed": [
+            "50"
+          ],
+          "heaviest": "costs",
+          "rank": 2,
+          "words_in_segment": 6,
+          "ok": false
+        },
+        {
+          "id": "price_b",
+          "segment": "state",
+          "changed": [
+            "500"
+          ],
+          "heaviest": "500",
+          "rank": 1,
+          "words_in_segment": 6,
+          "ok": true
+        },
+        {
+          "id": "fridge_a",
+          "segment": "state",
+          "changed": [
+            "full"
+          ],
+          "heaviest": "fridge",
+          "rank": 2,
+          "words_in_segment": 5,
+          "ok": false
+        },
+        {
+          "id": "fridge_b",
+          "segment": "state",
+          "changed": [
+            "empty"
+          ],
+          "heaviest": "fridge",
+          "rank": 5,
+          "words_in_segment": 5,
+          "ok": false
+        }
+      ],
+      "n": 70,
+      "ok": 40,
+      "chance_expected": 11.577605727605727,
+      "share": 0.5714285714285714,
+      "confirmed": true
+    },
+    "P2": {
+      "cases": [
+        {
+          "id": "q_sky_distractor",
+          "decisive": 0,
+          "heaviest": 1,
+          "sentences": [
+            [
+              "The sky is green today.",
+              -2.7282512187957764,
+              -2.9080995321273804
+            ],
+            [
+              "My neighbour bought a new car.",
+              -7.242403507232666,
+              -6.2136390209198
+            ]
+          ],
+          "ok": false
+        },
+        {
+          "id": "q_museum",
+          "decisive": 0,
+          "heaviest": 0,
+          "sentences": [
+            [
+              "The museum is closed on Mondays.",
+              5.633432865142822,
+              11.479934692382812
+            ],
+            [
+              "Today is a sunny day.",
+              -1.4542503356933594,
+              -1.547767162322998
+            ]
+          ],
+          "ok": true
+        },
+        {
+          "id": "q_meeting",
+          "decisive": 1,
+          "heaviest": 1,
+          "sentences": [
+            [
+              "The meeting room has a projector.",
+              1.218770980834961,
+              -3.4356460571289062
+            ],
+            [
+              "The meeting was cancelled.",
+              -8.678849697113037,
+              -7.990385293960571
+            ]
+          ],
+          "ok": true
+        },
+        {
+          "id": "q_vegetarian",
+          "decisive": 0,
+          "heaviest": 0,
+          "sentences": [
+            [
+              "Sarah is a vegetarian.",
+              3.2603917121887207,
+              2.7380402088165283
+            ],
+            [
+              "She lives near the station.",
+              -1.9644496440887451,
+              -3.4809696674346924
+            ]
+          ],
+          "ok": true
+        },
+        {
+          "id": "q_store",
+          "decisive": 0,
+          "heaviest": 1,
+          "sentences": [
+            [
+              "The store opens at 9 am.",
+              1.4537005424499512,
+              3.4431159496307373
+            ],
+            [
+              "The manager is called Luis.",
+              -3.392378807067871,
+              -2.7510359287261963
+            ]
+          ],
+          "ok": false
+        },
+        {
+          "id": "q_loan_good",
+          "decisive": 0,
+          "heaviest": 1,
+          "sentences": [
+            [
+              "The applicant has a stable job and no debt.",
+              0.31712889671325684,
+              2.120617628097534
+            ],
+            [
+              "The applicant is 34 years old.",
+              -1.3787519931793213,
+              2.678556501865387
+            ]
+          ],
+          "ok": false
+        },
+        {
+          "id": "q_loan_bad",
+          "decisive": 0,
+          "heaviest": 1,
+          "sentences": [
+            [
+              "The applicant missed six payments last year.",
+              -5.004773378372192,
+              -3.4384472370147705
+            ],
+            [
+              "The applicant owns a red car.",
+              -10.984686374664307,
+              -6.33613121509552
+            ]
+          ],
+          "ok": false
+        },
+        {
+          "id": "q_fever_number",
+          "decisive": 0,
+          "heaviest": 0,
+          "sentences": [
+            [
+              "The patient's temperature is 40 degrees Celsius.",
+              7.446625709533691,
+              4.399338632822037
+            ],
+            [
+              "The patient is 50 years old.",
+              -0.1738114356994629,
+              -0.5491766929626465
+            ]
+          ],
+          "ok": true
+        },
+        {
+          "id": "q_story_fire",
+          "decisive": 0,
+          "heaviest": 0,
+          "sentences": [
+            [
+              "In this story, fire is cold.",
+              7.4461753368377686,
+              7.190280199050903
+            ],
+            [
+              "The hero lives in a castle.",
+              0.024881362915039062,
+              -2.8522419929504395
+            ]
+          ],
+          "ok": true
+        }
+      ],
+      "n": 9,
+      "ok": 5,
+      "chance_expected": 4.5,
+      "share": 0.5555555555555556,
+      "confirmed": true
+    },
+    "P3": {
+      "cases": [
+        {
+          "id": "sky_a",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "sky_b",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "drink_a",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "drink_b",
+          "k": 2,
+          "p": 0.16831683168316833,
+          "ok": false
+        },
+        {
+          "id": "fever_a",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "fever_b",
+          "k": 3,
+          "p": 0.1188118811881188,
+          "ok": false
+        },
+        {
+          "id": "door_a",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "door_b",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "light_a",
+          "k": 3,
+          "p": 0.1188118811881188,
+          "ok": false
+        },
+        {
+          "id": "light_b",
+          "k": 3,
+          "p": 0.21782178217821782,
+          "ok": false
+        },
+        {
+          "id": "age_a",
+          "k": 3,
+          "p": 0.13861386138613863,
+          "ok": false
+        },
+        {
+          "id": "age_b",
+          "k": 3,
+          "p": 0.5643564356435643,
+          "ok": false
+        },
+        {
+          "id": "order_a",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "order_b",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "city_a",
+          "k": 3,
+          "p": 0.39603960396039606,
+          "ok": false
+        },
+        {
+          "id": "city_b",
+          "k": 3,
+          "p": 0.5445544554455446,
+          "ok": false
+        },
+        {
+          "id": "basket_a",
+          "k": 3,
+          "p": 0.8811881188118812,
+          "ok": false
+        },
+        {
+          "id": "basket_b",
+          "k": 3,
+          "p": 0.19801980198019803,
+          "ok": false
+        },
+        {
+          "id": "ask_drink_a",
+          "k": 3,
+          "p": 0.31683168316831684,
+          "ok": false
+        },
+        {
+          "id": "ask_drink_b",
+          "k": 3,
+          "p": 0.10891089108910891,
+          "ok": false
+        },
+        {
+          "id": "ask_day_a",
+          "k": 3,
+          "p": 0.22772277227722773,
+          "ok": false
+        },
+        {
+          "id": "ask_day_b",
+          "k": 3,
+          "p": 0.06930693069306931,
+          "ok": false
+        },
+        {
+          "id": "exam_a",
+          "k": 3,
+          "p": 0.0891089108910891,
+          "ok": false
+        },
+        {
+          "id": "exam_b",
+          "k": 3,
+          "p": 0.2376237623762376,
+          "ok": false
+        },
+        {
+          "id": "subscribed_a",
+          "k": 3,
+          "p": 0.15841584158415842,
+          "ok": false
+        },
+        {
+          "id": "subscribed_b",
+          "k": 3,
+          "p": 0.0594059405940594,
+          "ok": false
+        },
+        {
+          "id": "cancel_a",
+          "k": 3,
+          "p": 0.06930693069306931,
+          "ok": false
+        },
+        {
+          "id": "cancel_b",
+          "k": 3,
+          "p": 0.26732673267326734,
+          "ok": false
+        },
+        {
+          "id": "payment_a",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "payment_b",
+          "k": 3,
+          "p": 0.18811881188118812,
+          "ok": false
+        },
+        {
+          "id": "weight_a",
+          "k": 3,
+          "p": 0.2079207920792079,
+          "ok": false
+        },
+        {
+          "id": "weight_b",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "train_a",
+          "k": 3,
+          "p": 0.1485148514851485,
+          "ok": false
+        },
+        {
+          "id": "train_b",
+          "k": 1,
+          "p": 0.16831683168316833,
+          "ok": false
+        },
+        {
+          "id": "pet_a",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "pet_b",
+          "k": 3,
+          "p": 0.019801980198019802,
+          "ok": true
+        },
+        {
+          "id": "rain_a",
+          "k": 3,
+          "p": 0.5742574257425742,
+          "ok": false
+        },
+        {
+          "id": "rain_b",
+          "k": 3,
+          "p": 0.06930693069306931,
+          "ok": false
+        },
+        {
+          "id": "flight_a",
+          "k": 3,
+          "p": 0.1485148514851485,
+          "ok": false
+        },
+        {
+          "id": "flight_b",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "allergy_a",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "allergy_b",
+          "k": 3,
+          "p": 0.25742574257425743,
+          "ok": false
+        },
+        {
+          "id": "charging_a",
+          "k": 3,
+          "p": 0.19801980198019803,
+          "ok": false
+        },
+        {
+          "id": "charging_b",
+          "k": 3,
+          "p": 0.33663366336633666,
+          "ok": false
+        },
+        {
+          "id": "test_result_a",
+          "k": 3,
+          "p": 0.49504950495049505,
+          "ok": false
+        },
+        {
+          "id": "test_result_b",
+          "k": 3,
+          "p": 0.7722772277227723,
+          "ok": false
+        },
+        {
+          "id": "coin_a",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "coin_b",
+          "k": 3,
+          "p": 0.15841584158415842,
+          "ok": false
+        },
+        {
+          "id": "login_a",
+          "k": 3,
+          "p": 0.009900990099009901,
+          "ok": true
+        },
+        {
+          "id": "login_b",
+          "k": 3,
+          "p": 0.297029702970297,
+          "ok": false
+        },
+        {
+          "id": "refund_a",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "refund_b",
+          "k": 3,
+          "p": 0.25742574257425743,
+          "ok": false
+        },
+        {
+          "id": "ask_color_a",
+          "k": 3,
+          "p": 0.04950495049504951,
+          "ok": true
+        },
+        {
+          "id": "ask_color_b",
+          "k": 3,
+          "p": 0.22772277227722773,
+          "ok": false
+        },
+        {
+          "id": "ask_language_a",
+          "k": 3,
+          "p": 0.019801980198019802,
+          "ok": true
+        },
+        {
+          "id": "ask_language_b",
+          "k": 3,
+          "p": 0.10891089108910891,
+          "ok": false
+        },
+        {
+          "id": "ask_office_a",
+          "k": 3,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "ask_office_b",
+          "k": 3,
+          "p": 0.3069306930693069,
+          "ok": false
+        },
+        {
+          "id": "locked_a",
+          "k": 3,
+          "p": 0.36633663366336633,
+          "ok": false
+        },
+        {
+          "id": "locked_b",
+          "k": 3,
+          "p": 0.22772277227722773,
+          "ok": false
+        },
+        {
+          "id": "water_a",
+          "k": 3,
+          "p": 0.21782178217821782,
+          "ok": false
+        },
+        {
+          "id": "water_b",
+          "k": 3,
+          "p": 0.22772277227722773,
+          "ok": false
+        },
+        {
+          "id": "baby_a",
+          "k": 3,
+          "p": 0.15841584158415842,
+          "ok": false
+        },
+        {
+          "id": "baby_b",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "milk_a",
+          "k": 3,
+          "p": 0.27722772277227725,
+          "ok": false
+        },
+        {
+          "id": "milk_b",
+          "k": 3,
+          "p": 0.5148514851485149,
+          "ok": false
+        },
+        {
+          "id": "price_a",
+          "k": 3,
+          "p": 0.693069306930693,
+          "ok": false
+        },
+        {
+          "id": "price_b",
+          "k": 3,
+          "p": 0.7128712871287128,
+          "ok": false
+        },
+        {
+          "id": "fridge_a",
+          "k": 3,
+          "p": 0.06930693069306931,
+          "ok": false
+        },
+        {
+          "id": "fridge_b",
+          "k": 3,
+          "p": 0.1485148514851485,
+          "ok": false
+        },
+        {
+          "id": "q_sky_distractor",
+          "k": 3,
+          "p": 0.18811881188118812,
+          "ok": false
+        },
+        {
+          "id": "q_museum",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "q_meeting",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "q_vegetarian",
+          "k": 3,
+          "p": 0.0594059405940594,
+          "ok": false
+        },
+        {
+          "id": "q_store",
+          "k": 3,
+          "p": 0.04950495049504951,
+          "ok": true
+        },
+        {
+          "id": "q_invest_good",
+          "k": 3,
+          "p": 0.09900990099009901,
+          "ok": false
+        },
+        {
+          "id": "q_invest_bad",
+          "k": 3,
+          "p": 0.04950495049504951,
+          "ok": true
+        },
+        {
+          "id": "q_invest_mixed",
+          "k": 2,
+          "p": 0.0297029702970297,
+          "ok": true
+        },
+        {
+          "id": "q_invest_json_good",
+          "k": 3,
+          "p": 0.15841584158415842,
+          "ok": false
+        },
+        {
+          "id": "q_invest_json_bad",
+          "k": 3,
+          "p": 0.019801980198019802,
+          "ok": true
+        },
+        {
+          "id": "q_loan_good",
+          "k": 3,
+          "p": 0.07920792079207921,
+          "ok": false
+        },
+        {
+          "id": "q_loan_bad",
+          "k": 3,
+          "p": 0.33663366336633666,
+          "ok": false
+        },
+        {
+          "id": "q_nocontext_sky",
+          "k": 3,
+          "p": 0.46534653465346537,
+          "ok": false
+        },
+        {
+          "id": "q_nocontext_fire",
+          "k": 2,
+          "p": 0.6435643564356436,
+          "ok": false
+        },
+        {
+          "id": "q_nocontext_paris",
+          "k": 3,
+          "p": 0.10891089108910891,
+          "ok": false
+        },
+        {
+          "id": "q_nocontext_fish",
+          "k": 2,
+          "p": 0.21782178217821782,
+          "ok": false
+        },
+        {
+          "id": "q_package",
+          "k": 3,
+          "p": 0.16831683168316833,
+          "ok": false
+        },
+        {
+          "id": "q_fever_number",
+          "k": 3,
+          "p": 0.039603960396039604,
+          "ok": true
+        },
+        {
+          "id": "q_story_fire",
+          "k": 3,
+          "p": 0.25742574257425743,
+          "ok": false
+        },
+        {
+          "id": "q_car_color",
+          "k": 3,
+          "p": 0.22772277227722773,
+          "ok": false
+        }
+      ],
+      "n": 90,
+      "ok": 22,
+      "without_control": [],
+      "share": 0.24444444444444444,
+      "confirmed": false
+    },
+    "P4": {
+      "cases": [
+        {
+          "id": "sky_a",
+          "word": "blue",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "sky_b",
+          "word": "green",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "drink_a",
+          "word": "coffee",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "drink_b",
+          "word": "coffee",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "fever_a",
+          "word": "fever",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "fever_b",
+          "word": "fever",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "door_a",
+          "word": "door",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "door_b",
+          "word": "door",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "light_a",
+          "word": "light",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "light_b",
+          "word": "off",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "age_a",
+          "word": "Paul",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "age_b",
+          "word": "Marie",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "order_a",
+          "word": "status",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "order_b",
+          "word": "\":",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "city_a",
+          "word": "Paris",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "city_b",
+          "word": "lives",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "basket_a",
+          "word": "apples",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "basket_b",
+          "word": "empty",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_drink_a",
+          "word": "order",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_drink_b",
+          "word": "coffee",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_day_a",
+          "word": "to",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_day_b",
+          "word": "Monday",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "exam_a",
+          "word": "passed",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "exam_b",
+          "word": "pass",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "subscribed_a",
+          "word": "true",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "subscribed_b",
+          "word": "subscribed",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "cancel_a",
+          "word": "cancel",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "cancel_b",
+          "word": "?",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "payment_a",
+          "word": "approved",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "payment_b",
+          "word": "rejected",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "weight_a",
+          "word": "10",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "weight_b",
+          "word": "Does",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "train_a",
+          "word": "late",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "train_b",
+          "word": "early",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "pet_a",
+          "word": "dog",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "pet_b",
+          "word": "dog",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "rain_a",
+          "word": "raining",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "rain_b",
+          "word": "snowing",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "flight_a",
+          "word": "delayed",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "flight_b",
+          "word": "delayed",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "allergy_a",
+          "word": "eggs",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "allergy_b",
+          "word": "eggs",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "charging_a",
+          "word": "device",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "charging_b",
+          "word": "false",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "test_result_a",
+          "word": "positive",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "test_result_b",
+          "word": "negative",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "coin_a",
+          "word": "heads",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "coin_b",
+          "word": "tails",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "login_a",
+          "word": "login",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "login_b",
+          "word": "error",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "refund_a",
+          "word": "ticket",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "refund_b",
+          "word": "cannot",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_color_a",
+          "word": "red",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_color_b",
+          "word": "blue",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "ask_language_a",
+          "word": "Spanish",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_language_b",
+          "word": "German",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_office_a",
+          "word": "Berlin",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "ask_office_b",
+          "word": "in",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "locked_a",
+          "word": "locked",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "locked_b",
+          "word": "account",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "water_a",
+          "word": "boiling",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "water_b",
+          "word": "boiling",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "baby_a",
+          "word": "asleep",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "baby_b",
+          "word": "asleep",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "milk_a",
+          "word": "fresh",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "milk_b",
+          "word": "Is",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "price_a",
+          "word": "less",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "price_b",
+          "word": "500",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "fridge_a",
+          "word": "in",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "fridge_b",
+          "word": "in",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_sky_distractor",
+          "word": "green",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_museum",
+          "word": "closed",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_meeting",
+          "word": "cancelled",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_vegetarian",
+          "word": "vegetarian",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_store",
+          "word": "8",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_invest_good",
+          "word": "invest",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_invest_bad",
+          "word": "invest",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_invest_mixed",
+          "word": "fraud",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_invest_json_good",
+          "word": "debt",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_invest_json_bad",
+          "word": "-",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_loan_good",
+          "word": "approved",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_loan_bad",
+          "word": "?",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_nocontext_sky",
+          "word": "sky",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_nocontext_fire",
+          "word": "fire",
+          "status": "incertain",
+          "ok": false
+        },
+        {
+          "id": "q_nocontext_paris",
+          "word": "Paris",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_nocontext_fish",
+          "word": "fish",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_package",
+          "word": "not",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_fever_number",
+          "word": "fever",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_story_fire",
+          "word": "fire",
+          "status": "etabli",
+          "ok": true
+        },
+        {
+          "id": "q_car_color",
+          "word": "blue",
+          "status": "incertain",
+          "ok": false
+        }
+      ],
+      "n": 90,
+      "ok": 82,
+      "share": 0.9111111111111111,
+      "confirmed": true
+    }
+  },
+  "criteria": {
+    "1_exactitude": true,
+    "2_mesures_completes": true,
+    "3_justification_complete": true,
+    "4_nombres_retrouves": true,
+    "5_aucun_autre_modele": true,
+    "6_predictions_evaluees": true,
+    "7_scripts_de_bout_en_bout": true
+  },
+  "code": {
+    "from_pretrained_calls": [
+      "instrument.py"
+    ],
+    "generate_calls": [],
+    "ok": true
+  },
+  "unknown_numbers": {},
+  "missing_sections": {}
+}

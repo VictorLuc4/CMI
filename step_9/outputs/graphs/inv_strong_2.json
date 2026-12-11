@@ -1,0 +1,2092 @@
+{
+  "id": "inv_strong_2",
+  "delta": -1.2702865600585938,
+  "nodes": [
+    {
+      "id": "entrée@citée",
+      "kind": "input",
+      "positions": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "trunk.8.attn@marqueurs",
+      "kind": "component",
+      "D": 0.3284696905086517,
+      "N": 0.28471229556934274
+    },
+    {
+      "id": "head.0.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.9026668328338309,
+      "N": 0.9402804221046372
+    },
+    {
+      "id": "trunk.0.conv@citée",
+      "kind": "component",
+      "D": 0.6203573294734502,
+      "N": 0.9452089426963526
+    },
+    {
+      "id": "trunk.12.attn@marqueurs",
+      "kind": "component",
+      "D": 0.4112269443059718,
+      "N": 0.9182765361954126
+    },
+    {
+      "id": "trunk.15.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.6010332644640508,
+      "N": 0.7357138781614304
+    },
+    {
+      "id": "trunk.15.conv@marqueurs",
+      "kind": "component",
+      "D": 0.012151536946167845,
+      "N": -0.17549687798425215
+    },
+    {
+      "id": "head.1.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.19137408482933832,
+      "N": 0.21798122661397365
+    },
+    {
+      "id": "trunk.10.mlp@marqueurs",
+      "kind": "component",
+      "D": 1.0286244211676947,
+      "N": 1.3823435125736492
+    },
+    {
+      "id": "trunk.13.mlp@marqueurs",
+      "kind": "component",
+      "D": 1.2502744010474538,
+      "N": 1.1342025702857075
+    },
+    {
+      "id": "trunk.13.conv@marqueurs",
+      "kind": "component",
+      "D": 0.3467789220956282,
+      "N": 0.3246646751632142
+    },
+    {
+      "id": "trunk.12.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.553540674418465,
+      "N": 0.7862881308596448
+    },
+    {
+      "id": "trunk.11.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.6773289554291617,
+      "N": 0.6168280289971712
+    },
+    {
+      "id": "head.0.attn@marqueurs",
+      "kind": "component",
+      "D": 0.08629312338212242,
+      "N": 0.10289776515174265
+    },
+    {
+      "id": "trunk.10.attn@options",
+      "kind": "component",
+      "D": 0.3974198043231491,
+      "N": 0.3434862972149983
+    },
+    {
+      "id": "trunk.14.attn@marqueurs",
+      "kind": "component",
+      "D": -0.33644702821037964,
+      "N": -0.31587389413750233
+    },
+    {
+      "id": "trunk.10.mlp@options",
+      "kind": "component",
+      "D": 0.3014486948870564,
+      "N": 0.2867774356002138
+    },
+    {
+      "id": "trunk.8.attn@question",
+      "kind": "component",
+      "D": 1.059060039399636,
+      "N": 0.9724187532657854
+    },
+    {
+      "id": "trunk.5.attn@question",
+      "kind": "component",
+      "D": 0.5044118132841638,
+      "N": -0.28760828706178415
+    },
+    {
+      "id": "trunk.11.mlp@options",
+      "kind": "component",
+      "D": 0.19429639967807613,
+      "N": 0.031916858359509664
+    },
+    {
+      "id": "trunk.14.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.45273301190998144,
+      "N": 0.5830477960828594
+    },
+    {
+      "id": "trunk.4.mlp@citée",
+      "kind": "component",
+      "D": -0.09598725067417822,
+      "N": 1.1491212034306513
+    },
+    {
+      "id": "trunk.9.mlp@marqueurs",
+      "kind": "component",
+      "D": 0.12190444837506531,
+      "N": 0.018500674178223292
+    },
+    {
+      "id": "trunk.0.mlp@citée",
+      "kind": "component",
+      "D": 0.09246789770509133,
+      "N": 1.0194077742208663
+    },
+    {
+      "id": "trunk.5.attn@marqueurs",
+      "kind": "component",
+      "D": 0.04460143154012937,
+      "N": 0.11611518687799927
+    },
+    {
+      "id": "décision",
+      "kind": "decision",
+      "metric_x": -0.6207830905914307,
+      "metric_masked": 0.6495034694671631
+    }
+  ],
+  "edges": [
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.8.attn@marqueurs",
+      "D": -0.0179184634742551,
+      "N": -0.030256563102481097
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 2.815332224217563e-06,
+      "N": 2.5525678832905903e-05
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.0.conv@citée",
+      "D": 1.4828297579865344,
+      "N": 0.9977886503822846
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.011151530940125767,
+      "N": 0.001765213304584412
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.00010529342518573685,
+      "N": 0.00018806419257773319
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": -0.00011280097778365036,
+      "N": 0.00044332098090679224
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": -0.005458929182757854,
+      "N": 0.012900978384254561
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.0006304467294097863,
+      "N": 0.003290935681295383
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.0016158130078859332,
+      "N": 0.005503223743085544
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.0038738971405233667,
+      "N": 0.00711622141874726
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.0010670109129784563,
+      "N": 0.0014534621829560537
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.00010961026792953712,
+      "N": 0.00018919032546742024
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.10.attn@options",
+      "D": -0.0016349572670106127,
+      "N": 0.013184576183640743
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.0006860026186343461,
+      "N": 0.0038877861128295064
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.10.mlp@options",
+      "D": -0.005458929182757854,
+      "N": 0.012900978384254561
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.8.attn@question",
+      "D": -0.05210654418344855,
+      "N": -0.041754942972630466
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.5.attn@question",
+      "D": -0.038576057513858945,
+      "N": -0.3251504138162992
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.0010670109129784563,
+      "N": 0.0014534621829560537
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.00010435498111099766,
+      "N": 7.845392464819608e-05
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.4.mlp@citée",
+      "D": -0.006262612688364495,
+      "N": -0.12656147709595852
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": -0.015354258884437744,
+      "N": -0.013592048600892498
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.0.mlp@citée",
+      "D": 0.05539466453251971,
+      "N": 0.8359977011873945
+    },
+    {
+      "sender": "entrée@citée",
+      "receiver": "trunk.5.attn@marqueurs",
+      "D": -0.03734800959765524,
+      "N": -0.41414794533300503
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.006624476723583925,
+      "N": 0.013351619228944319
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": -0.06263776359017172,
+      "N": -0.0043588850383485785
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.016112521696827007,
+      "N": 0.013327595060630994
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.03148085724238584,
+      "N": 0.025050638442272927
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.00036918389900239643,
+      "N": 0.0010200887092414969
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.12923707499744744,
+      "N": 0.1270912287761488
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": -0.01330544778046715,
+      "N": -0.044604246872353585
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": -0.026170202223436776,
+      "N": -0.034530049730028406
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": -0.10366522471606436,
+      "N": -0.014101811422290824
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.08138994078042511,
+      "N": 0.1443368278488159
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.007488032961158926,
+      "N": 0.014249710208469721
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.10.attn@options",
+      "D": 0.16363180109189845,
+      "N": 0.12593469029844023
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.00924085880395678,
+      "N": 0.021115367059261616
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.10.mlp@options",
+      "D": 0.12210020780905591,
+      "N": 0.1862758935489102
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.11.mlp@options",
+      "D": -0.05757467011813885,
+      "N": -0.003256588628159929
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.02380832617613319,
+      "N": 0.011192634790599343
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": 0.37254296572351786,
+      "N": 0.5728202571787218
+    },
+    {
+      "sender": "head.0.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.8965470513336417,
+      "N": 0.9012373948191881
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.8.attn@marqueurs",
+      "D": -0.3252737253677199,
+      "N": -0.29454812791668417
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 4.2980738623054794e-05,
+      "N": 9.55336068084493e-05
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": -0.023805510843908972,
+      "N": -0.057856015651745654
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.004291880131412201,
+      "N": 0.0025231007393437797
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.001677187250373876,
+      "N": 0.004515980576459919
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.09130197478663536,
+      "N": -0.17627954034258464
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.07913561042408664,
+      "N": -0.018214073357797945
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.09523236626045802,
+      "N": 0.0032530225406759198
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.0811945567240644,
+      "N": -0.017756675715770064
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.05279930359942102,
+      "N": -0.08229253629150926
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.004265416008504556,
+      "N": 0.0026137544369635854
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.10.attn@options",
+      "D": 0.1344300491294242,
+      "N": -0.16751653726148505
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.07263801133940745,
+      "N": -0.03290691685835951
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.10.mlp@options",
+      "D": 0.09130197478663536,
+      "N": -0.17627954034258464
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.8.attn@question",
+      "D": -0.4473219433750353,
+      "N": 0.12483821224151496
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.5.attn@question",
+      "D": 0.9401989651589499,
+      "N": 0.877112249923423
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.05279930359942102,
+      "N": -0.08229253629150926
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.0002475615469161977,
+      "N": 0.005249468465276068
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.4.mlp@citée",
+      "D": -0.22411508477528394,
+      "N": 0.7626832593589151
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": -0.18216438236866286,
+      "N": -0.15945046967249052
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.0.mlp@citée",
+      "D": 0.6203573294734502,
+      "N": 0.9452089426963526
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "trunk.5.attn@marqueurs",
+      "D": 0.5836682953050769,
+      "N": 0.8431135472285118
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.010851228836209226,
+      "N": 0.031203640862707886
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.033195582255749284,
+      "N": 0.05344514081165653
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.05285148108997652,
+      "N": 0.08682465810605469
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.0010957273016654755,
+      "N": 0.002684700809013868
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.391288949182878,
+      "N": 0.7961468612424099
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.28225976582441936,
+      "N": 0.7771566946348026
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.4112269443059718,
+      "N": 0.9182765361954126
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.013806576916377876,
+      "N": 0.03331007243286747
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.057304961291058804,
+      "N": 0.4592968651463372
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.0020352975092943503,
+      "N": 0.19777464879668946
+    },
+    {
+      "sender": "trunk.15.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.5100573051489798,
+      "N": 0.67001303311131
+    },
+    {
+      "sender": "trunk.15.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.03073085273785428,
+      "N": 0.06009307863710893
+    },
+    {
+      "sender": "trunk.15.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.6010131817608514,
+      "N": 0.7356485624538286
+    },
+    {
+      "sender": "trunk.15.conv@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -0.03315729373749993,
+      "N": -0.13089943483144043
+    },
+    {
+      "sender": "trunk.15.conv@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.012151536946167845,
+      "N": -0.17549687798425215
+    },
+    {
+      "sender": "trunk.15.conv@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.00027346260337899925,
+      "N": -0.00660495708682935
+    },
+    {
+      "sender": "trunk.15.conv@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.040437367491696644,
+      "N": -0.1383625051802113
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -0.004086923945489162,
+      "N": 0.003243825788743476
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.29525233635036846,
+      "N": 0.8368229689067201
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -0.003471116943645307,
+      "N": 0.01458999002997015
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": -0.03899160055015345,
+      "N": 0.019270198319509428
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.001626323581523012,
+      "N": -0.002385337149172067
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": -0.16583676928990565,
+      "N": 0.19828253472993831
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": -0.07262149472369203,
+      "N": 0.22009647955843578
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": -0.03720705529762942,
+      "N": 0.5331304542369624
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.6759310491354302,
+      "N": 0.9240838158187136
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.006029315491384333,
+      "N": 0.0001595354927056619
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.1472491951903615,
+      "N": 0.018576312770647273
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.3430609943603265,
+      "N": 0.8591506180217299
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.020747309293148906,
+      "N": 0.1288226580940426
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.11574863062240615,
+      "N": 0.21528188607739385
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.18849156000936942,
+      "N": 0.3219157847794882
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.15375674178223292,
+      "N": 0.3540475468321131
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.0018329689667805813,
+      "N": 0.006188663295275047
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.13667199202397612,
+      "N": 0.22706517756863404
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 1.2084006510549612,
+      "N": 1.1085879269545162
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.8693291701451661,
+      "N": 0.974870344566634
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -0.01638129207983231,
+      "N": -0.015881289076811272
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -0.017305471804635462,
+      "N": -0.02272798935729344
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.012227926293851615,
+      "N": 0.0006691106252890408
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.0006454618346056132,
+      "N": 0.0003875774028672845
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.3467789220956282,
+      "N": 0.3246646751632142
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.014000834839848889,
+      "N": -0.011229609487144066
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.08893259118673386,
+      "N": 0.1164378239508946
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.10828706178415486,
+      "N": -0.024589299335131144
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.06129072096529108,
+      "N": 0.08628148667559565
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.04842315119009724,
+      "N": 0.17396200577781248
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.10172302085898413,
+      "N": 0.23164609847506593
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.00930936522141274,
+      "N": 0.011418612123796539
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.2724896245623097,
+      "N": 0.51953765488081
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.5166132754551078,
+      "N": 0.7850709688947081
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.06573369059273629,
+      "N": 0.08490328770743368
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.21390237328752726,
+      "N": 0.5319029693872035
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.06253828851824936,
+      "N": 0.30321203130349134
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.0002826593553114433,
+      "N": 0.007064606994636604
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.6393865353545667,
+      "N": 0.6351710445708383
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.043171242770226846,
+      "N": 0.04801230037417642
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.010196382560856221,
+      "N": 0.026834245250722227
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.000835215226517877,
+      "N": 0.002567770677301365
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.2347872584820329,
+      "N": 0.5493657244187653
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.26298262301875686,
+      "N": 0.5199100294896666
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.6960193829992973,
+      "N": 0.5868987951879591
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.00048160949915615107,
+      "N": 0.006738591523072211
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.11143253863386567,
+      "N": 0.13748749992492448
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.004489141075922378,
+      "N": 0.043837350374476725
+    },
+    {
+      "sender": "head.0.attn@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.08629312338212242,
+      "N": 0.10289776515174265
+    },
+    {
+      "sender": "head.0.attn@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.010825515468561373,
+      "N": 0.012275786941663314
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -1.370128349119214e-05,
+      "N": -1.3888972306139976e-05
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": -0.09117040492735692,
+      "N": -0.1060175286338056
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -0.0002165928924498045,
+      "N": -0.0008659961921693223
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.0064067576982444335,
+      "N": 0.0010110796461240007
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.2358645922798335,
+      "N": 0.01718009567625031
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.006576803764587175,
+      "N": 0.007904514441528177
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.09222840677721789,
+      "N": 0.04954440417059562
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.10293905669103118,
+      "N": 0.05417769025639794
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": -0.09270119490207149,
+      "N": -0.2048231614754443
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.00019594712280554237,
+      "N": -0.0008596147724610958
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.002768973086925447,
+      "N": 0.010357607252896413
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.10.mlp@options",
+      "D": 0.3974198043231491,
+      "N": 0.3434862972149983
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.2736838884918228,
+      "N": 0.00986060727091454
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.006667832839836876,
+      "N": 0.0011571015441534183
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -0.11823588279809488,
+      "N": -0.11431393732094487
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -0.13403233653054974,
+      "N": 0.02017617222926264
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": -0.09868133592393949,
+      "N": -0.08696110787452177
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.007792651907819266,
+      "N": -0.010509447504189215
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.13946649078973447,
+      "N": -0.12304353179298375
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.33644702821037964,
+      "N": -0.31587389413750233
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -9.009063117496201e-06,
+      "N": 1.6891993345305378e-06
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.1398219734052457,
+      "N": 0.08760093904467894
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.0001995132102895513,
+      "N": 0.00030837272295929704
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.013369825043994258,
+      "N": 0.019966148445336007
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.020377750016516614,
+      "N": 0.008810863728911284
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": -0.010271270398020409,
+      "N": -0.09351313671553584
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": -0.023313015393485848,
+      "N": -0.11240870816040938
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.10475044144409276,
+      "N": 0.0717695751926438
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.00017117219923242782,
+      "N": 0.000313064943332993
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.030405775710364628,
+      "N": 0.009794916185682796
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.11.mlp@options",
+      "D": -0.024402548964258045,
+      "N": 0.15425242794251018
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.013341484032937135,
+      "N": 0.01868930143724587
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 5.8183532633829635e-06,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.0417523153292212,
+      "N": 0.009655463396176553
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -6.662952930648233e-05,
+      "N": -0.0001060441804455282
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": -9.834893903266687e-05,
+      "N": -0.0007464384170475498
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.10154922101634244,
+      "N": 0.031162537012234308
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.009887259082637132,
+      "N": 0.01093606418056565
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.001548995789764503,
+      "N": -0.00015916011507576623
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.005634230535919135,
+      "N": 0.003016159256211749
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.07182043886149467,
+      "N": 0.0017122850587691218
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -6.85064174559607e-05,
+      "N": -0.00010792106859500657
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.10.attn@options",
+      "D": 0.062201950161862835,
+      "N": 0.011418612123796539
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.011422741277725391,
+      "N": 0.0115565634027832
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.10.mlp@options",
+      "D": 0.10154922101634244,
+      "N": 0.031162537012234308
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.07182043886149467,
+      "N": 0.0017122850587691218
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.00011336404422849387,
+      "N": -0.0011512831908900355
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": 0.2746970327149112,
+      "N": 0.35245819794713484
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.8.attn@marqueurs",
+      "D": -0.05993072781217905,
+      "N": 0.13999689938077706
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 9.196751932444039e-06,
+      "N": 3.3783986690610756e-06
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.011340158199148343,
+      "N": -0.010473786629349125
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 5.6494333299299094e-05,
+      "N": -9.966276073730172e-05
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.00012143466327125087,
+      "N": 0.00048404945375047297
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": -0.034155422855392525,
+      "N": -0.04174687235358771
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.006378979753632154,
+      "N": -0.005809719577895363
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.015508163712694971,
+      "N": -0.004466993795758533
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.01744023237376801,
+      "N": -0.0037963816599499095
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": -0.0027926218776088744,
+      "N": -0.020424859909068522
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 4.654682610706371e-05,
+      "N": -0.00010285347059141497
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.10.attn@options",
+      "D": -0.08140946041717968,
+      "N": 0.001401097003585607
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.006076613072751188,
+      "N": -0.00574140084925435
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.10.mlp@options",
+      "D": -0.034155422855392525,
+      "N": -0.04174687235358771
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.8.attn@question",
+      "D": 0.9132688109237893,
+      "N": 1.0146277154817747
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.11.mlp@options",
+      "D": -0.0027926218776088744,
+      "N": -0.020424859909068522
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.00011730550934239845,
+      "N": 0.0006570985411323792
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": -0.04890551144451318,
+      "N": 0.03699459155910846
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 2.590105646280158e-05,
+      "N": -9.009063117496201e-06
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.1988623054793122,
+      "N": 0.08053895969345161
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -0.0004750403906329768,
+      "N": -0.00015146487366290488
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": -0.03941971873704947,
+      "N": -0.03343188247376861
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": -0.03615656100036637,
+      "N": -0.03058164012997075
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.05203278247917405,
+      "N": 0.0003920819344260326
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.026117273977621487,
+      "N": -0.037840317359263416
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.00048799091886437754,
+      "N": -0.00015840935981597487
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.05221352680796882,
+      "N": -0.05230624508255305
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.03943398308698551,
+      "N": -0.03371172649685584
+    },
+    {
+      "sender": "trunk.14.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.16987808485336248,
+      "N": 0.3295123018756869
+    },
+    {
+      "sender": "trunk.14.mlp@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.5270230601985597,
+      "N": 0.6180239821260187
+    },
+    {
+      "sender": "trunk.14.mlp@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.4532602297911699,
+      "N": 0.5831474588435966
+    },
+    {
+      "sender": "trunk.14.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.0021364617805512344,
+      "N": 0.01563673055093424
+    },
+    {
+      "sender": "trunk.14.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.19924350146247125,
+      "N": 0.3598612078751224
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.8.attn@marqueurs",
+      "D": 0.04967034336542562,
+      "N": -0.2649385281593283
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 1.8018126234992402e-05,
+      "N": 3.378398669061075e-05
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.0036841437486111028,
+      "N": 0.009366985687601727
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.0003031174361407576,
+      "N": -0.00037800527330494475
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.000259949008702755,
+      "N": -0.0003554826155112043
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": -0.02190422314848738,
+      "N": 0.01934170775800455
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": -0.012143654015940036,
+      "N": 0.006544145910786251
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": -0.014117014216301599,
+      "N": 0.011839222758094643
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": -0.008264501588598129,
+      "N": 0.008555043874137382
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": -0.008670847872960198,
+      "N": 0.0033318518429540115
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.00031231418807320166,
+      "N": -0.0003451597306890732
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.10.attn@options",
+      "D": -0.03155743427888456,
+      "N": 0.008238412843320381
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.010012635211022289,
+      "N": 0.005458553805127959
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.10.mlp@options",
+      "D": -0.02190422314848738,
+      "N": 0.01934170775800455
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.8.attn@question",
+      "D": 0.0771682562658034,
+      "N": -0.2714290889134469
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.5.attn@question",
+      "D": 0.014647047429714292,
+      "N": -0.4844707212956234
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.11.mlp@options",
+      "D": -0.008670847872960198,
+      "N": 0.0033318518429540115
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.00038682664760749313,
+      "N": -0.0009365671865897092
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": -0.0031197634820629553,
+      "N": 0.010041539288524255
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "trunk.5.attn@marqueurs",
+      "D": -0.05271709589847386,
+      "N": -0.5390368335545559
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": 0.011151530940125767,
+      "N": 0.012801503312332206
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.11267222325659614,
+      "N": 0.18472314398284675
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.024470116937639265,
+      "N": 0.014333794797566352
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.04064025910065526,
+      "N": 0.024861635805620456
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.000835215226517877,
+      "N": 0.0010427990558501852
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.20725668772785422,
+      "N": -0.06325394596964547
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": 0.10465716010306368,
+      "N": 0.052182370464687475
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": 0.10313612994672641,
+      "N": 0.04625084084589097
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": 0.09635962528303474,
+      "N": 0.081494671139166
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.15389656994936907,
+      "N": 0.1890443035693908
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": 0.0124679802881699,
+      "N": 0.013246701181388477
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.10.attn@options",
+      "D": 0.1114479291166914,
+      "N": -0.04415454447173857
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": 0.12118240950396099,
+      "N": 0.10543982246139616
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.10.mlp@options",
+      "D": 0.14871354332458453,
+      "N": 0.031485361773944585
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.09756027063225604,
+      "N": 0.18213773055694027
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.0755702736953375,
+      "N": 0.055254273298938734
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.8.attn@marqueurs",
+      "D": 0.016703929152727642,
+      "N": 0.07909957417161664
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -7.695241412861339e-06,
+      "N": -1.745505979014889e-05
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": 0.011851047153436357,
+      "N": 0.00955336068084493
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": -0.00013269599216812113,
+      "N": 6.343881945236908e-05
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 9.196751932444039e-06,
+      "N": -9.009063117496201e-05
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.004174574622069802,
+      "N": 0.018100146247124606
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": -0.0019074814263148727,
+      "N": 0.00418170679703782
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": -0.001043174433480081,
+      "N": 0.008181543132391186
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": -0.0011841287335059068,
+      "N": 0.007699370566790191
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": 0.003963424705253485,
+      "N": 0.013495764238824258
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.00011261328896870251,
+      "N": 6.456495234205611e-05
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.10.attn@options",
+      "D": -0.0075231307695541715,
+      "N": 0.024810209070324746
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.0020951702412627103,
+      "N": 0.002260711776046703
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.10.mlp@options",
+      "D": 0.004174574622069802,
+      "N": 0.018100146247124606
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.8.attn@question",
+      "D": 0.015858203352572688,
+      "N": 0.11465684478585457
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.5.attn@question",
+      "D": 0.03429712791067814,
+      "N": -0.14071218145454328
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.11.mlp@options",
+      "D": 0.003963424705253485,
+      "N": 0.013495764238824258
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": -0.00018168277286950671,
+      "N": 0.00032301245052522836
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.4.mlp@citée",
+      "D": 0.061765573667109115,
+      "N": -0.5990015330422405
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": 0.018399134529336513,
+      "N": 0.059542399654051975
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "trunk.5.attn@marqueurs",
+      "D": 0.028336506525564718,
+      "N": -0.198657912359834
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.8.attn@marqueurs",
+      "D": -0.07802092655211143,
+      "N": -0.03966934486093009
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "head.0.mlp@marqueurs",
+      "D": -0.00042323827770737363,
+      "N": -0.00044688706839080114
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.12.attn@marqueurs",
+      "D": -0.04446385563877261,
+      "N": -0.04490079519997117
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.15.mlp@marqueurs",
+      "D": 0.0004375026276434093,
+      "N": 0.0038662018991105053
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.15.conv@marqueurs",
+      "D": 0.007487469894714082,
+      "N": 0.006974140985831747
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "head.1.mlp@marqueurs",
+      "D": 0.00018937801428236807,
+      "N": 0.00025150301203010226
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.10.mlp@marqueurs",
+      "D": 0.01663842575631085,
+      "N": 0.03136899470867693
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.13.mlp@marqueurs",
+      "D": -0.02659437894521889,
+      "N": 0.005098566658058006
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.13.conv@marqueurs",
+      "D": -0.026001094601168777,
+      "N": 0.009002869386602922
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.12.mlp@marqueurs",
+      "D": -0.0718005438471102,
+      "N": -0.002731810701565775
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.11.mlp@marqueurs",
+      "D": -0.016000846851933044,
+      "N": -0.0198236926347906
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "head.0.attn@marqueurs",
+      "D": -0.00028716388687019144,
+      "N": -0.0006582246740220662
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.10.attn@options",
+      "D": 0.056763291371119344,
+      "N": 0.039503052570886314
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.14.attn@marqueurs",
+      "D": -0.0044275791446194875,
+      "N": 0.01998247737223647
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.10.mlp@options",
+      "D": -0.009497617102805422,
+      "N": 0.010433808911765236
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.8.attn@question",
+      "D": 0.05960246007483529,
+      "N": 0.02345866191388537
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.11.mlp@options",
+      "D": -0.04570616790491234,
+      "N": -0.04848715307599445
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.14.mlp@marqueurs",
+      "D": 0.0017852960077838305,
+      "N": 0.004111511180247329
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "trunk.9.mlp@marqueurs",
+      "D": 0.039294530297479265,
+      "N": -0.04243268728340711
+    },
+    {
+      "sender": "trunk.8.attn@marqueurs",
+      "receiver": "décision",
+      "D": 0.0003110003663685668,
+      "N": 0.000817947855542676
+    },
+    {
+      "sender": "head.0.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.6966804230055436,
+      "N": 0.7297367401606015
+    },
+    {
+      "sender": "trunk.0.conv@citée",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.12.attn@marqueurs",
+      "receiver": "décision",
+      "D": 0.0012783485186097215,
+      "N": 0.0021672427462026797
+    },
+    {
+      "sender": "trunk.15.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.0274615012702779,
+      "N": 0.046639169004018044
+    },
+    {
+      "sender": "trunk.15.conv@marqueurs",
+      "receiver": "décision",
+      "D": -0.0003609255911446916,
+      "N": -0.0049739412849326425
+    },
+    {
+      "sender": "head.1.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.19137408482933832,
+      "N": 0.21798122661397365
+    },
+    {
+      "sender": "trunk.10.mlp@marqueurs",
+      "receiver": "décision",
+      "D": -0.0013534240445888565,
+      "N": -0.0016766241839290326
+    },
+    {
+      "sender": "trunk.13.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.004972439774413059,
+      "N": 0.008239538976210067
+    },
+    {
+      "sender": "trunk.13.conv@marqueurs",
+      "receiver": "décision",
+      "D": 0.000142080432915513,
+      "N": -0.0003410305767602208
+    },
+    {
+      "sender": "trunk.12.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.006970199520717842,
+      "N": 0.00864550988294224
+    },
+    {
+      "sender": "trunk.11.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.0007580751235743158,
+      "N": 0.0019204319545462736
+    },
+    {
+      "sender": "head.0.attn@marqueurs",
+      "receiver": "décision",
+      "D": 0.007195050721025351,
+      "N": 0.008430981567456862
+    },
+    {
+      "sender": "trunk.10.attn@options",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.14.attn@marqueurs",
+      "receiver": "décision",
+      "D": -0.005161442411065532,
+      "N": -0.0072821383311611485
+    },
+    {
+      "sender": "trunk.10.mlp@options",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.8.attn@question",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.5.attn@question",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.11.mlp@options",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.14.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.004713053832155148,
+      "N": 0.013647979867746953
+    },
+    {
+      "sender": "trunk.4.mlp@citée",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.9.mlp@marqueurs",
+      "receiver": "décision",
+      "D": 0.0007182850948053742,
+      "N": 0.0007505675709764023
+    },
+    {
+      "sender": "trunk.0.mlp@citée",
+      "receiver": "décision",
+      "D": -0.0,
+      "N": -0.0
+    },
+    {
+      "sender": "trunk.5.attn@marqueurs",
+      "receiver": "décision",
+      "D": 0.00012781608297947734,
+      "N": 0.00016798148937831458
+    }
+  ]
+}

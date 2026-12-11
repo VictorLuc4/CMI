@@ -1,0 +1,195 @@
+# Graphe — log_stock_3
+
+Phrase citée : « The item is completely sold out in the warehouse. »
+
+Δm = m(x) − m(x') = -3,51 − (-0,04) = -3,47. Les effets sont en part de Δm.
+
+## Unités du circuit (56), dans l'ordre de la recherche
+
+- `head.0.attn@marqueurs` : seule, D 6,3 %, N 27,6 %
+- `head.0.mlp@marqueurs` : seule, D 71,1 %, N 94,2 %
+- `trunk.0.conv@citée` : seule, D -8,1 %, N 91,6 %
+- `trunk.9.mlp@citée` : seule, D 12,2 %, N 72,1 %
+- `trunk.14.attn@citée` : seule, D 0,4 %, N 4,8 %
+- `trunk.12.attn@citée` : seule, D 1,7 %, N 0,3 %
+- `head.1.mlp@marqueurs` : seule, D 1,2 %, N 33,1 %
+- `trunk.2.attn@citée` : seule, D 5,3 %, N 100,3 %
+- `trunk.4.conv@citée` : seule, D 6,9 %, N 96,9 %
+- `trunk.13.mlp@citée` : seule, D 1,1 %, N 6,2 %
+- `trunk.15.conv@citée` : seule, D 0,9 %, N 6,0 %
+- `head.1.attn@marqueurs` : seule, D 2,8 %, N 4,5 %
+- `trunk.8.attn@marqueurs` : seule, D 3,2 %, N -5,9 %
+- `trunk.14.mlp@marqueurs` : seule, D 34,9 %, N 55,2 %
+- `trunk.15.mlp@marqueurs` : seule, D 29,6 %, N 67,7 %
+- `trunk.9.mlp@marqueurs` : seule, D 7,0 %, N -6,2 %
+- `trunk.5.attn@marqueurs` : seule, D 1,9 %, N -3,1 %
+- `trunk.0.conv@contexte` : seule, D 7,6 %, N 56,4 %
+- `trunk.2.attn@contexte` : seule, D 42,9 %, N -21,2 %
+- `trunk.14.attn@marqueurs` : seule, D 5,1 %, N -6,6 %
+- `trunk.12.mlp@citée` : seule, D 1,0 %, N 0,1 %
+- `trunk.10.mlp@citée` : seule, D 2,1 %, N 4,7 %
+- `trunk.13.conv@citée` : seule, D 0,7 %, N 3,2 %
+- `trunk.3.mlp@contexte` : seule, D 20,2 %, N 1,2 %
+- `trunk.7.mlp@contexte` : seule, D -12,1 %, N 21,1 %
+- `trunk.11.conv@contexte` : seule, D 3,8 %, N 4,1 %
+- `trunk.10.attn@contexte` : seule, D 7,1 %, N -17,3 %
+- `trunk.5.attn@délimiteurs` : seule, D 10,1 %, N 0,6 %
+- `trunk.15.conv@marqueurs` : seule, D -1,4 %, N 11,5 %
+- `trunk.8.mlp@délimiteurs` : seule, D -1,9 %, N -2,1 %
+- `trunk.12.attn@options` : seule, D 7,7 %, N -3,0 %
+- `trunk.10.attn@options` : seule, D 41,2 %, N 34,0 %
+- `trunk.10.mlp@options` : seule, D 29,7 %, N 32,0 %
+- `trunk.12.attn@marqueurs` : seule, D 44,2 %, N 6,8 %
+- `trunk.8.attn@options` : seule, D 21,3 %, N 38,6 %
+- `trunk.13.conv@marqueurs` : seule, D 15,5 %, N 31,5 %
+- `trunk.9.mlp@options` : seule, D 11,2 %, N 11,2 %
+- `trunk.11.mlp@options` : seule, D 9,3 %, N -23,1 %
+- `trunk.12.mlp@marqueurs` : seule, D 25,0 %, N 21,4 %
+- `trunk.10.attn@marqueurs` : seule, D 84,6 %, N 49,6 %
+- `trunk.7.conv@citée` : seule, D 6,9 %, N 91,1 %
+- `trunk.10.attn@délimiteurs` : seule, D -1,8 %, N -6,7 %
+- `trunk.10.mlp@contexte` : seule, D -0,4 %, N 20,9 %
+- `trunk.8.attn@question` : seule, D 19,3 %, N 69,6 %
+- `trunk.13.mlp@contexte` : seule, D 14,7 %, N 7,9 %
+- `trunk.12.mlp@options` : seule, D 12,0 %, N 2,2 %
+- `trunk.5.attn@options` : seule, D 1,4 %, N 2,6 %
+- `trunk.7.conv@options` : seule, D -0,9 %, N -3,4 %
+- `trunk.14.attn@options` : seule, D 3,3 %, N 9,1 %
+- `trunk.11.mlp@marqueurs` : seule, D 23,5 %, N 18,4 %
+- `trunk.1.conv@contexte` : seule, D -4,0 %, N -13,6 %
+- `trunk.13.mlp@options` : seule, D -0,1 %, N 9,2 %
+- `trunk.11.mlp@question` : seule, D 4,4 %, N 20,3 %
+- `trunk.11.mlp@contexte` : seule, D 12,7 %, N -3,1 %
+- `trunk.6.mlp@contexte` : seule, D 29,1 %, N 6,4 %
+- `trunk.8.attn@contexte` : seule, D 13,5 %, N 20,5 %
+
+## Arêtes depuis la phrase citée
+
+- `entrée@citée` → `trunk.0.conv@contexte` : D 8,4 %, N 108,1 %
+- `entrée@citée` → `trunk.1.conv@contexte` : D 1,3 %, N 94,4 %
+- `entrée@citée` → `trunk.0.conv@citée` : D 43,6 %, N 92,4 %
+- `entrée@citée` → `trunk.5.attn@options` : D 1,4 %, N -66,4 %
+- `entrée@citée` → `trunk.5.attn@délimiteurs` : D 1,3 %, N -65,0 %
+- `entrée@citée` → `trunk.5.attn@marqueurs` : D 1,6 %, N -61,1 %
+- `entrée@citée` → `trunk.2.attn@citée` : D 1,1 %, N 53,3 %
+- `entrée@citée` → `trunk.4.conv@citée` : D 1,5 %, N 32,2 %
+- `entrée@citée` → `trunk.7.mlp@contexte` : D 0,5 %, N 31,2 %
+- `entrée@citée` → `trunk.7.conv@citée` : D 1,0 %, N 30,2 %
+- `entrée@citée` → `trunk.8.attn@question` : D 1,1 %, N 28,0 %
+- `entrée@citée` → `trunk.6.mlp@contexte` : D 1,3 %, N 27,9 %
+- `entrée@citée` → `trunk.3.mlp@contexte` : D 1,3 %, N 27,1 %
+- `entrée@citée` → `trunk.2.attn@contexte` : D 1,9 %, N -3,5 %
+- `entrée@citée` → `trunk.7.conv@options` : D 0,8 %, N 2,5 %
+- `entrée@citée` → `trunk.8.mlp@délimiteurs` : D -0,2 %, N -1,9 %
+- `entrée@citée` → `trunk.8.attn@marqueurs` : D -0,2 %, N -1,9 %
+- `entrée@citée` → `trunk.9.mlp@citée` : D -0,4 %, N -1,7 %
+- `entrée@citée` → `trunk.8.attn@options` : D -0,4 %, N -1,4 %
+- `entrée@citée` → `trunk.10.attn@marqueurs` : D -0,5 %, N -1,3 %
+- `entrée@citée` → `trunk.10.attn@contexte` : D -0,5 %, N 0,4 %
+- `entrée@citée` → `trunk.11.mlp@options` : D -0,3 %, N 0,3 %
+- `entrée@citée` → `trunk.11.mlp@marqueurs` : D -0,3 %, N 0,3 %
+- `entrée@citée` → `trunk.11.mlp@question` : D -0,3 %, N 0,3 %
+- `entrée@citée` → `trunk.11.mlp@contexte` : D -0,3 %, N 0,3 %
+- `entrée@citée` → `trunk.8.attn@contexte` : D -0,1 %, N -0,2 %
+- `entrée@citée` → `trunk.12.attn@options` : D -0,1 %, N 0,2 %
+- `entrée@citée` → `trunk.12.mlp@citée` : D -0,1 %, N 0,2 %
+- `entrée@citée` → `trunk.12.mlp@marqueurs` : D -0,1 %, N 0,2 %
+- `entrée@citée` → `trunk.12.mlp@options` : D -0,1 %, N 0,2 %
+- `entrée@citée` → `trunk.13.conv@citée` : D -0,1 %, N 0,2 %
+- `entrée@citée` → `trunk.12.attn@marqueurs` : D -0,1 %, N 0,2 %
+- `entrée@citée` → `trunk.14.attn@marqueurs` : D 0,0 %, N -0,2 %
+- `entrée@citée` → `trunk.10.attn@délimiteurs` : D -0,4 %, N -0,2 %
+- `entrée@citée` → `trunk.13.mlp@contexte` : D 0,0 %, N -0,2 %
+- `entrée@citée` → `trunk.13.mlp@options` : D 0,0 %, N -0,2 %
+- `entrée@citée` → `trunk.10.attn@options` : D -0,6 %, N -0,1 %
+- `entrée@citée` → `trunk.12.attn@citée` : D -0,0 %, N 0,1 %
+- `entrée@citée` → `trunk.9.mlp@marqueurs` : D -0,6 %, N -0,1 %
+- `entrée@citée` → `trunk.9.mlp@options` : D -0,6 %, N -0,1 %
+- `entrée@citée` → `trunk.11.conv@contexte` : D -0,4 %, N -0,1 %
+- `entrée@citée` → `trunk.10.mlp@options` : D -0,4 %, N -0,1 %
+- `entrée@citée` → `trunk.10.mlp@contexte` : D -0,4 %, N -0,1 %
+- `entrée@citée` → `trunk.15.conv@marqueurs` : D -0,0 %, N -0,1 %
+- `entrée@citée` → `trunk.10.mlp@citée` : D -0,4 %, N 0,1 %
+- `entrée@citée` → `trunk.13.mlp@citée` : D -0,0 %, N 0,0 %
+- `entrée@citée` → `trunk.13.conv@marqueurs` : D -0,0 %, N 0,0 %
+- `entrée@citée` → `trunk.14.mlp@marqueurs` : D -0,0 %, N 0,0 %
+- `entrée@citée` → `trunk.15.conv@citée` : D -0,0 %, N 0,0 %
+- `entrée@citée` → `trunk.14.attn@citée` : D -0,0 %, N -0,0 %
+- `entrée@citée` → `head.0.mlp@marqueurs` : D 0,0 %, N -0,0 %
+- `entrée@citée` → `head.1.attn@marqueurs` : D 0,0 %, N -0,0 %
+- `entrée@citée` → `trunk.15.mlp@marqueurs` : D 0,0 %, N -0,0 %
+- `entrée@citée` → `head.0.attn@marqueurs` : D 0,0 %, N -0,0 %
+- `entrée@citée` → `trunk.14.attn@options` : D 0,0 %, N -0,0 %
+- `entrée@citée` → `head.1.mlp@marqueurs` : D -0,0 %, N -0,0 %
+
+## Écritures directes vers la décision
+
+- `head.0.mlp@marqueurs` → `décision` : D 54,0 %, N 90,5 %
+- `head.1.mlp@marqueurs` → `décision` : D 1,2 %, N 33,1 %
+- `trunk.15.mlp@marqueurs` → `décision` : D 2,9 %, N 10,9 %
+- `head.1.attn@marqueurs` → `décision` : D 2,0 %, N 3,6 %
+- `trunk.14.mlp@marqueurs` → `décision` : D 0,9 %, N 3,1 %
+- `head.0.attn@marqueurs` → `décision` : D 0,5 %, N 1,7 %
+- `trunk.15.conv@marqueurs` → `décision` : D 0,2 %, N 0,6 %
+- `trunk.14.attn@marqueurs` → `décision` : D -0,5 %, N -0,4 %
+- `trunk.12.attn@marqueurs` → `décision` : D 0,2 %, N 0,4 %
+- `trunk.12.mlp@marqueurs` → `décision` : D 0,1 %, N 0,4 %
+- `trunk.10.attn@marqueurs` → `décision` : D -0,1 %, N -0,3 %
+- `trunk.13.conv@marqueurs` → `décision` : D 0,1 %, N 0,1 %
+- `trunk.11.mlp@marqueurs` → `décision` : D -0,1 %, N -0,1 %
+- `trunk.8.attn@marqueurs` → `décision` : D 0,0 %, N 0,0 %
+- `trunk.5.attn@marqueurs` → `décision` : D 0,0 %, N 0,0 %
+- `trunk.9.mlp@marqueurs` → `décision` : D 0,0 %, N 0,0 %
+- `trunk.0.conv@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.9.mlp@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.14.attn@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.12.attn@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.2.attn@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.4.conv@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.13.mlp@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.15.conv@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.0.conv@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.2.attn@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.12.mlp@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.10.mlp@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.13.conv@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.3.mlp@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.7.mlp@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.11.conv@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.10.attn@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.5.attn@délimiteurs` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.8.mlp@délimiteurs` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.12.attn@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.10.attn@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.10.mlp@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.8.attn@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.9.mlp@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.11.mlp@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.7.conv@citée` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.10.attn@délimiteurs` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.10.mlp@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.8.attn@question` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.13.mlp@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.12.mlp@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.5.attn@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.7.conv@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.14.attn@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.1.conv@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.13.mlp@options` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.11.mlp@question` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.11.mlp@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.6.mlp@contexte` → `décision` : D -0,0 %, N -0,0 %
+- `trunk.8.attn@contexte` → `décision` : D -0,0 %, N -0,0 %
+
+## Arêtes entre unités, les dix plus fortes par |N|
+
+- `trunk.7.mlp@contexte` → `trunk.8.attn@marqueurs` : D -38,1 %, N -189,9 %
+- `trunk.7.mlp@contexte` → `trunk.8.attn@options` : D -41,6 %, N -183,1 %
+- `trunk.7.mlp@contexte` → `trunk.8.attn@question` : D -28,4 %, N -178,4 %
+- `trunk.0.conv@citée` → `trunk.5.attn@délimiteurs` : D -15,1 %, N 105,5 %
+- `trunk.0.conv@citée` → `trunk.5.attn@options` : D -18,0 %, N 103,6 %
+- `trunk.0.conv@citée` → `trunk.7.conv@citée` : D -42,8 %, N 102,4 %
+- `trunk.0.conv@citée` → `trunk.6.mlp@contexte` : D -36,9 %, N 101,4 %
+- `trunk.0.conv@citée` → `trunk.7.conv@options` : D 0,8 %, N 100,8 %
+- `trunk.0.conv@citée` → `trunk.5.attn@marqueurs` : D -10,9 %, N 98,7 %
+- `trunk.0.conv@citée` → `trunk.8.attn@question` : D -4,6 %, N 96,8 %

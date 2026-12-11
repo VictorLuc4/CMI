@@ -1,0 +1,1579 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "settings": {
+    "min_test_pairs": 12,
+    "min_test_flips": 8,
+    "min_abs_delta": 0.01
+  },
+  "pairs": {
+    "selection": [
+      {
+        "id": "sky",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 9.903716087341309,
+        "metric_b": 1.0211400985717773,
+        "delta": 8.882575988769531,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "drink",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 38,
+        "changed": [
+          4,
+          7
+        ],
+        "metric_a": 5.368856430053711,
+        "metric_b": -0.5142598152160645,
+        "delta": 5.883116245269775,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 2,
+          "contexte": 5,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "fever",
+        "format": "json",
+        "changes": "contexte",
+        "length": 51,
+        "changed": [
+          16,
+          18
+        ],
+        "metric_a": 7.86263370513916,
+        "metric_b": 6.717189311981201,
+        "delta": 1.145444393157959,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 2,
+          "contexte": 16,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "door",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 11.167827606201172,
+        "metric_b": 4.208244323730469,
+        "delta": 6.959583282470703,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "light",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 38,
+        "changed": [
+          6
+        ],
+        "metric_a": 10.788078308105469,
+        "metric_b": -2.3259787559509277,
+        "delta": 13.114057064056396,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 6,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "age",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 38,
+        "changed": [
+          4
+        ],
+        "metric_a": 2.797987222671509,
+        "metric_b": 2.866989850997925,
+        "delta": -0.06900262832641602,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 6,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "order",
+        "format": "json",
+        "changes": "contexte",
+        "length": 48,
+        "changed": [
+          14,
+          15
+        ],
+        "metric_a": 9.648242950439453,
+        "metric_b": -4.29872989654541,
+        "delta": 13.946972846984863,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 2,
+          "contexte": 14,
+          "question": 6,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "city",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 39,
+        "changed": [
+          6
+        ],
+        "metric_a": 10.653666496276855,
+        "metric_b": 0.13057643175125122,
+        "delta": 10.523090064525604,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "basket",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 39,
+        "changed": [
+          4
+        ],
+        "metric_a": -0.034393310546875,
+        "metric_b": 0.4171907901763916,
+        "delta": -0.4515841007232666,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 7,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "ask_drink",
+        "format": "texte",
+        "changes": "question",
+        "length": 35,
+        "changed": [
+          10
+        ],
+        "metric_a": 7.671999931335449,
+        "metric_b": -0.7830691337585449,
+        "delta": 8.455069065093994,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 4,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "ask_day",
+        "format": "texte",
+        "changes": "question",
+        "length": 39,
+        "changed": [
+          14
+        ],
+        "metric_a": 3.9522719383239746,
+        "metric_b": -0.5040628910064697,
+        "delta": 4.456334829330444,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 7,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "exam",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 39,
+        "changed": [
+          4
+        ],
+        "metric_a": 9.509045600891113,
+        "metric_b": -6.167524337768555,
+        "delta": 15.676569938659668,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "subscribed",
+        "format": "json",
+        "changes": "contexte",
+        "length": 47,
+        "changed": [
+          15
+        ],
+        "metric_a": 0.05805802345275879,
+        "metric_b": -4.4826130867004395,
+        "delta": 4.540671110153198,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 14,
+          "question": 6,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "cancel",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 38,
+        "changed": [
+          3
+        ],
+        "metric_a": 8.263883590698242,
+        "metric_b": 0.3475129008293152,
+        "delta": 7.916370689868927,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "payment",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 7.557130336761475,
+        "metric_b": -7.976543426513672,
+        "delta": 15.533673763275146,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "weight",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 43,
+        "changed": [
+          6
+        ],
+        "metric_a": -0.15050935745239258,
+        "metric_b": 1.5605294704437256,
+        "delta": -1.7110388278961182,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 6,
+          "question": 10,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      }
+    ],
+    "test": [
+      {
+        "id": "train",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 10.109383583068848,
+        "metric_b": 1.2177975177764893,
+        "delta": 8.891586065292358,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "pet",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 37,
+        "changed": [
+          5
+        ],
+        "metric_a": 6.806005477905273,
+        "metric_b": 1.2219109535217285,
+        "delta": 5.584094524383545,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 6,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "rain",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 40,
+        "changed": [
+          4,
+          5
+        ],
+        "metric_a": 8.199854850769043,
+        "metric_b": 6.53310489654541,
+        "delta": 1.6667499542236328,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 2,
+          "contexte": 5,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "flight",
+        "format": "json",
+        "changes": "contexte",
+        "length": 48,
+        "changed": [
+          15,
+          16
+        ],
+        "metric_a": 11.358383178710938,
+        "metric_b": -1.2253857851028442,
+        "delta": 12.583768963813782,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 2,
+          "contexte": 15,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "allergy",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 40,
+        "changed": [
+          7
+        ],
+        "metric_a": 9.212257385253906,
+        "metric_b": -4.189031600952148,
+        "delta": 13.401288986206055,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 6,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "charging",
+        "format": "json",
+        "changes": "contexte",
+        "length": 43,
+        "changed": [
+          12
+        ],
+        "metric_a": 5.325159549713135,
+        "metric_b": -4.086834907531738,
+        "delta": 9.411994457244873,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 11,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "test_result",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 38,
+        "changed": [
+          6
+        ],
+        "metric_a": 7.070206165313721,
+        "metric_b": -9.017315864562988,
+        "delta": 16.08752202987671,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 6,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "coin",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 39,
+        "changed": [
+          6
+        ],
+        "metric_a": 7.269144058227539,
+        "metric_b": 3.9234373569488525,
+        "delta": 3.3457067012786865,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "login",
+        "format": "json",
+        "changes": "contexte",
+        "length": 46,
+        "changed": [
+          14
+        ],
+        "metric_a": 4.350216388702393,
+        "metric_b": -8.711444854736328,
+        "delta": 13.06166124343872,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 14,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "refund",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 40,
+        "changed": [
+          4
+        ],
+        "metric_a": 6.253647804260254,
+        "metric_b": -4.908224105834961,
+        "delta": 11.161871910095215,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 6,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "ask_color",
+        "format": "texte",
+        "changes": "question",
+        "length": 36,
+        "changed": [
+          11
+        ],
+        "metric_a": 9.273956298828125,
+        "metric_b": 1.1287214756011963,
+        "delta": 8.145234823226929,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 4,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "ask_language",
+        "format": "texte",
+        "changes": "question",
+        "length": 36,
+        "changed": [
+          11
+        ],
+        "metric_a": 7.707530975341797,
+        "metric_b": -6.05280065536499,
+        "delta": 13.760331630706787,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 5,
+          "question": 4,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "ask_office",
+        "format": "json",
+        "changes": "question",
+        "length": 50,
+        "changed": [
+          25
+        ],
+        "metric_a": 3.634700059890747,
+        "metric_b": -1.1663873195648193,
+        "delta": 4.801087379455566,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 18,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "locked",
+        "format": "json",
+        "changes": "contexte",
+        "length": 45,
+        "changed": [
+          14
+        ],
+        "metric_a": 2.2635440826416016,
+        "metric_b": -1.1040456295013428,
+        "delta": 3.3675897121429443,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 13,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "water",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 10.380146026611328,
+        "metric_b": -4.475661277770996,
+        "delta": 14.855807304382324,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "baby",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 8.495063781738281,
+        "metric_b": -1.6357026100158691,
+        "delta": 10.13076639175415,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "milk",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 36,
+        "changed": [
+          5
+        ],
+        "metric_a": 8.96531867980957,
+        "metric_b": 5.240180969238281,
+        "delta": 3.725137710571289,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 5,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "price",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 43,
+        "changed": [
+          6
+        ],
+        "metric_a": 0.7002024054527283,
+        "metric_b": -0.027469933032989502,
+        "delta": 0.7276723384857178,
+        "flip": true,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 6,
+          "question": 10,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      },
+      {
+        "id": "fridge",
+        "format": "texte",
+        "changes": "contexte",
+        "length": 38,
+        "changed": [
+          5
+        ],
+        "metric_a": 4.852540016174316,
+        "metric_b": 6.454107761383057,
+        "delta": -1.6015677452087402,
+        "flip": false,
+        "analysable": true,
+        "role_sizes": {
+          "modifiés": 1,
+          "contexte": 4,
+          "question": 7,
+          "options": 16,
+          "marqueurs": 2,
+          "délimiteurs": 8
+        },
+        "api_exact": {
+          "a": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          },
+          "b": {
+            "sans hook": true,
+            "avec lecture": true,
+            "enregistrement": true
+          }
+        },
+        "identity_checks": 162,
+        "identity_failures": [],
+        "cut_checks": 78,
+        "cut_failures": [],
+        "universe_units": 216,
+        "universe_exact": {
+          "b←a": true,
+          "a←b": true
+        },
+        "partition": true
+      }
+    ]
+  },
+  "criteria": {
+    "jeu de test : ≥ 12 paires alignées, ≥ 8 inversions, ≥ 1 JSON, ≥ 1 question seule": true,
+    "toutes les paires sont analysables (|Δm| ≥ 0,01)": true,
+    "boucle recopiée = API au bit près (sans hook et avec lecture)": true,
+    "intervention par la valeur courante exacte, pour chaque point": true,
+    "intervention sur chaque coupe complète exacte, dans les deux directions": true,
+    "intervention sur l'univers entier exacte, dans les deux directions": true,
+    "les rôles forment une partition des positions": true
+  },
+  "duration_s": 233.8651679167524
+}

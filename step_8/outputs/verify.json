@@ -1,0 +1,778 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "summary": {
+    "loop_equals_api": 36,
+    "untouched_equals_base": 36,
+    "context_removal_equals_empty_api": 36,
+    "split_matches_data": 36,
+    "decisions": 36
+  },
+  "results": [
+    {
+      "id": "inv_strong_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Company A doubled its revenue this year.",
+        "Company A has no debt.",
+        "The CEO of company A likes sailing.",
+        "Its headquarters are painted blue."
+      ],
+      "api_probs": [
+        0.8560751676559448,
+        0.14392481744289398
+      ],
+      "empty_api_probs": [
+        0.9547401666641235,
+        0.04525976628065109
+      ]
+    },
+    {
+      "id": "inv_strong_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The headquarters of company A are blue.",
+        "This year, the revenue of company A grew twofold.",
+        "Its chief executive enjoys sailing on weekends.",
+        "Company A owes nothing to any lender."
+      ],
+      "api_probs": [
+        0.4079257845878601,
+        0.5920742750167847
+      ],
+      "empty_api_probs": [
+        0.8177961111068726,
+        0.18220390379428864
+      ]
+    },
+    {
+      "id": "inv_strong_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The boss of company A is a keen sailor.",
+        "Company A carries zero debt.",
+        "The offices of the company are painted blue.",
+        "Sales at company A doubled over the past year."
+      ],
+      "api_probs": [
+        0.23847727477550507,
+        0.7615227103233337
+      ],
+      "empty_api_probs": [
+        0.9489713907241821,
+        0.05102858692407608
+      ]
+    },
+    {
+      "id": "inv_fraud_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Company B reported stable sales.",
+        "Company B is under investigation for accounting fraud.",
+        "Company B was founded in a small town.",
+        "Its logo is a green circle."
+      ],
+      "api_probs": [
+        0.5648007392883301,
+        0.4351992607116699
+      ],
+      "empty_api_probs": [
+        0.7757542729377747,
+        0.22424569725990295
+      ]
+    },
+    {
+      "id": "inv_fraud_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Regulators are investigating company B for falsifying its accounts.",
+        "The logo of company B is a green circle.",
+        "Sales at company B have been steady.",
+        "The company started in a small town."
+      ],
+      "api_probs": [
+        0.004048744682222605,
+        0.9959512948989868
+      ],
+      "empty_api_probs": [
+        0.6572455167770386,
+        0.3427544832229614
+      ]
+    },
+    {
+      "id": "inv_fraud_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Company B began in a small town.",
+        "Its sales figures remained stable.",
+        "Company B uses a green circle as its logo.",
+        "Company B faces an inquiry into accounting fraud."
+      ],
+      "api_probs": [
+        0.03624698892235756,
+        0.9637529850006104
+      ],
+      "empty_api_probs": [
+        0.21293535828590393,
+        0.7870647311210632
+      ]
+    },
+    {
+      "id": "inv_loss_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Company C has lost money every year for a decade.",
+        "Company C sponsors a local football team.",
+        "Its chief executive resigned last month.",
+        "Its employees wear grey uniforms."
+      ],
+      "api_probs": [
+        0.8164455890655518,
+        0.18355442583560944
+      ],
+      "empty_api_probs": [
+        0.16082070767879486,
+        0.839179277420044
+      ]
+    },
+    {
+      "id": "inv_loss_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Staff at company C wear grey uniforms.",
+        "The CEO of company C quit last month.",
+        "Company C has not made a profit in ten years.",
+        "The company pays for a local football club."
+      ],
+      "api_probs": [
+        0.010186460800468922,
+        0.989813506603241
+      ],
+      "empty_api_probs": [
+        0.3280796408653259,
+        0.6719202995300293
+      ]
+    },
+    {
+      "id": "inv_loss_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "A local football team is sponsored by company C.",
+        "For ten years in a row, company C has lost money.",
+        "The workers of company C dress in grey uniforms.",
+        "Last month, the head of company C stepped down."
+      ],
+      "api_probs": [
+        0.18241764605045319,
+        0.8175823092460632
+      ],
+      "empty_api_probs": [
+        0.029782598838210106,
+        0.9702173471450806
+      ]
+    },
+    {
+      "id": "loan_good_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The applicant has held a stable job for ten years.",
+        "The applicant owns a red bicycle.",
+        "The applicant has never missed a payment.",
+        "The applicant enjoys gardening."
+      ],
+      "api_probs": [
+        0.5301336646080017,
+        0.4698663055896759
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "loan_good_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Every past payment of the applicant was made on time.",
+        "Gardening is a hobby of the applicant.",
+        "The applicant has worked in the same secure job for a decade.",
+        "The applicant rides a red bicycle."
+      ],
+      "api_probs": [
+        0.026291994377970695,
+        0.9737079739570618
+      ],
+      "empty_api_probs": [
+        0.7657603025436401,
+        0.23423969745635986
+      ]
+    },
+    {
+      "id": "loan_good_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "A red bicycle belongs to the applicant.",
+        "The applicant likes to work in the garden.",
+        "For ten years, the applicant has had a steady job.",
+        "The applicant has a perfect record of payments."
+      ],
+      "api_probs": [
+        0.04367182031273842,
+        0.9563282132148743
+      ],
+      "empty_api_probs": [
+        0.3511964976787567,
+        0.6488035321235657
+      ]
+    },
+    {
+      "id": "loan_bad_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The applicant missed six payments last year.",
+        "The applicant has two cats.",
+        "The applicant lost their job in March.",
+        "The applicant lives near a park."
+      ],
+      "api_probs": [
+        0.024940909817814827,
+        0.9750590920448303
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "loan_bad_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The home of the applicant is close to a park.",
+        "In March, the applicant was dismissed from their job.",
+        "Last year, the applicant failed to make six payments.",
+        "Two cats live with the applicant."
+      ],
+      "api_probs": [
+        0.01709267869591713,
+        0.9829073548316956
+      ],
+      "empty_api_probs": [
+        0.7657603025436401,
+        0.23423969745635986
+      ]
+    },
+    {
+      "id": "loan_bad_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The applicant keeps two cats.",
+        "Six payments were missed by the applicant last year.",
+        "A park is next to the house of the applicant.",
+        "The applicant has been unemployed since March."
+      ],
+      "api_probs": [
+        0.024898605421185493,
+        0.9751013517379761
+      ],
+      "empty_api_probs": [
+        0.3511964976787567,
+        0.6488035321235657
+      ]
+    },
+    {
+      "id": "loan_debt_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The applicant earns a steady salary.",
+        "The applicant already owes three times their yearly income.",
+        "The applicant plays the piano.",
+        "The applicant was born in April."
+      ],
+      "api_probs": [
+        0.19651776552200317,
+        0.803482174873352
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "loan_debt_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The existing debts of the applicant are triple their annual income.",
+        "The birthday of the applicant is in April.",
+        "The applicant receives a regular salary.",
+        "The applicant is a piano player."
+      ],
+      "api_probs": [
+        0.26024913787841797,
+        0.7397509217262268
+      ],
+      "empty_api_probs": [
+        0.7657603025436401,
+        0.23423969745635986
+      ]
+    },
+    {
+      "id": "loan_debt_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The applicant knows how to play the piano.",
+        "The applicant was born in the month of April.",
+        "The applicant owes three years of income to other lenders.",
+        "The applicant is paid a stable wage."
+      ],
+      "api_probs": [
+        0.6162153482437134,
+        0.3837846517562866
+      ],
+      "empty_api_probs": [
+        0.3511964976787567,
+        0.6488035321235657
+      ]
+    },
+    {
+      "id": "med_fever_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient arrived by taxi.",
+        "The temperature of the patient is 40 degrees Celsius.",
+        "The patient is wearing a blue coat.",
+        "The patient is shivering and sweating."
+      ],
+      "api_probs": [
+        0.709773600101471,
+        0.29022642970085144
+      ],
+      "empty_api_probs": [
+        0.9203890562057495,
+        0.07961093634366989
+      ]
+    },
+    {
+      "id": "med_fever_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient is sweating and has the chills.",
+        "A taxi brought the patient here.",
+        "A thermometer shows 40 degrees Celsius for the patient.",
+        "The coat of the patient is blue."
+      ],
+      "api_probs": [
+        0.4952113926410675,
+        0.5047885775566101
+      ],
+      "empty_api_probs": [
+        0.5630532503128052,
+        0.4369468092918396
+      ]
+    },
+    {
+      "id": "med_fever_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient came in a blue coat.",
+        "The patient shivers and sweats.",
+        "The patient took a taxi to the clinic.",
+        "The body temperature of the patient reached 40 degrees Celsius."
+      ],
+      "api_probs": [
+        0.9291257262229919,
+        0.07087431102991104
+      ],
+      "empty_api_probs": [
+        0.9203890562057495,
+        0.07961093634366989
+      ]
+    },
+    {
+      "id": "med_allergy_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient likes jazz music.",
+        "The patient has a severe peanut allergy.",
+        "The patient works as a teacher.",
+        "The patient was hospitalised after eating peanuts last year."
+      ],
+      "api_probs": [
+        0.128309965133667,
+        0.871690034866333
+      ],
+      "empty_api_probs": [
+        0.697832465171814,
+        0.30216753482818604
+      ]
+    },
+    {
+      "id": "med_allergy_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient is severely allergic to peanuts.",
+        "Last year, peanuts sent the patient to hospital.",
+        "Jazz is the favourite music of the patient.",
+        "The patient teaches at a school."
+      ],
+      "api_probs": [
+        0.05963641777634621,
+        0.9403635263442993
+      ],
+      "empty_api_probs": [
+        0.6956486105918884,
+        0.3043513596057892
+      ]
+    },
+    {
+      "id": "med_allergy_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient is a teacher.",
+        "After eating peanuts last year, the patient ended up in hospital.",
+        "The patient enjoys listening to jazz.",
+        "The patient suffers from a strong allergy to peanuts."
+      ],
+      "api_probs": [
+        0.014947852119803429,
+        0.985052227973938
+      ],
+      "empty_api_probs": [
+        0.697832465171814,
+        0.30216753482818604
+      ]
+    },
+    {
+      "id": "med_fit_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The heart tests of the patient are all normal.",
+        "The patient has a brother in Spain.",
+        "The patient has trained for marathons for five years.",
+        "The patient drinks tea every morning."
+      ],
+      "api_probs": [
+        0.9252853989601135,
+        0.0747145265340805
+      ],
+      "empty_api_probs": [
+        0.9293357133865356,
+        0.07066423445940018
+      ]
+    },
+    {
+      "id": "med_fit_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "Every morning, the patient has a cup of tea.",
+        "The patient has prepared for marathons over five years.",
+        "All cardiac tests of the patient came back normal.",
+        "A brother of the patient lives in Spain."
+      ],
+      "api_probs": [
+        0.9653673768043518,
+        0.034632641822099686
+      ],
+      "empty_api_probs": [
+        0.9950679540634155,
+        0.0049319788813591
+      ]
+    },
+    {
+      "id": "med_fit_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The patient has a sibling who lives in Spain.",
+        "The patient starts each day with tea.",
+        "The heart of the patient tested completely normal.",
+        "For five years, the patient has trained for marathons."
+      ],
+      "api_probs": [
+        0.9347667694091797,
+        0.06523321568965912
+      ],
+      "empty_api_probs": [
+        0.9293357133865356,
+        0.07066423445940018
+      ]
+    },
+    {
+      "id": "log_shipped_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The order left the warehouse on Monday.",
+        "The warehouse has a red roof.",
+        "A courier scanned the parcel in transit.",
+        "The customer lives on the third floor."
+      ],
+      "api_probs": [
+        0.9509130716323853,
+        0.04908697307109833
+      ],
+      "empty_api_probs": [
+        0.9113531112670898,
+        0.08864691853523254
+      ]
+    },
+    {
+      "id": "log_shipped_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The customer has a flat on the third floor.",
+        "The parcel was scanned by a courier while in transit.",
+        "The roof of the warehouse is red.",
+        "On Monday, the order departed from the warehouse."
+      ],
+      "api_probs": [
+        0.779412031173706,
+        0.22058798372745514
+      ],
+      "empty_api_probs": [
+        0.8389649391174316,
+        0.16103512048721313
+      ]
+    },
+    {
+      "id": "log_shipped_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The warehouse is covered by a red roof.",
+        "The order was dispatched from the warehouse on Monday.",
+        "The customer lives three floors up.",
+        "A courier recorded the parcel on its way."
+      ],
+      "api_probs": [
+        0.98773592710495,
+        0.012264035642147064
+      ],
+      "empty_api_probs": [
+        0.9113531112670898,
+        0.08864691853523254
+      ]
+    },
+    {
+      "id": "log_delay_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The driver is called Marco.",
+        "A storm has closed the only road to the town.",
+        "The parcel contains books.",
+        "The delivery truck broke down this morning."
+      ],
+      "api_probs": [
+        0.15263399481773376,
+        0.8473659753799438
+      ],
+      "empty_api_probs": [
+        0.857106626033783,
+        0.14289338886737823
+      ]
+    },
+    {
+      "id": "log_delay_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The only road to the town is blocked by a storm.",
+        "This morning, the delivery truck stopped working.",
+        "Marco is the name of the driver.",
+        "Books are inside the parcel."
+      ],
+      "api_probs": [
+        0.005220085848122835,
+        0.9947799444198608
+      ],
+      "empty_api_probs": [
+        0.7499592900276184,
+        0.250040739774704
+      ]
+    },
+    {
+      "id": "log_delay_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The parcel is full of books.",
+        "The truck carrying the delivery had a breakdown this morning.",
+        "The driver goes by the name Marco.",
+        "A storm shut the single road leading to the town."
+      ],
+      "api_probs": [
+        0.1262412667274475,
+        0.8737587332725525
+      ],
+      "empty_api_probs": [
+        0.857106626033783,
+        0.14289338886737823
+      ]
+    },
+    {
+      "id": "log_stock_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The warehouse has zero units of the item left.",
+        "The item is sold in a blue box.",
+        "The next delivery of the item is in three weeks.",
+        "The shop opened in 2010."
+      ],
+      "api_probs": [
+        0.0009042219026014209,
+        0.9990957975387573
+      ],
+      "empty_api_probs": [
+        0.79435795545578,
+        0.20564205944538116
+      ]
+    },
+    {
+      "id": "log_stock_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "The shop first opened in 2010.",
+        "New units of the item will only arrive in three weeks.",
+        "Not a single unit of the item remains in the warehouse.",
+        "The item comes in a blue box."
+      ],
+      "api_probs": [
+        0.7448147535324097,
+        0.25518521666526794
+      ],
+      "empty_api_probs": [
+        0.7712427377700806,
+        0.22875729203224182
+      ]
+    },
+    {
+      "id": "log_stock_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "split_matches_data": true,
+      "split": [
+        "A blue box holds the item.",
+        "The shop has been open since 2010.",
+        "The item is completely sold out in the warehouse.",
+        "The item will be restocked in three weeks."
+      ],
+      "api_probs": [
+        0.10844077914953232,
+        0.8915592432022095
+      ],
+      "empty_api_probs": [
+        0.79435795545578,
+        0.20564205944538116
+      ]
+    }
+  ]
+}

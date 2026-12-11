@@ -1,0 +1,223 @@
+{
+  "summary": {
+    "decisions": 48,
+    "identical": 48,
+    "pool_equal": true,
+    "manifest_environment": {
+      "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+      "machine": "arm64",
+      "python": "3.13.13",
+      "torch": "2.15.0",
+      "transformers": "5.22.1",
+      "model": "LiquidAI/d1-omni-600M",
+      "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+      "device": "mps",
+      "dtype": "torch.float32"
+    },
+    "replay_environment": {
+      "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+      "machine": "arm64",
+      "python": "3.13.13",
+      "torch": "2.15.0",
+      "transformers": "5.22.1",
+      "model": "LiquidAI/d1-omni-600M",
+      "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+      "device": "mps",
+      "dtype": "torch.float32"
+    }
+  },
+  "results": [
+    {
+      "id": "t_door_1",
+      "identical": true
+    },
+    {
+      "id": "t_door_2",
+      "identical": true
+    },
+    {
+      "id": "t_door_3",
+      "identical": true
+    },
+    {
+      "id": "t_rain_1",
+      "identical": true
+    },
+    {
+      "id": "t_rain_2",
+      "identical": true
+    },
+    {
+      "id": "t_rain_3",
+      "identical": true
+    },
+    {
+      "id": "t_shop_1",
+      "identical": true
+    },
+    {
+      "id": "t_shop_2",
+      "identical": true
+    },
+    {
+      "id": "t_shop_3",
+      "identical": true
+    },
+    {
+      "id": "t_invest_1",
+      "identical": true
+    },
+    {
+      "id": "t_invest_2",
+      "identical": true
+    },
+    {
+      "id": "t_invest_3",
+      "identical": true
+    },
+    {
+      "id": "a_sky_1",
+      "identical": true
+    },
+    {
+      "id": "a_sky_2",
+      "identical": true
+    },
+    {
+      "id": "a_sky_3",
+      "identical": true
+    },
+    {
+      "id": "a_loan_1",
+      "identical": true
+    },
+    {
+      "id": "a_loan_2",
+      "identical": true
+    },
+    {
+      "id": "a_loan_3",
+      "identical": true
+    },
+    {
+      "id": "a_meeting_1",
+      "identical": true
+    },
+    {
+      "id": "a_meeting_2",
+      "identical": true
+    },
+    {
+      "id": "a_meeting_3",
+      "identical": true
+    },
+    {
+      "id": "a_stock_1",
+      "identical": true
+    },
+    {
+      "id": "a_stock_2",
+      "identical": true
+    },
+    {
+      "id": "a_stock_3",
+      "identical": true
+    },
+    {
+      "id": "c_sky_1",
+      "identical": true
+    },
+    {
+      "id": "c_sky_2",
+      "identical": true
+    },
+    {
+      "id": "c_sky_3",
+      "identical": true
+    },
+    {
+      "id": "c_fire_1",
+      "identical": true
+    },
+    {
+      "id": "c_fire_2",
+      "identical": true
+    },
+    {
+      "id": "c_fire_3",
+      "identical": true
+    },
+    {
+      "id": "c_fish_1",
+      "identical": true
+    },
+    {
+      "id": "c_fish_2",
+      "identical": true
+    },
+    {
+      "id": "c_fish_3",
+      "identical": true
+    },
+    {
+      "id": "c_paris_1",
+      "identical": true
+    },
+    {
+      "id": "c_paris_2",
+      "identical": true
+    },
+    {
+      "id": "c_paris_3",
+      "identical": true
+    },
+    {
+      "id": "x_negation_1",
+      "identical": true
+    },
+    {
+      "id": "x_negation_2",
+      "identical": true
+    },
+    {
+      "id": "x_negation_3",
+      "identical": true
+    },
+    {
+      "id": "x_overlap_1",
+      "identical": true
+    },
+    {
+      "id": "x_overlap_2",
+      "identical": true
+    },
+    {
+      "id": "x_overlap_3",
+      "identical": true
+    },
+    {
+      "id": "x_sarah_1",
+      "identical": true
+    },
+    {
+      "id": "x_sarah_2",
+      "identical": true
+    },
+    {
+      "id": "x_sarah_3",
+      "identical": true
+    },
+    {
+      "id": "x_invest_noise_1",
+      "identical": true
+    },
+    {
+      "id": "x_invest_noise_2",
+      "identical": true
+    },
+    {
+      "id": "x_invest_noise_3",
+      "identical": true
+    }
+  ]
+}

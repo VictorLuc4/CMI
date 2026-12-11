@@ -1,0 +1,693 @@
+{
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.13",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "model": "LiquidAI/d1-omni-600M",
+    "revision": "02b55d7076f15129e59ab3f94783f32c4b088674",
+    "device": "mps",
+    "dtype": "torch.float32"
+  },
+  "summary": {
+    "loop_equals_api": 48,
+    "untouched_equals_base": 48,
+    "context_removal_equals_empty_api": 48,
+    "decisions": 48
+  },
+  "results": [
+    {
+      "id": "t_door_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9987731575965881,
+        0.0012268463615328074
+      ],
+      "empty_api_probs": [
+        0.9766858220100403,
+        0.023314183577895164
+      ]
+    },
+    {
+      "id": "t_door_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9805295467376709,
+        0.019470475614070892
+      ],
+      "empty_api_probs": [
+        0.9766858220100403,
+        0.023314183577895164
+      ]
+    },
+    {
+      "id": "t_door_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9669201970100403,
+        0.033079784363508224
+      ],
+      "empty_api_probs": [
+        0.9882485866546631,
+        0.011751353740692139
+      ]
+    },
+    {
+      "id": "t_rain_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.992760419845581,
+        0.007239556405693293
+      ],
+      "empty_api_probs": [
+        0.9194560050964355,
+        0.08054404705762863
+      ]
+    },
+    {
+      "id": "t_rain_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9944018721580505,
+        0.005598187912255526
+      ],
+      "empty_api_probs": [
+        0.9194560050964355,
+        0.08054404705762863
+      ]
+    },
+    {
+      "id": "t_rain_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9932584762573242,
+        0.0067415242083370686
+      ],
+      "empty_api_probs": [
+        0.9668385982513428,
+        0.03316141664981842
+      ]
+    },
+    {
+      "id": "t_shop_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.016583804041147232,
+        0.9834161996841431
+      ],
+      "empty_api_probs": [
+        0.9301040172576904,
+        0.06989601254463196
+      ]
+    },
+    {
+      "id": "t_shop_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.05215943977236748,
+        0.9478405714035034
+      ],
+      "empty_api_probs": [
+        0.9301040172576904,
+        0.06989601254463196
+      ]
+    },
+    {
+      "id": "t_shop_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.006857468280941248,
+        0.9931424856185913
+      ],
+      "empty_api_probs": [
+        0.9301040172576904,
+        0.06989601254463196
+      ]
+    },
+    {
+      "id": "t_invest_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.41981345415115356,
+        0.5801864862442017
+      ],
+      "empty_api_probs": [
+        0.10138784348964691,
+        0.8986121416091919
+      ]
+    },
+    {
+      "id": "t_invest_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.11736387759447098,
+        0.8826361298561096
+      ],
+      "empty_api_probs": [
+        0.10138784348964691,
+        0.8986121416091919
+      ]
+    },
+    {
+      "id": "t_invest_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.041165441274642944,
+        0.9588345885276794
+      ],
+      "empty_api_probs": [
+        0.17908543348312378,
+        0.8209145665168762
+      ]
+    },
+    {
+      "id": "a_sky_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9160112738609314,
+        0.08398864418268204
+      ],
+      "empty_api_probs": [
+        0.9591026306152344,
+        0.04089736193418503
+      ]
+    },
+    {
+      "id": "a_sky_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.43877866864204407,
+        0.5612212419509888
+      ],
+      "empty_api_probs": [
+        0.9591026306152344,
+        0.04089736193418503
+      ]
+    },
+    {
+      "id": "a_sky_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6034576296806335,
+        0.39654237031936646
+      ],
+      "empty_api_probs": [
+        0.977990984916687,
+        0.022009078413248062
+      ]
+    },
+    {
+      "id": "a_loan_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.673854410648346,
+        0.32614558935165405
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "a_loan_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6265056729316711,
+        0.37349435687065125
+      ],
+      "empty_api_probs": [
+        0.6398219466209412,
+        0.3601780831813812
+      ]
+    },
+    {
+      "id": "a_loan_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6752639412879944,
+        0.3247361183166504
+      ],
+      "empty_api_probs": [
+        0.7657603025436401,
+        0.23423969745635986
+      ]
+    },
+    {
+      "id": "a_meeting_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8190516233444214,
+        0.1809483766555786
+      ],
+      "empty_api_probs": [
+        0.9620650410652161,
+        0.03793494403362274
+      ]
+    },
+    {
+      "id": "a_meeting_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8506345152854919,
+        0.14936546981334686
+      ],
+      "empty_api_probs": [
+        0.9620650410652161,
+        0.03793494403362274
+      ]
+    },
+    {
+      "id": "a_meeting_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9799419641494751,
+        0.02005799673497677
+      ],
+      "empty_api_probs": [
+        0.9509486556053162,
+        0.04905139282345772
+      ]
+    },
+    {
+      "id": "a_stock_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5966212153434753,
+        0.40337878465652466
+      ],
+      "empty_api_probs": [
+        0.3118818998336792,
+        0.6881181001663208
+      ]
+    },
+    {
+      "id": "a_stock_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.7295569181442261,
+        0.2704431116580963
+      ],
+      "empty_api_probs": [
+        0.3118818998336792,
+        0.6881181001663208
+      ]
+    },
+    {
+      "id": "a_stock_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8184601664543152,
+        0.18153978884220123
+      ],
+      "empty_api_probs": [
+        0.07689763605594635,
+        0.9231023788452148
+      ]
+    },
+    {
+      "id": "c_sky_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6387445330619812,
+        0.3612554669380188
+      ],
+      "empty_api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ]
+    },
+    {
+      "id": "c_sky_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6526461243629456,
+        0.3473539352416992
+      ],
+      "empty_api_probs": [
+        0.9697802662849426,
+        0.030219700187444687
+      ]
+    },
+    {
+      "id": "c_sky_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.176676943898201,
+        0.8233230710029602
+      ],
+      "empty_api_probs": [
+        0.9859431982040405,
+        0.01405678503215313
+      ]
+    },
+    {
+      "id": "c_fire_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9311143755912781,
+        0.06888562440872192
+      ],
+      "empty_api_probs": [
+        0.6230490207672119,
+        0.3769509792327881
+      ]
+    },
+    {
+      "id": "c_fire_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.979722797870636,
+        0.020277149975299835
+      ],
+      "empty_api_probs": [
+        0.6230490207672119,
+        0.3769509792327881
+      ]
+    },
+    {
+      "id": "c_fire_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9509838819503784,
+        0.04901610314846039
+      ],
+      "empty_api_probs": [
+        0.0934155061841011,
+        0.9065845012664795
+      ]
+    },
+    {
+      "id": "c_fish_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9866640567779541,
+        0.013335991650819778
+      ],
+      "empty_api_probs": [
+        0.9455851316452026,
+        0.054414886981248856
+      ]
+    },
+    {
+      "id": "c_fish_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9706881046295166,
+        0.02931188978254795
+      ],
+      "empty_api_probs": [
+        0.9455851316452026,
+        0.054414886981248856
+      ]
+    },
+    {
+      "id": "c_fish_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.9722728729248047,
+        0.027727166190743446
+      ],
+      "empty_api_probs": [
+        0.581701934337616,
+        0.41829803586006165
+      ]
+    },
+    {
+      "id": "c_paris_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.5238959789276123,
+        0.4761039614677429
+      ],
+      "empty_api_probs": [
+        0.9398993253707886,
+        0.06010068207979202
+      ]
+    },
+    {
+      "id": "c_paris_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.402208536863327,
+        0.5977914929389954
+      ],
+      "empty_api_probs": [
+        0.9398993253707886,
+        0.06010068207979202
+      ]
+    },
+    {
+      "id": "c_paris_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.6441922187805176,
+        0.3558078110218048
+      ],
+      "empty_api_probs": [
+        0.8966419100761414,
+        0.10335809737443924
+      ]
+    },
+    {
+      "id": "x_negation_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.012804984115064144,
+        0.9871950745582581
+      ],
+      "empty_api_probs": [
+        0.9239680767059326,
+        0.07603196054697037
+      ]
+    },
+    {
+      "id": "x_negation_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.047148700803518295,
+        0.9528512358665466
+      ],
+      "empty_api_probs": [
+        0.9239680767059326,
+        0.07603196054697037
+      ]
+    },
+    {
+      "id": "x_negation_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.10135871917009354,
+        0.8986412882804871
+      ],
+      "empty_api_probs": [
+        0.9239680767059326,
+        0.07603196054697037
+      ]
+    },
+    {
+      "id": "x_overlap_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.4920046925544739,
+        0.5079952478408813
+      ],
+      "empty_api_probs": [
+        0.9556229114532471,
+        0.04437708482146263
+      ]
+    },
+    {
+      "id": "x_overlap_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.24158450961112976,
+        0.7584155201911926
+      ],
+      "empty_api_probs": [
+        0.9556229114532471,
+        0.04437708482146263
+      ]
+    },
+    {
+      "id": "x_overlap_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.12729701399803162,
+        0.8727030158042908
+      ],
+      "empty_api_probs": [
+        0.9556229114532471,
+        0.04437708482146263
+      ]
+    },
+    {
+      "id": "x_sarah_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.8884204626083374,
+        0.11157955229282379
+      ],
+      "empty_api_probs": [
+        0.35704493522644043,
+        0.6429550647735596
+      ]
+    },
+    {
+      "id": "x_sarah_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.3479536771774292,
+        0.6520463228225708
+      ],
+      "empty_api_probs": [
+        0.35704493522644043,
+        0.6429550647735596
+      ]
+    },
+    {
+      "id": "x_sarah_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.7912848591804504,
+        0.20871514081954956
+      ],
+      "empty_api_probs": [
+        0.35704493522644043,
+        0.6429550647735596
+      ]
+    },
+    {
+      "id": "x_invest_noise_1",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.24775102734565735,
+        0.7522489428520203
+      ],
+      "empty_api_probs": [
+        0.4818327724933624,
+        0.51816725730896
+      ]
+    },
+    {
+      "id": "x_invest_noise_2",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.1747439056634903,
+        0.8252561092376709
+      ],
+      "empty_api_probs": [
+        0.4818327724933624,
+        0.51816725730896
+      ]
+    },
+    {
+      "id": "x_invest_noise_3",
+      "loop_equals_api": true,
+      "untouched_equals_base": true,
+      "context_removal_equals_empty_api": true,
+      "api_probs": [
+        0.2081265151500702,
+        0.7918734550476074
+      ],
+      "empty_api_probs": [
+        0.5337157845497131,
+        0.46628424525260925
+      ]
+    }
+  ]
+}
